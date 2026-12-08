@@ -82,6 +82,12 @@ To add publications create a new entry in the [\_bibliography/papers.bib](_bibli
 
 You can add extra information to a publication, like a PDF file in the `assets/pdfs/` directory and add the path to the PDF file in the BibTeX entry with the `pdf` field. Some of the supported fields are: `abstract`, `altmetric`, `annotation`, `arxiv`, `bibtex_show`, `blog`, `code`, `dimensions`, `doi`, `eprint`, `html`, `isbn`, `pdf`, `pmid`, `poster`, `slides`, `supp`, `video`, and `website`.
 
+### Google Scholar citation badges
+
+Set `scholar_userid` in `_config.yml` and add `google_scholar_id` for each publication in `papers.bib`. Production builds fetch fresh counts directly from the Google Scholar profile. Google may require verification or block automated requests; configure [SerpApi](https://serpapi.com/google-scholar-author-api) as an alternative by setting `SERPAPI_KEY` in your environment before building or running `bin/deploy`. SerpApi requests use `no_cache=true`. Do not commit the key. For GitHub Actions, add it as a repository secret named `SERPAPI_KEY`; GitHub does not provide repository secrets to workflows triggered by forked pull requests.
+
+The build fails if the selected source fails or an article's count cannot be verified. SerpApi usage is subject to its [quota and pricing](https://serpapi.com/pricing). Development builds show `N/A` without fetching counts.
+
 ### Author annotation
 
 In publications, the author entry for yourself is identified by string array `scholar:last_name` and string array `scholar:first_name` in [\_config.yml](_config.yml). For example, if you have the following entry in your [\_config.yml](_config.yml):

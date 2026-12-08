@@ -82,13 +82,6 @@ else
     git checkout -b $SRC_BRANCH
 fi
 
-# Checkout DEPLOY_BRANCH branch
-if [ `git branch | grep $DEPLOY_BRANCH` ]
-then
-  git branch -D $DEPLOY_BRANCH
-fi
-git checkout -b $DEPLOY_BRANCH
-
 # Export JEKYLL_ENV=production
 export JEKYLL_ENV=production
 
@@ -98,21 +91,24 @@ bundle exec jekyll build
 # Purge unused css
 purgecss -c purgecss.config.js
 
-# Delete and move files
-find . -maxdepth 1 ! -name '_site' ! -name '.git' ! -name 'CNAME' ! -name '.gitignore' -exec rm -rf {} \;
-mv _site/* .
-rm -R _site/
+# Create the deployment commit from the generated site without deleting source files.
+SITE_DIR="$(pwd -P)/_site"
+GIT_DIR="$(git rev-parse --absolute-git-dir)"
+DEPLOY_INDEX="$(mktemp)"
+rm -f "$DEPLOY_INDEX"
+trap 'rm -f "$DEPLOY_INDEX" "$DEPLOY_INDEX.lock"' EXIT
 
-# Create `.nojekyll` file (bypass GitHub Pages Jekyll processing)
-touch .nojekyll
+touch "$SITE_DIR/.nojekyll"
+GIT_INDEX_FILE="$DEPLOY_INDEX" git read-tree --empty
+GIT_INDEX_FILE="$DEPLOY_INDEX" git -C "$SITE_DIR" --git-dir="$GIT_DIR" --work-tree="$SITE_DIR" add -fA
+TREE="$(GIT_INDEX_FILE="$DEPLOY_INDEX" git write-tree)"
+SOURCE_COMMIT="$(git rev-parse HEAD)"
+DEPLOY_COMMIT="$(printf '%s\n\n%s\n' "$(git log -1 --pretty=%B) [ci skip]" \
+  'Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>' |
+  git commit-tree "$TREE" -p "$SOURCE_COMMIT")"
 
-# Push to DEPLOY_BRANCH
-git add -fA
-git commit --allow-empty -m "$(git log -1 --pretty=%B) [ci skip]"
-[[ ${NO_PUSH} ]] || git push -f -q origin $DEPLOY_BRANCH
-
-# Move back to SRC_BRANCH
-git checkout $SRC_BRANCH
+[[ ${NO_PUSH} ]] || git push -f -q origin "$DEPLOY_COMMIT:refs/heads/$DEPLOY_BRANCH"
+git update-ref "refs/heads/$DEPLOY_BRANCH" "$DEPLOY_COMMIT"
 
 echo "Deployed successfully!"
 
