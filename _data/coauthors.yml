@@ -21,3 +21,11 @@
 "le":
   - firstname: ["Thanh", "Le Trung", "Le Trung Thanh", "Le", "Trung Thanh"]
     url: https://thanhtbt.github.io
+
+"nguyen":
+  - firstname: ["Nguyen", "Hoa", "Hoa Van", "Nguyen Van", "Hoa Van Nguyen", "Nguyen Van Hoa"]
+    url: https://hoa-van.nguyen-au.com
+
+"vo":
+  - firstname: ["Vo", "Ba-Ngu", "Vo", "Ba-Ngu Vo", "Vo Ba-Ngu"]
+    url: https://ba-ngu.vo-au.com

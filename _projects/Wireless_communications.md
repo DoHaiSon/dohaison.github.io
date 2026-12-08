@@ -43,7 +43,7 @@ category: Work
       <span class="en">Extremely Large Antenna Arrays (ELAA) · RACNN Deep Learning</span>
       <p>In 6G networks, Extremely Large-Scale Antenna Arrays (ELAA) expand the near-field region where spherical wavefronts dominate. We develop ray-tracing propagation models and deep learning architectures to tackle near-field channel estimation.</p>
       <p>Our proposed Residual Attention Convolutional Neural Network (RACNN) captures spatial spherical correlations, achieving superior channel estimation accuracy with significantly reduced training complexity.</p>
-      <div class="refs">Khang, Son et al., <a href="https://doi.org/10.25073/2588-1086/vnucsce.7077">VNU JCSCE (2026)</a>; Lam, Son et al., <a href="https://link.springer.com/chapter/10.1007/978-3-032-00972-2_29">CITA (2025)</a>; Repository: <a href="https://github.com/DoHaiSon/RACNN">RACNN</a>.</div>
+      <div class="refs">Khang, Son et al., <a href="">ATC (2026)</a>; Khang, Son et al., <a href="https://doi.org/10.25073/2588-1086/vnucsce.7077">VNU JCSCE (2026)</a>; Lam, Son et al., <a href="https://link.springer.com/chapter/10.1007/978-3-032-00972-2_29">CITA (2025)</a>; Repository: <a href="https://github.com/DoHaiSon/RACNN">RACNN</a>.</div>
     </div>
     <div class="fig-card">
       <img class="figimg" src="{{ 'assets/img/Wireless/NearField_6G.png' | relative_url }}" alt="6G Near-Field Ray Tracing & RACNN">
@@ -84,6 +84,9 @@ category: Work
 
     <h3>Conferences &amp; Workshops</h3>
     <ol class="pub-list">
+      <li>
+        Nguyen The Khang, <strong>Do Hai Son</strong>, Tran Trong Duy, Thanh Trung Le, Nguyen Viet Dung, Karim Abed-Meraim, and Nguyen Linh Trung. <em><a class="general" href=""> Near-field Channel Estimation via Deep Unfolding for Extremely Large-scale Antenna Array</a></em>. <strong>In International Conference on Advanced Technologies for Communications (ATC)</strong>, Quy Nhon, Vietnam, pp. 562--567, October 2026. <b style="color: var(--brand);">[Best paper award]</b>
+      </li>
       <li>
         Vu Tung Lam, <strong>Do Hai Son</strong>, Tran Thi Thuy Quynh, and Le Trung Thanh. <em><a class="general" href="https://link.springer.com/chapter/10.1007/978-3-032-00972-2_29">RACNN: Residual Attention Convolutional Neural Network for Near-Field Channel Estimation in 6G Wireless Communications</a></em>. <strong>In Conference on Information Technology and its Applications (CITA)</strong>, Phnom Penh, Cambodia, July 2025.
       </li>

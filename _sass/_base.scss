@@ -1335,3 +1335,40 @@ ninja-keys::part(ninja-input-wrapper) {
   background-color: var(--global-theme-color);
   color: var(--global-text-color);
 }
+
+// theme-aware embedded video: both players are laid out at full size, only visibility changes
+.theme-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 1.5rem;
+
+  figure {
+    margin: 0;
+    height: 100%;
+  }
+
+  iframe {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.theme-video-light,
+.theme-video-dark {
+  position: absolute;
+  inset: 0;
+}
+
+.theme-video-dark {
+  visibility: hidden;
+}
+
+html[data-theme="dark"] {
+  .theme-video-light {
+    visibility: hidden;
+  }
+  .theme-video-dark {
+    visibility: visible;
+  }
+}

@@ -3,7 +3,8 @@ layout: page
 permalink: /teaching/
 title: Teaching
 description: Materials for courses own taught.
-nav: false
+nav_order: 5
+nav: true
 ---
 
 ---
@@ -33,14 +34,18 @@ nav: false
 
 <h4>Materials</h4>
 
-Sep-Nov/2023 - AIT 2003: Data Analysis with Python (VNU University of Engineering and Technology)
+Feb-May/2026 - Lab courses, ELEN2000: Electrical Circuits (School of Electrical Engineering, Computing and Mathematical Sciences, Curtin University)
 
-Sep-Nov/2023 - INT 1008: Introduction to Programming (VNU University of Engineering and Technology)
+Jul-Oct/2025 - Lab courses, ETEN5000: Signals and Systems (School of Electrical Engineering, Computing and Mathematical Sciences, Curtin University)
 
-Sep-Dec/2021 - **Teaching assistant**, ELT 3243: Principles of Communications (VNU University of Engineering and Technology)
+Sep-Nov/2023 - Lab courses, AIT 2003: Data Analysis with Python (VNU University of Engineering and Technology)
 
-Jul-Aug/2021 - **Teaching assistant**, ELT 2035: Signals and systems (VNU University of Engineering and Technology)
+Sep-Nov/2023 - Lab courses, INT 1008: Introduction to Programming (VNU University of Engineering and Technology)
 
-Jan-Jun/2021 - **Teaching assistant**, ELT 3144: Digital Signal Processing (VNU University of Engineering and Technology)
+Sep-Dec/2021 - Lab courses, ELT 3243: Principles of Communication (VNU University of Engineering and Technology)
+
+Jul-Aug/2021 - Lab courses, ELT 2035: Signals and Systems (VNU University of Engineering and Technology)
+
+Jan-Jun/2021 - Lab courses, ELT 3144: Digital Signal Processing (VNU University of Engineering and Technology)
 
 ---
