@@ -1,4 +1,14 @@
-{% if site.enable_math %}
+{% comment %}
+  MathJax loads only on pages whose content has math: \( \), \[ \], $$ or \begin{...}.
+  Force it with `math: true` (or turn it off with `math: false`) in a page's front matter.
+{% endcomment %}
+{% assign needs_math = page.math %}
+{% if needs_math == nil %}
+  {% if content contains '\(' or content contains '\[' or content contains '$$' or content contains '\begin{' %}
+    {% assign needs_math = true %}
+  {% endif %}
+{% endif %}
+{% if site.enable_math and needs_math %}
   {% unless page.pseudocode %}
     <!-- MathJax -->
     <script type="text/javascript">
