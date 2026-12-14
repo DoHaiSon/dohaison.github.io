@@ -1,0 +1,93 @@
+# One-off performance comparison. Runs on its own pull request only; do not merge.
+name: Lighthouse comparison
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/lighthouse-compare.yml"
+
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install Lighthouse
+        run: npm install -g lighthouse@12
+      - name: Run Lighthouse
+        run: |
+          mkdir -p out
+          pages="home|/ publications|publications/ projects|projects/ blog|BLOGPATH"
+          for run in 1 2 3; do
+            for form in mobile desktop; do
+              for p in $pages; do
+                name=${p%%|*}; path=${p#*|}
+                for site in mine stock; do
+                  if [ $site = mine ]; then base=https://dohaison.github.io/; bp=blog/2026/PMV-GLMB/;
+                  else base=https://alshedivat.github.io/al-folio/; bp=blog/2015/formatting-and-links/; fi
+                  [ "$path" = "/" ] && path2="" || path2=$path
+                  [ "$path" = "BLOGPATH" ] && path2=$bp
+                  preset=""; [ $form = desktop ] && preset="--preset=desktop"
+                  lighthouse "$base$path2" $preset --only-categories=performance --quiet \
+                    --chrome-flags="--headless=new --no-sandbox" --output=json \
+                    --output-path="out/$site-$name-$form-$run.json" || echo "failed $site $name $form $run"
+                done
+              done
+            done
+          done
+      - name: Summarize
+        run: |
+          cat > summarize.js <<'JS'
+          const fs = require("fs");
+          const files = fs.readdirSync("out").filter(f => f.endsWith(".json"));
+          const groups = {};
+          for (const f of files) {
+            const [site, page, form] = f.split("-");
+            const r = JSON.parse(fs.readFileSync("out/" + f));
+            const a = r.audits;
+            const key = `${page}|${form}|${site}`;
+            (groups[key] ||= []).push({
+              score: Math.round(r.categories.performance.score * 100),
+              fcp: a["first-contentful-paint"].numericValue,
+              lcp: a["largest-contentful-paint"].numericValue,
+              tbt: a["total-blocking-time"].numericValue,
+              cls: a["cumulative-layout-shift"].numericValue,
+              si: a["speed-index"].numericValue,
+              kb: a["total-byte-weight"].numericValue / 1024,
+              req: (a["network-requests"].details?.items || []).length,
+              file: f,
+            });
+          }
+          const med = (xs) => { const s = [...xs].sort((x, y) => x - y); return s[Math.floor(s.length / 2)]; };
+          const rows = [];
+          for (const key of Object.keys(groups).sort()) {
+            const g = groups[key];
+            const m = {};
+            for (const k of ["score", "fcp", "lcp", "tbt", "cls", "si", "kb", "req"]) m[k] = med(g.map(x => x[k]));
+            rows.push(`RESULT ${key} runs=${g.length} score=${m.score} fcp=${(m.fcp/1000).toFixed(2)}s lcp=${(m.lcp/1000).toFixed(2)}s tbt=${Math.round(m.tbt)}ms cls=${m.cls.toFixed(3)} si=${(m.si/1000).toFixed(2)}s kb=${Math.round(m.kb)} req=${m.req}`);
+          }
+          console.log(rows.join("\n"));
+          // Details for the home page, mobile, first run of each site
+          for (const site of ["mine", "stock"]) {
+            const f = `out/${site}-home-mobile-1.json`;
+            if (!fs.existsSync(f)) continue;
+            const r = JSON.parse(fs.readFileSync(f));
+            const a = r.audits;
+            const opps = Object.values(a).filter(x => x.details?.type === "opportunity" && (x.details.overallSavingsMs || 0) > 50)
+              .sort((x, y) => y.details.overallSavingsMs - x.details.overallSavingsMs).slice(0, 8)
+              .map(x => `${x.id}:${Math.round(x.details.overallSavingsMs)}ms/${Math.round((x.details.overallSavingsBytes||0)/1024)}KB`);
+            console.log(`OPPS ${site} ${opps.join(" ")}`);
+            const reqs = (a["network-requests"].details?.items || []).sort((x, y) => (y.transferSize||0) - (x.transferSize||0)).slice(0, 12)
+              .map(x => `${Math.round((x.transferSize||0)/1024)}KB ${x.resourceType} ${x.url.replace(/\?.*/, "").slice(0, 110)}`);
+            console.log(`BIG ${site}\n  ` + reqs.join("\n  "));
+            const bt = (a["bootup-time"].details?.items || []).slice(0, 6).map(x => `${Math.round(x.total)}ms ${x.url.slice(0, 100)}`);
+            console.log(`JS ${site}\n  ` + bt.join("\n  "));
+            console.log(`LCPEL ${site} ${JSON.stringify(a["largest-contentful-paint-element"]?.details?.items?.[0]?.items?.[0]?.node?.snippet || "").slice(0, 200)}`);
+            const rb = (a["render-blocking-resources"]?.details?.items || []).map(x => `${Math.round(x.wastedMs)}ms ${x.url.slice(0, 100)}`);
+            console.log(`BLOCK ${site}\n  ` + rb.join("\n  "));
+          }
+          JS
+          node summarize.js | tee summary.txt
+          { echo '```'; cat summary.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
