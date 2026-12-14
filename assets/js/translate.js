@@ -20,6 +20,7 @@
   var SOURCE = cfg.source || "en";
   var ENDPOINT = cfg.endpoint || "https://translate.googleapis.com/translate_a/single";
   var CACHE_PREFIX = "lg-tr-cache:";
+  var LANG_KEY = "lg-tr-lang"; // the language the visitor picked, kept across pages
   var MAX_CHARS = 1800; // per request, keeps the GET URL well under limits
   var TIMEOUT_MS = 15000;
 
@@ -395,11 +396,27 @@
     });
   }
 
-  function translateTo(lang) {
+  function rememberLang(lang) {
+    try {
+      if (lang && lang !== SOURCE) localStorage.setItem(LANG_KEY, lang);
+      else localStorage.removeItem(LANG_KEY);
+    } catch (e) {}
+  }
+
+  function savedLang() {
+    try {
+      return localStorage.getItem(LANG_KEY);
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function translateTo(lang, auto) {
     var ticket = ++running;
     // Always start from the original text, so every lookup uses the source.
     restore();
     if (lang === SOURCE) {
+      rememberLang(SOURCE);
       current = SOURCE;
       updateUI(SOURCE);
       setBusy(false);
@@ -425,6 +442,7 @@
         var done = apply(nodes, loadCache(lang));
         if (!done && nodes.length) throw makeError("empty");
         current = lang;
+        rememberLang(lang);
         updateUI(lang);
         document.documentElement.lang = lang;
         document.documentElement.setAttribute("data-translated", lang);
@@ -438,6 +456,7 @@
         // Put the page back exactly as it was and explain what happened.
         restore();
         current = SOURCE;
+        rememberLang(SOURCE);
         updateUI(SOURCE);
         setBusy(false);
         failDialog(lang, err);
@@ -491,6 +510,11 @@
   function init() {
     initMenu();
     updateUI(SOURCE);
+    // A visitor who translated one page keeps that language on every page they open next.
+    var lang = savedLang();
+    if (lang && lang !== SOURCE && document.querySelector('#lg-lang-menu [data-lang="' + lang + '"]')) {
+      translateTo(lang, true);
+    }
   }
 
   window.lgTranslate = translateTo;

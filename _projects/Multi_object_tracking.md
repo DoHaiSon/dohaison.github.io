@@ -32,7 +32,7 @@ category: Work
       <div class="refs">Blog: <a href="{% post_url 2026-11-20-PMV-GLMB %}">PMV</a>, <a href="{% post_url 2026-11-19-DL-LAP %}">DL-based LAP</a>.</div>
     </div>
     <div class="fig-card">
-      <img class="figimg" src="{{ 'assets/img/MOT/mot_card_lrfs.png' | relative_url }}" alt="Labeled random finite sets: detections with clutter and misses, the GLMB recursion and labeled tracks">
+      <img class="figimg" src="{{ 'assets/img/MOT/mot_card_lrfs.webp' | relative_url }}" alt="Labeled random finite sets: detections with clutter and misses, the GLMB recursion and labeled tracks">
       <div class="fig-cap">Detections with clutter and misses, the GLMB recursion &amp; labeled tracks over time.</div>
     </div>
   </div>
@@ -64,7 +64,7 @@ category: Work
       <div class="refs">Vu, Quynh, Son, <a href="{{ 'assets/pdf/2026_ICCAIS.pdf' | relative_url }}">ICCAIS (2026)</a>; Blog: <a href="{% post_url 2026-11-19-DL-LAP %}">DL-based LAP</a>.</div>
     </div>
     <div class="fig-card">
-      <img class="figimg" src="{{ 'assets/img/MOT/mot_card_lap.png' | relative_url }}" alt="Assignment cost matrices, the multi-sensor GLMB filter and the neural LAP solver pipeline">
+      <img class="figimg" src="{{ 'assets/img/MOT/mot_card_lap.webp' | relative_url }}" alt="Assignment cost matrices, the multi-sensor GLMB filter and the neural LAP solver pipeline">
       <div class="fig-cap">Cost matrices mapped to assignments by a neural solver inside the GLMB tracker.</div>
     </div>
   </div>
@@ -80,7 +80,7 @@ category: Work
       <div class="refs">Ongoing direction.</div>
     </div>
     <div class="fig-card">
-      <img class="figimg" src="{{ 'assets/img/MOT/mot_card_next.png' | relative_url }}" alt="Many sensor types feeding one labeled multi-object filter">
+      <img class="figimg" src="{{ 'assets/img/MOT/mot_card_next.webp' | relative_url }}" alt="Many sensor types feeding one labeled multi-object filter">
       <div class="fig-cap">Many sensor types, one labeled multi-object filter.</div>
     </div>
   </div>
