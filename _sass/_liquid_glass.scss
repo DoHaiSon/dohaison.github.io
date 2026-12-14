@@ -1917,9 +1917,13 @@ ul.alumni-list {
   }
 }
 
-// Publication preview tiles: on phones the tile sits above the title, so keep it small.
+// Publication preview tiles: on phones the tile sits above the title, so keep it small
+// and centre it in its block (the text below keeps its own alignment).
 @media (max-width: 575.98px) {
   body.liquid-glass ol.bibliography li .preview {
+    display: block;
     max-width: 132px;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
