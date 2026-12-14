@@ -83,6 +83,7 @@ All switches are in `_config.yml`.
 | `enable_publication_badges.google_scholar` | Shows the "Cited by" count on each paper.                                         |
 | `navbar_name`                              | `mobile` shows your name in the navbar only on phones held upright, where the menu folds into a button. `true` shows it on every page but the homepage, `false` never. |
 | `auto_webp`                                | `false` stops plain images in posts and pages (`![alt](/assets/img/...)`) from getting small WebP copies. On by default when `imagemagick.enabled` is on. |
+| `youtube_facade`                           | `false` embeds YouTube's full player as soon as the page opens. By default a video shows its thumbnail and loads the player only when clicked. |
 
 ### Page translation
 

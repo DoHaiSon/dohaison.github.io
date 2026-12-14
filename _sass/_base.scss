@@ -1354,6 +1354,48 @@ ninja-keys::part(ninja-input-wrapper) {
   }
 }
 
+.yt-facade,
+.yt-facade-player {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #000;
+}
+
+.yt-facade {
+  cursor: pointer;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .yt-facade-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.85;
+    transition: opacity 0.2s;
+    line-height: 0;
+  }
+
+  &:hover .yt-facade-play,
+  &:focus-visible .yt-facade-play {
+    opacity: 1;
+  }
+}
+
+.theme-video .yt-facade,
+.theme-video .yt-facade-player {
+  height: 100%;
+  aspect-ratio: auto;
+}
+
 .theme-video-light,
 .theme-video-dark {
   position: absolute;
