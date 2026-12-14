@@ -1,0 +1,3420 @@
+[
+ [
+  "iphone-light-home",
+  {
+   "w": 393,
+   "docW": 393,
+   "nav": [
+    14,
+    12,
+    365,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     22,
+     90,
+     37
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3333,
+     393,
+     3874
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     317,
+     534,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     330,
+     546,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     335,
+     553,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-light-pubs",
+  {
+   "w": 393,
+   "docW": 393,
+   "nav": [
+    14,
+    12,
+    365,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     22,
+     90,
+     37
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -9877,
+     393,
+     10418
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     317,
+     534,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     330,
+     546,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     335,
+     553,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-light-blog",
+  {
+   "w": 393,
+   "docW": 393,
+   "nav": [
+    14,
+    12,
+    365,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     22,
+     90,
+     37
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1558,
+     393,
+     2163
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-light-post",
+  "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"http://localhost:4000/blog/2026/PMV-GLMB/\", waiting until \"load\"\n"
+ ],
+ [
+  "iphone-dark-home",
+  {
+   "w": 393,
+   "docW": 393,
+   "nav": [
+    14,
+    12,
+    365,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     22,
+     90,
+     37
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3333,
+     393,
+     3874
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     317,
+     534,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     330,
+     546,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     335,
+     553,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-dark-pubs",
+  {
+   "w": 393,
+   "docW": 393,
+   "nav": [
+    14,
+    12,
+    365,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     22,
+     90,
+     37
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -9877,
+     393,
+     10418
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     317,
+     534,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     330,
+     546,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     335,
+     553,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-land-light-home",
+  {
+   "w": 734,
+   "docW": 734,
+   "nav": [
+    14,
+    12,
+    706,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     22,
+     90,
+     37
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1984,
+     734,
+     2209
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     658,
+     236,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     671,
+     248,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     676,
+     255,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-land-light-pubs",
+  {
+   "w": 734,
+   "docW": 734,
+   "nav": [
+    14,
+    12,
+    706,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     22,
+     90,
+     37
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -6675,
+     734,
+     6900
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     658,
+     236,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     671,
+     248,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     676,
+     255,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-land-light-blog",
+  {
+   "w": 734,
+   "docW": 734,
+   "nav": [
+    14,
+    12,
+    706,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     22,
+     90,
+     37
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -982,
+     734,
+     1207
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     658,
+     236,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     671,
+     248,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     676,
+     255,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-land-light-post",
+  {
+   "w": 734,
+   "docW": 734,
+   "nav": [
+    14,
+    12,
+    706,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     22,
+     90,
+     37
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3960,
+     734,
+     4185
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     658,
+     236,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     671,
+     248,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     676,
+     255,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-land-dark-home",
+  {
+   "w": 734,
+   "docW": 734,
+   "nav": [
+    14,
+    12,
+    706,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     22,
+     90,
+     37
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1984,
+     734,
+     2209
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     658,
+     236,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     671,
+     248,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     676,
+     255,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-land-dark-pubs",
+  {
+   "w": 734,
+   "docW": 734,
+   "nav": [
+    14,
+    12,
+    706,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     22,
+     90,
+     37
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -6675,
+     734,
+     6900
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     658,
+     236,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     671,
+     248,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     676,
+     255,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-port-light-home",
+  {
+   "w": 810,
+   "docW": 810,
+   "nav": [
+    77,
+    12,
+    657,
+    56
+   ],
+   "ul": [
+    84,
+    20,
+    643,
+    40
+   ],
+   "ulScroll": 643,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1186,
+     810,
+     2148
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     734,
+     973,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     747,
+     985,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     752,
+     992,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-port-light-pubs",
+  {
+   "w": 810,
+   "docW": 810,
+   "nav": [
+    77,
+    12,
+    657,
+    56
+   ],
+   "ul": [
+    84,
+    20,
+    643,
+    40
+   ],
+   "ulScroll": 643,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -5770,
+     810,
+     6732
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     734,
+     973,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     747,
+     985,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     752,
+     992,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-port-light-blog",
+  {
+   "w": 810,
+   "docW": 810,
+   "nav": [
+    77,
+    12,
+    657,
+    56
+   ],
+   "ul": [
+    84,
+    20,
+    643,
+    40
+   ],
+   "ulScroll": 643,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -251,
+     810,
+     1213
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     734,
+     973,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     747,
+     985,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     752,
+     992,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-port-light-post",
+  {
+   "w": 810,
+   "docW": 810,
+   "nav": [
+    77,
+    12,
+    657,
+    56
+   ],
+   "ul": [
+    84,
+    20,
+    643,
+    40
+   ],
+   "ulScroll": 643,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3022,
+     810,
+     4154
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-port-dark-home",
+  {
+   "w": 810,
+   "docW": 810,
+   "nav": [
+    77,
+    12,
+    657,
+    56
+   ],
+   "ul": [
+    84,
+    20,
+    643,
+    40
+   ],
+   "ulScroll": 643,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1186,
+     810,
+     2148
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     734,
+     973,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     747,
+     985,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     752,
+     992,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-port-dark-pubs",
+  {
+   "w": 810,
+   "docW": 810,
+   "nav": [
+    77,
+    12,
+    657,
+    56
+   ],
+   "ul": [
+    84,
+    20,
+    643,
+    40
+   ],
+   "ulScroll": 643,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -5770,
+     810,
+     6732
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     734,
+     973,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     747,
+     985,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     752,
+     992,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-land-light-home",
+  {
+   "w": 1080,
+   "docW": 1080,
+   "nav": [
+    185,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    192,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     40,
+     -1310,
+     1000,
+     2002
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1004,
+     703,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1017,
+     715,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1022,
+     722,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-land-light-pubs",
+  {
+   "w": 1080,
+   "docW": 1080,
+   "nav": [
+    185,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    192,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     40,
+     -5451,
+     1000,
+     6143
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1004,
+     703,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1017,
+     715,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1022,
+     722,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-land-light-blog",
+  {
+   "w": 1080,
+   "docW": 1080,
+   "nav": [
+    185,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    192,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     40,
+     -548,
+     1000,
+     1240
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1004,
+     703,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1017,
+     715,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1022,
+     722,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-land-light-post",
+  {
+   "w": 1080,
+   "docW": 1080,
+   "nav": [
+    185,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    192,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     40,
+     -3094,
+     1000,
+     3786
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1004,
+     703,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1017,
+     715,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1022,
+     722,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-land-dark-home",
+  {
+   "w": 1080,
+   "docW": 1080,
+   "nav": [
+    185,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    192,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     40,
+     -1310,
+     1000,
+     2002
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1004,
+     703,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1017,
+     715,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1022,
+     722,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-land-dark-pubs",
+  {
+   "w": 1080,
+   "docW": 1080,
+   "nav": [
+    185,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    192,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     40,
+     -5451,
+     1000,
+     6143
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1004,
+     703,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1017,
+     715,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1022,
+     722,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-port-light-home",
+  {
+   "w": 834,
+   "docW": 834,
+   "nav": [
+    89,
+    12,
+    657,
+    56
+   ],
+   "ul": [
+    96,
+    20,
+    643,
+    40
+   ],
+   "ulScroll": 643,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1008,
+     834,
+     2084
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     758,
+     1087,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     771,
+     1099,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     776,
+     1106,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-port-light-pubs",
+  {
+   "w": 834,
+   "docW": 834,
+   "nav": [
+    89,
+    12,
+    657,
+    56
+   ],
+   "ul": [
+    96,
+    20,
+    643,
+    40
+   ],
+   "ulScroll": 643,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -5441,
+     834,
+     6517
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     758,
+     1087,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     771,
+     1099,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     776,
+     1106,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-port-light-blog",
+  {
+   "w": 834,
+   "docW": 834,
+   "nav": [
+    89,
+    12,
+    657,
+    56
+   ],
+   "ul": [
+    96,
+    20,
+    643,
+    40
+   ],
+   "ulScroll": 643,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -139,
+     834,
+     1215
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     758,
+     1087,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     771,
+     1099,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     776,
+     1106,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-port-light-post",
+  {
+   "w": 834,
+   "docW": 834,
+   "nav": [
+    89,
+    12,
+    657,
+    56
+   ],
+   "ul": [
+    96,
+    20,
+    643,
+    40
+   ],
+   "ulScroll": 643,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3052,
+     834,
+     4128
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     758,
+     1087,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     771,
+     1099,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     776,
+     1106,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-port-dark-home",
+  {
+   "w": 834,
+   "docW": 834,
+   "nav": [
+    89,
+    12,
+    657,
+    56
+   ],
+   "ul": [
+    96,
+    20,
+    643,
+    40
+   ],
+   "ulScroll": 643,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1008,
+     834,
+     2084
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     758,
+     1087,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     771,
+     1099,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     776,
+     1106,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-port-dark-pubs",
+  {
+   "w": 834,
+   "docW": 834,
+   "nav": [
+    89,
+    12,
+    657,
+    56
+   ],
+   "ul": [
+    96,
+    20,
+    643,
+    40
+   ],
+   "ulScroll": 643,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -5441,
+     834,
+     6517
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     758,
+     1087,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     771,
+     1099,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     776,
+     1106,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-land-light-home",
+  {
+   "w": 1194,
+   "docW": 1194,
+   "nav": [
+    242,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    249,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     97,
+     -1287,
+     1000,
+     2003
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1118,
+     727,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1131,
+     739,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1136,
+     746,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-land-light-pubs",
+  {
+   "w": 1194,
+   "docW": 1194,
+   "nav": [
+    242,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    249,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     97,
+     -5428,
+     1000,
+     6144
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1118,
+     727,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1131,
+     739,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1136,
+     746,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-land-light-blog",
+  {
+   "w": 1194,
+   "docW": 1194,
+   "nav": [
+    242,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    249,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     97,
+     -525,
+     1000,
+     1241
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1118,
+     727,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1131,
+     739,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1136,
+     746,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-land-light-post",
+  {
+   "w": 1194,
+   "docW": 1194,
+   "nav": [
+    242,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    249,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     97,
+     -3071,
+     1000,
+     3787
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1118,
+     727,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1131,
+     739,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1136,
+     746,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-land-dark-home",
+  {
+   "w": 1194,
+   "docW": 1194,
+   "nav": [
+    242,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    249,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     97,
+     -1287,
+     1000,
+     2003
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1118,
+     727,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1131,
+     739,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1136,
+     746,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-land-dark-pubs",
+  {
+   "w": 1194,
+   "docW": 1194,
+   "nav": [
+    242,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    249,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     97,
+     -5428,
+     1000,
+     6144
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1118,
+     727,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1131,
+     739,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1136,
+     746,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "android-light-home",
+  {
+   "w": 412,
+   "docW": 412,
+   "nav": [
+    14,
+    12,
+    384,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     21,
+     92,
+     38
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3119,
+     412,
+     3840
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     336,
+     714,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     349,
+     726,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     354,
+     733,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "android-light-pubs",
+  {
+   "w": 412,
+   "docW": 412,
+   "nav": [
+    14,
+    12,
+    384,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     21,
+     92,
+     38
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -9547,
+     412,
+     10268
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     336,
+     714,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     349,
+     726,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     354,
+     733,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "android-light-blog",
+  {
+   "w": 412,
+   "docW": 412,
+   "nav": [
+    14,
+    12,
+    384,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     21,
+     92,
+     38
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1428,
+     412,
+     2149
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     336,
+     714,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     349,
+     726,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     354,
+     733,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "android-light-post",
+  {
+   "w": 412,
+   "docW": 412,
+   "nav": [
+    14,
+    12,
+    384,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     21,
+     92,
+     38
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -4201,
+     412,
+     5138
+    ]
+   ]
+  }
+ ],
+ [
+  "android-dark-home",
+  {
+   "w": 412,
+   "docW": 412,
+   "nav": [
+    14,
+    12,
+    384,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     21,
+     92,
+     38
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3119,
+     412,
+     3840
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     336,
+     714,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     349,
+     726,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     354,
+     733,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "android-dark-pubs",
+  {
+   "w": 412,
+   "docW": 412,
+   "nav": [
+    14,
+    12,
+    384,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": [
+    "block",
+    [
+     33,
+     21,
+     92,
+     38
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -9547,
+     412,
+     10268
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     336,
+     714,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     349,
+     726,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     354,
+     733,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "mac-safari-light-home",
+  {
+   "w": 1440,
+   "docW": 1440,
+   "nav": [
+    365,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    372,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     220,
+     -1221,
+     1000,
+     2003
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1364,
+     793,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1377,
+     805,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1382,
+     812,
+     10,
+     6
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--left",
+     "fixed",
+     0,
+     0,
+     204,
+     900
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--right",
+     "fixed",
+     1236,
+     0,
+     204,
+     900
+    ]
+   ]
+  }
+ ],
+ [
+  "mac-safari-light-pubs",
+  {
+   "w": 1440,
+   "docW": 1440,
+   "nav": [
+    365,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    372,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     220,
+     -5362,
+     1000,
+     6144
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1364,
+     793,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1377,
+     805,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1382,
+     812,
+     10,
+     6
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--left",
+     "fixed",
+     0,
+     0,
+     204,
+     900
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--right",
+     "fixed",
+     1236,
+     0,
+     204,
+     900
+    ]
+   ]
+  }
+ ],
+ [
+  "mac-safari-light-blog",
+  {
+   "w": 1440,
+   "docW": 1440,
+   "nav": [
+    365,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    372,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     220,
+     -459,
+     1000,
+     1241
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1364,
+     793,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1377,
+     805,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1382,
+     812,
+     10,
+     6
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--left",
+     "fixed",
+     0,
+     0,
+     204,
+     900
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--right",
+     "fixed",
+     1236,
+     0,
+     204,
+     900
+    ]
+   ]
+  }
+ ],
+ [
+  "mac-safari-light-post",
+  {
+   "w": 1440,
+   "docW": 1440,
+   "nav": [
+    365,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    372,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     220,
+     -3005,
+     1000,
+     3787
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1364,
+     793,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1377,
+     805,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1382,
+     812,
+     10,
+     6
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--left",
+     "fixed",
+     0,
+     0,
+     204,
+     900
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--right",
+     "fixed",
+     1236,
+     0,
+     204,
+     900
+    ]
+   ]
+  }
+ ],
+ [
+  "mac-safari-dark-home",
+  {
+   "w": 1440,
+   "docW": 1440,
+   "nav": [
+    365,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    372,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     220,
+     -1221,
+     1000,
+     2003
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1364,
+     793,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1377,
+     805,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1382,
+     812,
+     10,
+     6
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--left",
+     "fixed",
+     0,
+     0,
+     204,
+     900
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--right",
+     "fixed",
+     1236,
+     0,
+     204,
+     900
+    ]
+   ]
+  }
+ ],
+ [
+  "mac-safari-dark-pubs",
+  {
+   "w": 1440,
+   "docW": 1440,
+   "nav": [
+    365,
+    12,
+    710,
+    56
+   ],
+   "ul": [
+    372,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": [
+    "none",
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     220,
+     -5362,
+     1000,
+     6144
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1364,
+     793,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1377,
+     805,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1382,
+     812,
+     10,
+     6
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--left",
+     "fixed",
+     0,
+     0,
+     204,
+     900
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--right",
+     "fixed",
+     1236,
+     0,
+     204,
+     900
+    ]
+   ]
+  }
+ ]
+]
