@@ -1,4 +1,4 @@
-# One-off performance comparison. Runs on its own pull request only; do not merge.
+# One-off performance comparison (blog post re-check). Runs on its own pull request only; do not merge.
 name: Lighthouse comparison
 
 on:
