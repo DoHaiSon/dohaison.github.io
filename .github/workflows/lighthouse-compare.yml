@@ -8,7 +8,6 @@ on:
 
 jobs:
   compare:
-    if: false # paused while the WebKit screenshot workflow runs
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
