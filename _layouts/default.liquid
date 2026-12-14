@@ -16,7 +16,7 @@
   </head>
 
   <!-- Body -->
-  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
+  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}{% if site.liquid_glass.enabled %} liquid-glass{% endif %}"{% if site.liquid_glass.enabled and site.liquid_glass.background != false %} data-lg-scene="tracking"{% endif %}>
     <!-- Header -->
     {% include header.liquid %}
 
@@ -73,5 +73,9 @@
     {% include scripts/jekyll_tabs.liquid %}
     {% include scripts/back_to_top.liquid %}
     {% include scripts/search.liquid %}
+    {% include scripts/translate.liquid %}
+    {% if site.liquid_glass.enabled and site.liquid_glass.background != false %}
+      <script defer src="{{ '/assets/js/liquid-glass.js' | relative_url | bust_file_cache }}"></script>
+    {% endif %}
   </body>
 </html>

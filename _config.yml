@@ -32,6 +32,45 @@ repo_trophies:
   theme_light: flat # https://github.com/ryo-ma/github-profile-trophy
   theme_dark: gitdimmed # https://github.com/ryo-ma/github-profile-trophy
 
+# Liquid Glass skin (_sass/_liquid_glass.scss). Set enabled: false for the stock al-folio look.
+liquid_glass:
+  enabled: true # false: stock al-folio look
+  background: true # false: plain background without the interactive tracking scene
+
+# -----------------------------------------------------------------------------
+# Page translation (assets/js/translate.js)
+# -----------------------------------------------------------------------------
+# A translate button in the navbar. Nothing is translated when a page opens: when a
+# visitor picks a language, the current page is translated live in the browser with
+# Google Translate's free public endpoint (no API key, no files to keep up to date).
+# If that fails, a pop-up explains why and the original page stays as it is.
+translate:
+  enabled: true # true: show the translate button; false: no button, no script
+  source: en
+  languages:
+    - { code: en, name: English, label: Original }
+    - { code: vi, name: Tiếng Việt, label: Vietnamese }
+    - { code: zh-CN, name: 简体中文, label: Chinese }
+    - { code: ja, name: 日本語, label: Japanese }
+    - { code: ko, name: 한국어, label: Korean }
+    - { code: fr, name: Français, label: French }
+    - { code: de, name: Deutsch, label: German }
+    - { code: es, name: Español, label: Spanish }
+
+# -----------------------------------------------------------------------------
+# AI view (/ai/, /llms.txt, /llms-full.txt, /ai/*.json, /ai/**/*.md)
+# -----------------------------------------------------------------------------
+# A text-first copy of the site for AI assistants and crawlers, with a Human / AI
+# switch in the navbar, like https://dylantao.github.io/ai/
+ai_mode:
+  enabled: true # false: no /ai/ page, no llms.txt or AI files, no Human/AI switch
+  show_switch: true # false: keep the AI files but hide the Human/AI switch in the navbar
+  # The AI view (/ai/, /llms.txt, /llms-full.txt, /ai/*.md, publications.json) is
+  # rebuilt from the site's own content on every build and deploy. The summary
+  # is generated from the About page; write one here only to override it.
+  summary:
+  allow_ai_crawlers: true # lists AI crawlers as allowed in robots.txt
+
 # -----------------------------------------------------------------------------
 # RSS Feed
 # -----------------------------------------------------------------------------
@@ -286,7 +325,7 @@ sass:
 # -----------------------------------------------------------------------------
 
 jekyll-minifier:
-  exclude: ["robots.txt", "assets/js/search/*.js"]
+  exclude: ["robots.txt", "llms.txt", "assets/js/search/*.js"]
   uglifier_args:
     harmony: true
 

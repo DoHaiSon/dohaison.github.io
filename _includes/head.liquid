@@ -66,6 +66,11 @@
   <link rel="shortcut icon" href="{{ site.icon | prepend: '/assets/img/' | relative_url | bust_file_cache}}">
 {% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url | bust_css_cache }}">
+{% if site.ai_mode.enabled %}
+  <!-- Machine-readable versions of this site (see /ai/ and /llms.txt) -->
+  <link rel="alternate" type="text/html" href="{{ '/ai/' | relative_url }}" title="AI-readable profile">
+  <link rel="alternate" type="text/plain" href="{{ '/llms.txt' | relative_url }}" title="llms.txt">
+{% endif %}
 <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
 
 <!-- Dark Mode -->

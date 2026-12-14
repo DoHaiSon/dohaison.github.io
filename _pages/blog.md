@@ -110,6 +110,8 @@ pagination:
     {% endif %}
 
     {% for post in postlist %}
+    {%- comment -%} Posts may set either `thumbnail:` (al-folio) or `img:` {%- endcomment -%}
+    {%- assign post_thumb = post.thumbnail | default: post.img -%}
 
     {% if post.external_source == blank %}
       {% assign read_time = post.content | number_of_words | divided_by: 180 | plus: 1 %}
@@ -122,7 +124,7 @@ pagination:
 
     <li>
 
-{% if post.thumbnail %}
+{% if post_thumb %}
 
 <div class="row">
           <div class="col-sm-9">
@@ -174,12 +176,12 @@ pagination:
           {% endif %}
     </p>
 
-{% if post.thumbnail %}
+{% if post_thumb %}
 
 </div>
 
   <div class="col-sm-3">
-    <img class="card-img" src="{{post.thumbnail | relative_url}}" style="object-fit: cover; height: 90%" alt="image">
+    <img class="card-img" src="{{ post_thumb | relative_url }}" style="object-fit: cover; height: 90%" alt="image">
   </div>
 </div>
 {% endif %}
