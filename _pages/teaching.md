@@ -46,3 +46,19 @@ nav: true
   </div>
   {% endfor %}
 </section>
+
+<section class="teach-section">
+  <h2 class="teach-heading"><i class="ti ti-users"></i> Alumni</h2>
+  {% for grp in t.alumni %}
+  <div class="teach-place">
+    <h3 class="teach-inst">{{ grp.group }}</h3>
+    <ul class="alumni-list">
+      {% for a in grp.people %}
+      <li class="alumni-item">
+        <span class="teach-icon alumni-icon"><i class="ti ti-user"></i></span><span class="alumni-name">{{ a.name }}</span><span class="teach-sep"> · </span><span class="alumni-meta">{{ a.place }}, {{ a.year }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>

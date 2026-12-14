@@ -1880,3 +1880,39 @@ ul.join-tags {
     background: color-mix(in srgb, var(--lg-accent, var(--global-theme-color)) 12%, transparent);
   }
 }
+
+// Teaching: alumni
+ul.alumni-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+}
+
+.alumni-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 0.75rem;
+  align-items: center;
+  padding: 0.75rem 0.9rem;
+  border-radius: 18px;
+  background: var(--lg-glass-bg-soft);
+  border: 1px solid var(--lg-glass-border);
+
+  .alumni-icon {
+    grid-row: 1 / span 2;
+  }
+
+  .alumni-name {
+    font-weight: 600;
+    color: var(--global-text-color);
+  }
+
+  .alumni-meta {
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+  }
+}

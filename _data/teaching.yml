@@ -66,3 +66,13 @@ templates:
     downloads:
       - label: LaTeX
         url: https://github.com/DoHaiSon/Beamer_template/archive/refs/heads/master.zip
+
+alumni:
+  - group: Undergraduate students
+    people:
+      - name: Mai Thi Kim Loan
+        place: VNU-UET
+        year: 2024
+      - name: Chu Tam Vu
+        place: VNU-UET
+        year: 2026
