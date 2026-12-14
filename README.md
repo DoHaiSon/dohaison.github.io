@@ -81,6 +81,8 @@ All switches are in `_config.yml`.
 | `ai_mode.allow_ai_crawlers`                | Lists AI crawlers as allowed in `robots.txt`.                                      |
 | `new_tab_links.enabled`                    | On computers, links to other sites and files (PDF, images) open in a new tab.      |
 | `enable_publication_badges.google_scholar` | Shows the "Cited by" count on each paper.                                         |
+| `navbar_name`                              | `mobile` shows your name in the navbar only on phones held upright, where the menu folds into a button. `true` shows it on every page but the homepage, `false` never. |
+| `auto_webp`                                | `false` stops plain images in posts and pages (`![alt](/assets/img/...)`) from getting small WebP copies. On by default when `imagemagick.enabled` is on. |
 
 ### Page translation
 

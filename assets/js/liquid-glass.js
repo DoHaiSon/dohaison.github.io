@@ -476,3 +476,34 @@
     wake();
   }
 })();
+
+// Scroll progress line: keep it on the straight part of the navbar capsule's bottom edge,
+// so it never runs past the rounded ends (al-folio draws it across the whole window).
+(function () {
+  "use strict";
+  var bar = document.getElementById("progress");
+  var cap = document.querySelector("#navbar.fixed-top > .container");
+  if (!bar || !cap || !document.body.classList.contains("liquid-glass")) return;
+  var root = document.documentElement.style;
+  var queued = false;
+  function place() {
+    queued = false;
+    var r = cap.getBoundingClientRect();
+    var radius = parseFloat(getComputedStyle(cap).borderBottomLeftRadius) || 0;
+    var inset = Math.min(radius, r.height / 2);
+    root.setProperty("--lg-progress-top", Math.round(r.bottom - 4) + "px");
+    root.setProperty("--lg-progress-left", Math.round(r.left + inset) + "px");
+    root.setProperty("--lg-progress-width", Math.max(0, Math.round(r.width - 2 * inset)) + "px");
+    bar.classList.add("lg-progress-placed");
+  }
+  function queue() {
+    if (!queued) {
+      queued = true;
+      requestAnimationFrame(place);
+    }
+  }
+  place();
+  window.addEventListener("resize", queue);
+  window.addEventListener("load", queue);
+  if (window.ResizeObserver) new ResizeObserver(queue).observe(cap);
+})();
