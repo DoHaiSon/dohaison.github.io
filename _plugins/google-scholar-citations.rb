@@ -10,16 +10,37 @@ module Jekyll
 
     attr_reader :missing
 
+    # Citation counts are optional: when they cannot be fetched, the build
+    # goes on and every badge shows N/A instead of failing the whole site.
     def initialize(scholar_id, api_key)
-      raise Jekyll::Errors::FatalException, 'Google Scholar: scholar_userid is missing' if scholar_id.to_s.empty?
       @scholar_id = scholar_id
       @api_key = api_key
       @counts = {}
       @missing = []
-      api_key.to_s.empty? ? fetch_scholar : fetch_all
+      @failed = false
+      if scholar_id.to_s.empty?
+        give_up('scholar_userid is missing in _config.yml')
+        return
+      end
+      if api_key.to_s.empty?
+        Jekyll.logger.warn 'Google Scholar:', 'SERPAPI_KEY is not set; trying Google Scholar directly'
+        fetch_scholar
+      else
+        fetch_all
+      end
+    rescue Jekyll::Errors::FatalException => e
+      give_up(e.message.delete_prefix('Google Scholar: '))
+    rescue StandardError => e
+      give_up("request failed (#{e.class})")
+    end
+
+    def failed?
+      @failed
     end
 
     def count(scholar_id, article_id)
+      return 'N/A' if @failed
+
       unless scholar_id == @scholar_id && @counts.key?(article_id)
         @missing << article_id.to_s unless @missing.include?(article_id.to_s)
         return 'N/A'
@@ -29,6 +50,12 @@ module Jekyll
     end
 
     private
+
+    def give_up(reason)
+      @failed = true
+      @counts = {}
+      Jekyll.logger.warn 'Google Scholar:', "#{reason}. Citation badges will show N/A."
+    end
 
     def fetch_scholar
       start = 0
@@ -90,17 +117,13 @@ module Jekyll
 
         articles.each do |article|
           id = article.is_a?(Hash) && article['citation_id']
-          cited_by = article.is_a?(Hash) && article['cited_by']
-          count = cited_by.is_a?(Hash) && cited_by['value']
-          unless id.is_a?(String) && id.start_with?("#{@scholar_id}:") &&
-                 count.is_a?(Integer) && count >= 0
-            raise Jekyll::Errors::FatalException, 'Google Scholar: SerpApi returned an invalid article or citation count'
-          end
+          count = citation_count(article.is_a?(Hash) ? article['cited_by'] : nil)
+          # An article SerpApi can't describe is skipped; its badge shows N/A.
+          next unless id.is_a?(String) && id.start_with?("#{@scholar_id}:") && count
 
           article_id = id.delete_prefix("#{@scholar_id}:")
-          if article_id.empty? || @counts.key?(article_id)
-            raise Jekyll::Errors::FatalException, 'Google Scholar: SerpApi returned a duplicate or empty article ID'
-          end
+          next if article_id.empty? || @counts.key?(article_id)
+
           @counts[article_id] = count
         end
 
@@ -119,6 +142,19 @@ module Jekyll
       end
     rescue URI::InvalidURIError, ArgumentError
       raise Jekyll::Errors::FatalException, 'Google Scholar: invalid SerpApi pagination URL'
+    end
+
+    # SerpApi leaves out cited_by, or its value, for an article with no citations yet.
+    def citation_count(cited_by)
+      return 0 if cited_by.nil?
+      return nil unless cited_by.is_a?(Hash)
+
+      value = cited_by['value']
+      return 0 if value.nil?
+      return value if value.is_a?(Integer) && value >= 0
+      return value.delete(',').to_i if value.is_a?(String) && value.match?(/\A\d[\d,]*\z/)
+
+      nil
     end
 
     def fetch_page(start)
@@ -156,6 +192,8 @@ module Jekyll
       return 'N/A' unless Jekyll.env == 'production'
 
       counts = context.registers[:site].config['google_scholar_citation_counts']
+      return 'N/A' unless counts
+
       counts.count(context[@scholar_id], context[@article_id])
     end
   end
@@ -170,8 +208,8 @@ end
 
 Jekyll::Hooks.register :site, :post_render do |site|
   counts = site.config['google_scholar_citation_counts']
-  if counts && !counts.missing.empty?
-    raise Jekyll::Errors::FatalException, "Google Scholar: articles not found in SerpApi results: #{counts.missing.join(', ')}"
+  if counts && !counts.failed? && !counts.missing.empty?
+    Jekyll.logger.warn 'Google Scholar:', "articles not found in the profile (badges show N/A): #{counts.missing.join(', ')}"
   end
 end
 
