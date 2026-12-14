@@ -1,0 +1,2354 @@
+[
+ [
+  "iphone-light-home",
+  {
+   "w": 393,
+   "docW": 393,
+   "nav": [
+    14,
+    12,
+    365,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3287,
+     393,
+     3874
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-light-pubs",
+  {
+   "w": 393,
+   "docW": 393,
+   "nav": [
+    14,
+    12,
+    365,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -9831,
+     393,
+     10418
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-light-blog",
+  {
+   "w": 393,
+   "docW": 393,
+   "nav": [
+    14,
+    12,
+    365,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1576,
+     393,
+     2163
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-light-post",
+  "TimeoutError: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://dohaison.github.io/blog/2026/PMV-GLMB/\", waiting until \"load\"\n"
+ ],
+ [
+  "iphone-dark-home",
+  {
+   "w": 393,
+   "docW": 393,
+   "nav": [
+    14,
+    12,
+    365,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3287,
+     393,
+     3874
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-dark-pubs",
+  {
+   "w": 393,
+   "docW": 393,
+   "nav": [
+    14,
+    12,
+    365,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -9831,
+     393,
+     10418
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-land-light-home",
+  {
+   "w": 734,
+   "docW": 734,
+   "nav": [
+    14,
+    12,
+    706,
+    56
+   ],
+   "ul": [
+    37,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1938,
+     734,
+     2209
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     658,
+     236,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-land-light-pubs",
+  {
+   "w": 734,
+   "docW": 734,
+   "nav": [
+    14,
+    12,
+    706,
+    56
+   ],
+   "ul": [
+    37,
+    20,
+    697,
+    40
+   ],
+   "ulScroll": 697,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -6629,
+     734,
+     6900
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     658,
+     236,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-land-light-blog",
+  {
+   "w": 734,
+   "docW": 734,
+   "nav": [
+    14,
+    12,
+    706,
+    56
+   ],
+   "ul": [
+    37,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -936,
+     734,
+     1207
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     658,
+     236,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-land-light-post",
+  {
+   "w": 734,
+   "docW": 734,
+   "nav": [
+    14,
+    12,
+    706,
+    56
+   ],
+   "ul": [
+    37,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -4060,
+     734,
+     4331
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     658,
+     236,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-land-dark-home",
+  {
+   "w": 734,
+   "docW": 734,
+   "nav": [
+    14,
+    12,
+    706,
+    56
+   ],
+   "ul": [
+    37,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1938,
+     734,
+     2209
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     658,
+     236,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "iphone-land-dark-pubs",
+  {
+   "w": 734,
+   "docW": 734,
+   "nav": [
+    14,
+    12,
+    706,
+    56
+   ],
+   "ul": [
+    37,
+    20,
+    697,
+    40
+   ],
+   "ulScroll": 697,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -6629,
+     734,
+     6900
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     658,
+     236,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-port-light-home",
+  {
+   "w": 810,
+   "docW": 810,
+   "nav": [
+    14,
+    12,
+    782,
+    56
+   ],
+   "ul": [
+    91,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1140,
+     810,
+     2148
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     734,
+     973,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-port-light-pubs",
+  {
+   "w": 810,
+   "docW": 810,
+   "nav": [
+    14,
+    12,
+    782,
+    56
+   ],
+   "ul": [
+    90,
+    20,
+    697,
+    40
+   ],
+   "ulScroll": 697,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -5724,
+     810,
+     6732
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     734,
+     973,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-port-light-blog",
+  {
+   "w": 810,
+   "docW": 810,
+   "nav": [
+    14,
+    12,
+    782,
+    56
+   ],
+   "ul": [
+    91,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -205,
+     810,
+     1213
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     734,
+     973,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-port-light-post",
+  {
+   "w": 810,
+   "docW": 810,
+   "nav": [
+    14,
+    12,
+    782,
+    56
+   ],
+   "ul": [
+    91,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3143,
+     810,
+     4151
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     734,
+     973,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-port-dark-home",
+  {
+   "w": 810,
+   "docW": 810,
+   "nav": [
+    14,
+    12,
+    782,
+    56
+   ],
+   "ul": [
+    91,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1140,
+     810,
+     2148
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     734,
+     973,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-port-dark-pubs",
+  {
+   "w": 810,
+   "docW": 810,
+   "nav": [
+    14,
+    12,
+    782,
+    56
+   ],
+   "ul": [
+    90,
+    20,
+    697,
+    40
+   ],
+   "ulScroll": 697,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -5724,
+     810,
+     6732
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     734,
+     973,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-land-light-home",
+  {
+   "w": 1080,
+   "docW": 1080,
+   "nav": [
+    40,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    335,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     40,
+     -1264,
+     1000,
+     2002
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1004,
+     703,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-land-light-pubs",
+  {
+   "w": 1080,
+   "docW": 1080,
+   "nav": [
+    40,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    334,
+    20,
+    697,
+    40
+   ],
+   "ulScroll": 697,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     40,
+     -5405,
+     1000,
+     6143
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1004,
+     703,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-land-light-blog",
+  {
+   "w": 1080,
+   "docW": 1080,
+   "nav": [
+    40,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    335,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     40,
+     -502,
+     1000,
+     1240
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1004,
+     703,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-land-light-post",
+  {
+   "w": 1080,
+   "docW": 1080,
+   "nav": [
+    40,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    335,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     40,
+     -3271,
+     1000,
+     4009
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1004,
+     703,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-land-dark-home",
+  {
+   "w": 1080,
+   "docW": 1080,
+   "nav": [
+    40,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    335,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     40,
+     -1264,
+     1000,
+     2002
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1004,
+     703,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipad-land-dark-pubs",
+  {
+   "w": 1080,
+   "docW": 1080,
+   "nav": [
+    40,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    334,
+    20,
+    697,
+    40
+   ],
+   "ulScroll": 697,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     40,
+     -5405,
+     1000,
+     6143
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1004,
+     703,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-port-light-home",
+  {
+   "w": 834,
+   "docW": 834,
+   "nav": [
+    14,
+    12,
+    806,
+    56
+   ],
+   "ul": [
+    115,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -962,
+     834,
+     2084
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     758,
+     1087,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-port-light-pubs",
+  {
+   "w": 834,
+   "docW": 834,
+   "nav": [
+    14,
+    12,
+    806,
+    56
+   ],
+   "ul": [
+    114,
+    20,
+    697,
+    40
+   ],
+   "ulScroll": 697,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -5395,
+     834,
+     6517
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     758,
+     1087,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-port-light-blog",
+  {
+   "w": 834,
+   "docW": 834,
+   "nav": [
+    14,
+    12,
+    806,
+    56
+   ],
+   "ul": [
+    115,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -93,
+     834,
+     1215
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     758,
+     1087,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-port-light-post",
+  {
+   "w": 834,
+   "docW": 834,
+   "nav": [
+    14,
+    12,
+    806,
+    56
+   ],
+   "ul": [
+    115,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3004,
+     834,
+     4126
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     758,
+     1087,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-port-dark-home",
+  {
+   "w": 834,
+   "docW": 834,
+   "nav": [
+    14,
+    12,
+    806,
+    56
+   ],
+   "ul": [
+    115,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -962,
+     834,
+     2084
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     758,
+     1087,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-port-dark-pubs",
+  {
+   "w": 834,
+   "docW": 834,
+   "nav": [
+    14,
+    12,
+    806,
+    56
+   ],
+   "ul": [
+    114,
+    20,
+    697,
+    40
+   ],
+   "ulScroll": 697,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -5395,
+     834,
+     6517
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     758,
+     1087,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-land-light-home",
+  {
+   "w": 1194,
+   "docW": 1194,
+   "nav": [
+    97,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    392,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     97,
+     -1241,
+     1000,
+     2003
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1118,
+     727,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-land-light-pubs",
+  {
+   "w": 1194,
+   "docW": 1194,
+   "nav": [
+    97,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    391,
+    20,
+    697,
+    40
+   ],
+   "ulScroll": 697,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     97,
+     -5382,
+     1000,
+     6144
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1118,
+     727,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-land-light-blog",
+  {
+   "w": 1194,
+   "docW": 1194,
+   "nav": [
+    97,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    392,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     97,
+     -479,
+     1000,
+     1241
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1118,
+     727,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-land-light-post",
+  {
+   "w": 1194,
+   "docW": 1194,
+   "nav": [
+    97,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    392,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     97,
+     -3247,
+     1000,
+     4009
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1118,
+     727,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-land-dark-home",
+  {
+   "w": 1194,
+   "docW": 1194,
+   "nav": [
+    97,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    392,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     97,
+     -1241,
+     1000,
+     2003
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1118,
+     727,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "ipadpro-land-dark-pubs",
+  {
+   "w": 1194,
+   "docW": 1194,
+   "nav": [
+    97,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    391,
+    20,
+    697,
+    40
+   ],
+   "ulScroll": 697,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     97,
+     -5382,
+     1000,
+     6144
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1118,
+     727,
+     46,
+     46
+    ]
+   ]
+  }
+ ],
+ [
+  "android-light-home",
+  {
+   "w": 412,
+   "docW": 412,
+   "nav": [
+    14,
+    12,
+    384,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3091,
+     412,
+     3812
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     336,
+     714,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     349,
+     726,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     354,
+     733,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "android-light-pubs",
+  {
+   "w": 412,
+   "docW": 412,
+   "nav": [
+    14,
+    12,
+    384,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -9234,
+     412,
+     9955
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     336,
+     714,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     349,
+     726,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     354,
+     733,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "android-light-blog",
+  {
+   "w": 412,
+   "docW": 412,
+   "nav": [
+    14,
+    12,
+    384,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -1428,
+     412,
+     2149
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     336,
+     714,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     349,
+     726,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     354,
+     733,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "android-light-post",
+  {
+   "w": 412,
+   "docW": 412,
+   "nav": [
+    14,
+    12,
+    384,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -4199,
+     412,
+     5136
+    ]
+   ]
+  }
+ ],
+ [
+  "android-dark-home",
+  {
+   "w": 412,
+   "docW": 412,
+   "nav": [
+    14,
+    12,
+    384,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -3091,
+     412,
+     3812
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     336,
+     714,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     349,
+     726,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     354,
+     733,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "android-dark-pubs",
+  {
+   "w": 412,
+   "docW": 412,
+   "nav": [
+    14,
+    12,
+    384,
+    56
+   ],
+   "ul": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ulScroll": 0,
+   "toggler": "block",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     0,
+     -9234,
+     412,
+     9955
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     336,
+     714,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     349,
+     726,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     354,
+     733,
+     10,
+     6
+    ]
+   ]
+  }
+ ],
+ [
+  "mac-safari-light-home",
+  {
+   "w": 1440,
+   "docW": 1440,
+   "nav": [
+    220,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    515,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     220,
+     -1221,
+     1000,
+     2003
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1364,
+     793,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1377,
+     805,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1382,
+     812,
+     10,
+     6
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--left",
+     "fixed",
+     0,
+     0,
+     204,
+     900
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--right",
+     "fixed",
+     1236,
+     0,
+     204,
+     900
+    ]
+   ]
+  }
+ ],
+ [
+  "mac-safari-light-pubs",
+  {
+   "w": 1440,
+   "docW": 1440,
+   "nav": [
+    220,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    514,
+    20,
+    697,
+    40
+   ],
+   "ulScroll": 697,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     220,
+     -5362,
+     1000,
+     6144
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1364,
+     793,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1377,
+     805,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1382,
+     812,
+     10,
+     6
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--left",
+     "fixed",
+     0,
+     0,
+     204,
+     900
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--right",
+     "fixed",
+     1236,
+     0,
+     204,
+     900
+    ]
+   ]
+  }
+ ],
+ [
+  "mac-safari-light-blog",
+  {
+   "w": 1440,
+   "docW": 1440,
+   "nav": [
+    220,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    515,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     220,
+     -459,
+     1000,
+     1241
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1364,
+     793,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1377,
+     805,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1382,
+     812,
+     10,
+     6
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--left",
+     "fixed",
+     0,
+     0,
+     204,
+     900
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--right",
+     "fixed",
+     1236,
+     0,
+     204,
+     900
+    ]
+   ]
+  }
+ ],
+ [
+  "mac-safari-light-post",
+  {
+   "w": 1440,
+   "docW": 1440,
+   "nav": [
+    220,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    515,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     220,
+     -3227,
+     1000,
+     4009
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1364,
+     793,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1377,
+     805,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1382,
+     812,
+     10,
+     6
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--left",
+     "fixed",
+     0,
+     0,
+     204,
+     900
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--right",
+     "fixed",
+     1236,
+     0,
+     204,
+     900
+    ]
+   ]
+  }
+ ],
+ [
+  "mac-safari-dark-home",
+  {
+   "w": 1440,
+   "docW": 1440,
+   "nav": [
+    220,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    515,
+    20,
+    696,
+    40
+   ],
+   "ulScroll": 696,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     220,
+     -1221,
+     1000,
+     2003
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1364,
+     793,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1377,
+     805,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1382,
+     812,
+     10,
+     6
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--left",
+     "fixed",
+     0,
+     0,
+     204,
+     900
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--right",
+     "fixed",
+     1236,
+     0,
+     204,
+     900
+    ]
+   ]
+  }
+ ],
+ [
+  "mac-safari-dark-pubs",
+  {
+   "w": 1440,
+   "docW": 1440,
+   "nav": [
+    220,
+    12,
+    1000,
+    56
+   ],
+   "ul": [
+    514,
+    20,
+    697,
+    40
+   ],
+   "ulScroll": 697,
+   "toggler": "none",
+   "brand": null,
+   "below": [
+    [
+     "DIV",
+     "",
+     "container mt-5",
+     "static",
+     220,
+     -5362,
+     1000,
+     6144
+    ],
+    [
+     "DIV",
+     "back-to-top",
+     "",
+     "fixed",
+     1364,
+     793,
+     46,
+     46
+    ],
+    [
+     "svg",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1377,
+     805,
+     20,
+     20
+    ],
+    [
+     "path",
+     "",
+     "[object SVGAnimatedString]",
+     "static",
+     1382,
+     812,
+     10,
+     6
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--left",
+     "fixed",
+     0,
+     0,
+     204,
+     900
+    ],
+    [
+     "CANVAS",
+     "",
+     "lg-scene lg-scene--right",
+     "fixed",
+     1236,
+     0,
+     204,
+     900
+    ]
+   ]
+  }
+ ]
+]
