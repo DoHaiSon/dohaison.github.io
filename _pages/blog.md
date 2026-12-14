@@ -2,8 +2,7 @@
 layout: default
 permalink: /blog/
 title: Blog
-nav: true
-nav_order: 5
+nav: false # still reachable at /blog/ and from the home page
 pagination:
   enabled: true
   collection: posts

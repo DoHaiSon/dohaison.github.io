@@ -19,7 +19,7 @@ module Jekyll
       @missing = []
       @failed = false
       if scholar_id.to_s.empty?
-        give_up('scholar_userid is missing in _config.yml')
+        give_up('scholar_citations_userid (or scholar_userid) is missing in _config.yml')
         return
       end
       if api_key.to_s.empty?
@@ -202,7 +202,7 @@ end
 Jekyll::Hooks.register :site, :after_init do |site|
   if Jekyll.env == 'production' && site.config.dig('enable_publication_badges', 'google_scholar')
     site.config['google_scholar_citation_counts'] =
-      Jekyll::GoogleScholarCitationCounts.new(site.config['scholar_userid'], ENV['SERPAPI_KEY'])
+      Jekyll::GoogleScholarCitationCounts.new((site.config['scholar_citations_userid'] || site.config['scholar_userid']), ENV['SERPAPI_KEY'])
   end
 end
 

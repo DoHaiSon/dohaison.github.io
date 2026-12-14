@@ -140,7 +140,7 @@ pinterest_id: # your pinterest id
 publons_id: # your ID on Publons
 quora_username: # your Quora username
 research_gate_profile: # your profile on ResearchGate
-scholar_userid: 8LqmCjAAAAAJ # your Google Scholar ID
+scholar_userid: # your Google Scholar ID; leave empty to hide the Google Scholar icon (citation counts use scholar_citations_userid below)
 scopus_id: # your profile on Scopus
 semanticscholar_id: # your Semantic Scholar ID
 spotify_id: # your spotify id
@@ -391,6 +391,9 @@ enable_publication_badges:
   dimensions: false # Dimensions badge (Customization options: https://badge.dimensions.ai/)
   google_scholar: true # Google Scholar badge (https://scholar.google.com/intl/en/scholar/citations.html)
   inspirehep: false # Inspire HEP badge (https://help.inspirehep.net/knowledge-base/citation-metrics/)
+
+# Google Scholar ID used only for the "Cited by" counts on publications (not shown as a social icon)
+scholar_citations_userid: 8LqmCjAAAAAJ
 
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:

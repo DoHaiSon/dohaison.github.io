@@ -91,7 +91,7 @@
     }
   }
 
-  function spawn(side, atEdge) {
+  function spawn(side, atEdge, fadeIn) {
     var t = {
       id: nextId++,
       x: Math.random() * side.w,
@@ -100,7 +100,7 @@
       vy: 0,
       trail: [],
       lastDrop: -1e9,
-      life: atEdge ? 0 : 1,
+      life: atEdge || fadeIn ? 0 : 1,
       dying: false,
       seen: 0, // detection weight 0..1, smooths boxes in and out
       ttl: 40 + Math.random() * 80, // seconds until it dies out
@@ -117,6 +117,35 @@
     t.vx = Math.cos(a) * speed;
     t.vy = Math.sin(a) * speed;
     side.targets.push(t);
+    return t;
+  }
+
+  // one target splits into 2 or 3 that drift apart from the same spot
+  function split(side, parent) {
+    var n = Math.random() < 0.6 ? 1 : 2;
+    var sp = Math.sqrt(parent.vx * parent.vx + parent.vy * parent.vy);
+    var base = Math.atan2(parent.vy, parent.vx);
+    for (var j = 0; j < n; j++) {
+      var child = spawn(side, false, true);
+      var a = base + (j === 0 ? 1 : -1) * (0.45 + Math.random() * 0.4);
+      child.x = parent.x;
+      child.y = parent.y;
+      child.vx = Math.cos(a) * sp;
+      child.vy = Math.sin(a) * sp;
+      child.shape = parent.shape;
+      child.life = 0.35;
+    }
+    // the parent bends the other way so the pieces separate
+    var pa = base + (n === 1 ? -1 : 0) * (0.45 + Math.random() * 0.4);
+    parent.vx = Math.cos(pa) * sp;
+    parent.vy = Math.sin(pa) * sp;
+  }
+
+  function pick(ts) {
+    var live = ts.filter(function (t) {
+      return !t.dying && t.life > 0.9;
+    });
+    return live.length ? live[(Math.random() * live.length) | 0] : null;
   }
 
   function populate(side) {
@@ -240,6 +269,19 @@
     }
     // births keep the count steady
     if (ts.length < side.want && Math.random() < dt * 0.8) spawn(side, true);
+
+    // random events, as in a multi-target scene: a target appears out of the background,
+    // one vanishes, or one splits into 2 or 3
+    var room = side.want + 4 - ts.length;
+    if (room > 0 && Math.random() < dt * 0.15) spawn(side, false, true);
+    if (Math.random() < dt * (ts.length > side.want ? 0.25 : 0.08)) {
+      var gone = pick(ts);
+      if (gone) gone.dying = true;
+    }
+    if (room > 2 && Math.random() < dt * 0.1) {
+      var parent = pick(ts);
+      if (parent) split(side, parent);
+    }
 
     // clutter: false alarms inside the sensor field
     var cl = side.clutter;

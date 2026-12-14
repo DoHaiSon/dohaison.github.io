@@ -43,7 +43,7 @@
             {% if site.github_username %}"https://github.com/{{ site.github_username }}",{% endif %}
             {% if site.youtube_id %}"https://www.youtube.com/@{{ site.youtube_id }}",{% endif %}
             {% if site.orcid_id %}"https://orcid.org/{{ site.orcid_id }}",{% endif %}
-            "https://scholar.google.com/citations?user={{ site.scholar_userid }}"
+            "https://scholar.google.com/citations?user={{ site.scholar_citations_userid | default: site.scholar_userid }}"
           ]
         },
         "hasPart": [
@@ -163,7 +163,7 @@
           <dd><a href="{{ base }}/">{{ base }}/</a></dd>
           <dt>Profiles</dt>
           <dd>
-            {% if site.scholar_userid %}<a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a>{% endif %}
+            {% assign ai_gs = site.scholar_citations_userid | default: site.scholar_userid %}{% if ai_gs %}<a href="https://scholar.google.com/citations?user={{ ai_gs }}">Google Scholar</a>{% endif %}
             {% if site.github_username %} · <a href="https://github.com/{{ site.github_username }}">GitHub</a>{% endif %}
             {% if site.orcid_id %} · <a href="https://orcid.org/{{ site.orcid_id }}">ORCID</a>{% endif %}
             {% if site.linkedin_username %} · <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}">LinkedIn</a>{% endif %}
