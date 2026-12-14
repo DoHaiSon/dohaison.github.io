@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I am a PhD student at **<a href="https://www.curtin.edu.au/">Curtin University</a>**.
+I am pursuing a PhD at **<a href="https://www.curtin.edu.au/">Curtin University</a>**.
