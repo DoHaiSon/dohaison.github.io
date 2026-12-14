@@ -4,8 +4,9 @@ permalink: /publications/
 title: Publications
 description:
 nav: true
-nav_order: 4
+nav_order: 3
 sortby: true        # true: Sort by types | false: Sort by years
+sort_toggle: true   # show the "By type / By year" switch (needs sortby: true)
 years: [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019]
 sections:
   - bibquery: "@preprint"
@@ -24,12 +25,22 @@ sections:
 <!-- Bibsearch Feature -->
 
 <div class="publications">
+<div class="pub-toolbar">
     <a href="https://scholar.google.com/citations?user=8LqmCjAAAAAJ"><b>Google Scholar Profile</b></a>
-    <p></p>
+{%- if page.sortby and page.sort_toggle %}
+    <div class="pub-sort">
+      <span class="pub-sort-label">Sort</span>
+      <div class="lg-segmented" role="group" aria-label="Sort publications">
+        <a role="button" tabindex="0" data-sort="type" class="is-active" aria-pressed="true"><i class="ti ti-category"></i>By type</a>
+        <a role="button" tabindex="0" data-sort="year" aria-pressed="false"><i class="ti ti-calendar"></i>By year</a>
+      </div>
+    </div>
+{%- endif %}
+</div>
 
 {% include bib_search.liquid %}
 
-<div class="publications">
+<div class="publications" id="pub-by-type">
 
 {%- if page.sortby -%}
     {%- for section in page.sections %}
@@ -61,12 +72,10 @@ sections:
 
 </div>
 
-<p style="border-top: 1px solid #2698BA; padding-top: 1em"></p>
-<p>Nat. Ws : National Workshop article / poster</p>
-<p>Nat. Conf. : National Conference article / poster</p>
-<p>Nat. Jour. : National Journal article</p>
-<p>Int. Ws : International Workshop article / poster</p>
-<p>Int. Conf. : International Conference article / poster</p>
-<p>Int. Jour. : International Journal article</p>
+{%- if page.sortby and page.sort_toggle %}
+<div class="publications" id="pub-by-year" hidden></div>
+<script src="{{ '/assets/js/pub-sort.js' | relative_url | bust_file_cache }}"></script>
+{%- endif %}
+
 
 </div>

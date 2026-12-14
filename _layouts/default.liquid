@@ -16,7 +16,7 @@
   </head>
 
   <!-- Body -->
-  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}{% if site.liquid_glass.enabled %} liquid-glass{% endif %}"{% if site.liquid_glass.enabled and site.liquid_glass.background != false %} data-lg-scene="tracking"{% endif %}>
+  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}{% if site.liquid_glass.enabled %} liquid-glass{% if site.liquid_glass.style != 'depth' %} lg-flat{% endif %}{% endif %}"{% if site.liquid_glass.enabled and site.liquid_glass.background != false %} data-lg-scene="tracking"{% endif %}>
     <!-- Header -->
     {% include header.liquid %}
 

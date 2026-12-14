@@ -3,49 +3,46 @@ layout: page
 permalink: /teaching/
 title: Teaching
 description: Materials for courses own taught.
-nav_order: 5
+nav_order: 4
 nav: true
 ---
 
----
+{% assign t = site.data.teaching %}
 
-<h4>Latex & Microsoft Word template</h4> for VNU-UET Undergraduate & Master student in Vietnamese
+<section class="teach-section">
+  <h2 class="teach-heading"><i class="ti ti-file-text"></i> Thesis and slide templates</h2>
+  <p class="teach-intro">{{ t.templates_intro }}</p>
+  <div class="teach-grid">
+    {% for tpl in t.templates %}
+    <div class="teach-card">
+      <div class="teach-card-head">
+        <span class="teach-icon"><i class="ti {{ tpl.icon }}"></i></span>
+        <div>
+          <h3 class="teach-card-title">{{ tpl.title }}</h3>
+          <p class="teach-card-for">{{ tpl.for }}</p>
+        </div>
+      </div>
+      <div class="teach-actions">
+        <a class="teach-btn" href="{{ tpl.repo }}"><i class="ti ti-brand-github"></i> GitHub</a>{% for d in tpl.downloads %}<span class="teach-sep"> · </span><a class="teach-btn teach-btn-dl" href="{{ d.url }}"><i class="ti ti-download"></i> {{ d.label }}</a>{% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
 
-- Undergraduate student: 
-    - Thesis: [https://github.com/DoHaiSon/Graduate_Thesis](https://github.com/DoHaiSon/Graduate_Thesis)
-
-        - [Download Latex template](https://github.com/DoHaiSon/Graduate_Thesis/archive/refs/heads/master.zip)
-
-        - [Download Microsoft Word template](https://github.com/DoHaiSon/Graduate_Thesis/raw/master/Word_template.docx)
-    
-    - Student Research Competition: [https://github.com/DoHaiSon/Student_Research](https://github.com/DoHaiSon/Student_Research)
-
-        - [Download Latex template](https://github.com/DoHaiSon/Student_Research/archive/refs/heads/master.zip)
-
-- Master student: [https://github.com/DoHaiSon/Master_Thesis](https://github.com/DoHaiSon/Master_Thesis)
-
-    - [Download Latex template](https://github.com/DoHaiSon/Master_Thesis/archive/refs/heads/master.zip)
-
-- Beamer template: [https://github.com/DoHaiSon/Beamer_template](https://github.com/DoHaiSon/Beamer_template)
-
-    - [Download Latex template](https://github.com/DoHaiSon/Beamer_template/archive/refs/heads/master.zip)
-
----
-
-<h4>Materials</h4>
-
-Feb-May/2026 - Lab courses, ELEN2000: Electrical Circuits (School of Electrical Engineering, Computing and Mathematical Sciences, Curtin University)
-
-Jul-Oct/2025 - Lab courses, ETEN5000: Signals and Systems (School of Electrical Engineering, Computing and Mathematical Sciences, Curtin University)
-
-Sep-Nov/2023 - Lab courses, AIT 2003: Data Analysis with Python (VNU University of Engineering and Technology)
-
-Sep-Nov/2023 - Lab courses, INT 1008: Introduction to Programming (VNU University of Engineering and Technology)
-
-Sep-Dec/2021 - Lab courses, ELT 3243: Principles of Communication (VNU University of Engineering and Technology)
-
-Jul-Aug/2021 - Lab courses, ELT 2035: Signals and Systems (VNU University of Engineering and Technology)
-
-Jan-Jun/2021 - Lab courses, ELT 3144: Digital Signal Processing (VNU University of Engineering and Technology)
-
----
+<section class="teach-section">
+  <h2 class="teach-heading"><i class="ti ti-chalkboard"></i> Courses</h2>
+  {% for place in t.courses %}
+  <div class="teach-place">
+    <h3 class="teach-inst">{{ place.institution }}</h3>
+    {% if place.school %}<p class="teach-school">{{ place.school }}</p>{% endif %}
+    <ul class="teach-list">
+      {% for c in place.items %}
+      <li class="teach-course">
+        <span class="teach-term">{{ c.term }}</span><span class="teach-sep"> · </span><span class="teach-main"><span class="teach-code">{{ c.code }}</span> <span class="teach-name">{{ c.name }}</span></span><span class="teach-sep"> · </span><span class="teach-role">{{ c.role }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>
