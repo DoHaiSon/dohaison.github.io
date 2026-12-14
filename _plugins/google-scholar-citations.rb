@@ -117,17 +117,13 @@ module Jekyll
 
         articles.each do |article|
           id = article.is_a?(Hash) && article['citation_id']
-          cited_by = article.is_a?(Hash) && article['cited_by']
-          count = cited_by.is_a?(Hash) && cited_by['value']
-          unless id.is_a?(String) && id.start_with?("#{@scholar_id}:") &&
-                 count.is_a?(Integer) && count >= 0
-            raise Jekyll::Errors::FatalException, 'Google Scholar: SerpApi returned an invalid article or citation count'
-          end
+          count = citation_count(article.is_a?(Hash) ? article['cited_by'] : nil)
+          # An article SerpApi can't describe is skipped; its badge shows N/A.
+          next unless id.is_a?(String) && id.start_with?("#{@scholar_id}:") && count
 
           article_id = id.delete_prefix("#{@scholar_id}:")
-          if article_id.empty? || @counts.key?(article_id)
-            raise Jekyll::Errors::FatalException, 'Google Scholar: SerpApi returned a duplicate or empty article ID'
-          end
+          next if article_id.empty? || @counts.key?(article_id)
+
           @counts[article_id] = count
         end
 
@@ -146,6 +142,19 @@ module Jekyll
       end
     rescue URI::InvalidURIError, ArgumentError
       raise Jekyll::Errors::FatalException, 'Google Scholar: invalid SerpApi pagination URL'
+    end
+
+    # SerpApi leaves out cited_by, or its value, for an article with no citations yet.
+    def citation_count(cited_by)
+      return 0 if cited_by.nil?
+      return nil unless cited_by.is_a?(Hash)
+
+      value = cited_by['value']
+      return 0 if value.nil?
+      return value if value.is_a?(Integer) && value >= 0
+      return value.delete(',').to_i if value.is_a?(String) && value.match?(/\A\d[\d,]*\z/)
+
+      nil
     end
 
     def fetch_page(start)
