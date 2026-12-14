@@ -3,5 +3,28 @@ permalink: /robots.txt
 ---
 User-agent: *
 Disallow:
-
+{% if site.ai_mode.enabled and site.ai_mode.allow_ai_crawlers %}
+# AI assistants and AI search crawlers are welcome. A text-first copy of this
+# site is at {{ site.baseurl | prepend: site.url }}/ai/ and an index for language
+# models is at {{ site.baseurl | prepend: site.url }}/llms.txt
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Bytespider
+User-agent: Amazonbot
+User-agent: DuckAssistBot
+User-agent: cohere-ai
+User-agent: MistralAI-User
+Allow: /
+{% endif %}
 Sitemap: {{ site.baseurl | prepend: site.url }}/sitemap.xml

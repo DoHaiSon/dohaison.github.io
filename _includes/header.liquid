@@ -114,6 +114,54 @@
               </button>
             </li>
           {% endif %}
+          {% if site.translate.enabled %}
+            <!-- Language picker (assets/js/translate.js) -->
+            <li class="nav-item lg-lang notranslate" id="lg-lang" translate="no">
+              <button
+                class="lg-lang-btn"
+                type="button"
+                id="lg-lang-btn"
+                aria-haspopup="menu"
+                aria-expanded="false"
+                aria-controls="lg-lang-menu"
+                title="Translate this page"
+              >
+                <i class="ti ti-language"></i>
+                <span class="lg-lang-code" id="lg-lang-code">{{ site.translate.source | default: 'en' | upcase }}</span>
+              </button>
+              <div class="lg-lang-menu" id="lg-lang-menu" role="menu" aria-label="Translate this page">
+                {% for l in site.translate.languages %}
+                  <button type="button" role="menuitemradio" aria-checked="false" data-lang="{{ l.code }}">
+                    <span>{{ l.name }}</span><small>{{ l.label }}</small>
+                  </button>
+                {% endfor %}
+                <div class="lg-lang-note">Machine translation · Google Translate</div>
+              </div>
+            </li>
+          {% endif %}
+          {% if site.ai_mode.enabled and site.ai_mode.show_switch != false %}
+            <!-- Human / AI view switch -->
+            {% assign ai_anchor = '#identity' %}
+            {% if page.url contains '/publications' %}
+              {% assign ai_anchor = '#publications' %}
+            {% elsif page.url contains '/projects' %}
+              {% assign ai_anchor = '#projects' %}
+            {% elsif page.url contains '/teaching' %}
+              {% assign ai_anchor = '#teaching' %}
+            {% elsif page.url contains '/news' %}
+              {% assign ai_anchor = '#news' %}
+            {% elsif page.url contains '/blog' or page.layout == 'post' %}
+              {% assign ai_anchor = '#writing' %}
+            {% endif %}
+            <li class="nav-item d-flex align-items-center justify-content-end">
+              <div class="lg-segmented notranslate" translate="no" role="group" aria-label="Choose a view">
+                <a href="{{ page.url | relative_url }}" class="is-active" aria-current="page" title="Visual site for people">Human</a>
+                <a href="{{ '/ai/' | relative_url }}{{ ai_anchor }}" title="Text-first version for AI assistants and crawlers"
+                  ><i class="ti ti-sparkles"></i>AI</a
+                >
+              </div>
+            </li>
+          {% endif %}
           {% if site.enable_darkmode %}
             <!-- Toogle theme mode -->
             <li class="toggle-container">

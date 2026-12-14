@@ -45,7 +45,7 @@
   {% endif %}
 
   <!-- Entry bib key -->
-  <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
+  <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-10{% else %}col-sm-12{% endif %}">
     <!-- Title -->
     <div class="title">{{ entry.title }}</div>
     <!-- Author -->
@@ -69,11 +69,22 @@
         {% assign coauthor_url = null %}
         {%- assign clean_last_name = author_last_name | downcase | remove_accents -%}
         {% if site.data.coauthors[clean_last_name] %}
+          {%- comment -%}
+            Several co-authors can share a family name: each list item under the
+            key is one person, matched by given name (case, accents, hyphens and dots ignored).
+          {%- endcomment -%}
+          {%- assign clean_first_name = author.first | downcase | remove_accents | replace: '-', ' ' | remove: '.' | strip -%}
+          {%- assign coauthor_found = false -%}
           {%- for coauthor in site.data.coauthors[clean_last_name] -%}
-            {% if coauthor.firstname contains author.first %}
-              {%- assign coauthor_url = coauthor.url -%}
-              {% break %}
-            {% endif %}
+            {%- for coauthor_first in coauthor.firstname -%}
+              {%- assign clean_coauthor_first = coauthor_first | downcase | remove_accents | replace: '-', ' ' | remove: '.' | strip -%}
+              {%- if clean_coauthor_first == clean_first_name -%}
+                {%- assign coauthor_url = coauthor.url -%}
+                {%- assign coauthor_found = true -%}
+                {% break %}
+              {%- endif -%}
+            {%- endfor -%}
+            {%- if coauthor_found -%}{% break %}{%- endif -%}
           {% endfor %}
         {%- endif -%}
 
@@ -253,6 +264,24 @@
       {% if entry.website %}
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
+      {% comment %} Google Scholar citations: a button in the same row and style. The count is
+        fetched when the site is built (needs enable_publication_badges.google_scholar); without
+        it the button still shows, with N/A. {% endcomment %}
+      {% if entry.google_scholar_id and site.scholar_userid %}
+        {% if site.enable_publication_badges.google_scholar %}
+          {% capture gs_count %}{% google_scholar_citations site.scholar_userid entry.google_scholar_id %}{% endcapture %}
+        {% else %}
+          {% assign gs_count = "N/A" %}
+        {% endif %}
+        <a
+          href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ site.scholar_userid }}&citation_for_view={{ site.scholar_userid }}:{{ entry.google_scholar_id }}"
+          class="btn btn-sm z-depth-0 btn-scholar"
+          role="button"
+          title="Google Scholar citations"
+        >
+          <i class="ai ai-google-scholar"></i> Cited by <span class="btn-count">{{ gs_count | strip }}</span>
+        </a>
+      {% endif %}
     </div>
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = false %}
@@ -265,10 +294,8 @@
         {% assign entry_has_dimensions_badge = true %}
       {% endif %}
 
+      {% comment %} Google Scholar is shown as a button in the links row above {% endcomment %}
       {% assign entry_has_google_scholar_badge = false %}
-      {% if entry.google_scholar_id %}
-        {% assign entry_has_google_scholar_badge = true %}
-      {% endif %}
 
       {% assign entry_has_inspirehep_badge = false %}
       {% if entry.inspirehep_id %}
@@ -310,18 +337,6 @@
               data-legend="hover-right"
               style="margin-bottom: 3px;"
             ></span>
-          {% endif %}
-          {% if site.enable_publication_badges.google_scholar and entry_has_google_scholar_badge %}
-            <a
-              href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ site.scholar_userid }}&citation_for_view={{ site.scholar_userid }}:{{ entry.google_scholar_id }}"
-              aria-label="Google Scholar link"
-              role="button"
-            >
-              <img
-                src="https://img.shields.io/badge/scholar-{% google_scholar_citations site.scholar_userid entry.google_scholar_id %}-4285F4?logo=googlescholar&labelColor=beige"
-                alt="{% google_scholar_citations site.scholar_userid entry.google_scholar_id %} Google Scholar citations"
-              >
-            </a>
           {% endif %}
           {% if site.enable_publication_badges.inspirehep and entry_has_inspirehep_badge %}
             <a

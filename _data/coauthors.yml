@@ -1,3 +1,21 @@
+# Co-authors who get a link on the publications page.
+#
+# The key is the family (last) name in lower case, without accents.
+# Each key holds a LIST, so several people can share a family name:
+# add one "- firstname: [...]" item per person under the same key.
+# A name matches when the author's given name in the .bib file equals one of
+# the strings in "firstname" (case, accents, hyphens and dots are ignored,
+# so "Ba-Ngu", "Ba Ngu" and "ba-ngu" all match).
+#
+# Example: two people called Vo
+# "vo":
+#   - firstname: ["Ba-Ngu"]
+#     url: https://ba-ngu.vo-au.com
+#   - firstname: ["Ba Tuong"]
+#     url: https://example.com/ba-tuong-vo
+#
+# Do not repeat a key (e.g. two "vo:" blocks): YAML keeps only the last one.
+
 "quynh":
   - firstname: ["Quynh", "Tran Thi Thuy"]
     url: https://fet.uet.vnu.edu.vn/tran-thi-thuy-quynh/
@@ -27,5 +45,7 @@
     url: https://hoa-van.nguyen-au.com
 
 "vo":
-  - firstname: ["Vo", "Ba-Ngu", "Vo", "Ba-Ngu Vo", "Vo Ba-Ngu"]
+  - firstname: ["Ba-Ngu", "Ba-Ngu Vo", "Vo Ba-Ngu"]
     url: https://ba-ngu.vo-au.com
+  - firstname: ["Ba Tuong", "Ba-Tuong"]
+    url: https://ba-tuong.vo-au.com/

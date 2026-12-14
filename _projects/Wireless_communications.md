@@ -82,7 +82,7 @@ category: Work
       </li>
     </ol>
 
-    <h3>Conferences &amp; Workshops</h3>
+    <h3>Conferences</h3>
     <ol class="pub-list">
       <li>
         Nguyen The Khang, <strong>Do Hai Son</strong>, Tran Trong Duy, Thanh Trung Le, Nguyen Viet Dung, Karim Abed-Meraim, and Nguyen Linh Trung. <em><a class="general" href=""> Near-field Channel Estimation via Deep Unfolding for Extremely Large-scale Antenna Array</a></em>. <strong>In International Conference on Advanced Technologies for Communications (ATC)</strong>, Quy Nhon, Vietnam, pp. 562--567, October 2026. <b style="color: var(--brand);">[Best paper award]</b>
