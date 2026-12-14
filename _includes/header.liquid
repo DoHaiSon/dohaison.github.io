@@ -3,6 +3,7 @@
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
       {% if page.permalink != '/' %}
+        {% if site.navbar_name %}
         <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
           {%- if site.title == "blank" -%}
             {%- if site.last_name -%}
@@ -18,6 +19,7 @@
             {{- site.title -}}
           {%- endif -%}
         </a>
+        {% endif %}
       {% elsif site.enable_navbar_social %}
         <!-- Social Icons -->
         <div class="navbar-brand social">{% include social.liquid %}</div>
