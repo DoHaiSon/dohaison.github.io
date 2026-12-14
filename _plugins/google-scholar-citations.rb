@@ -10,16 +10,37 @@ module Jekyll
 
     attr_reader :missing
 
+    # Citation counts are optional: when they cannot be fetched, the build
+    # goes on and every badge shows N/A instead of failing the whole site.
     def initialize(scholar_id, api_key)
-      raise Jekyll::Errors::FatalException, 'Google Scholar: scholar_userid is missing' if scholar_id.to_s.empty?
       @scholar_id = scholar_id
       @api_key = api_key
       @counts = {}
       @missing = []
-      api_key.to_s.empty? ? fetch_scholar : fetch_all
+      @failed = false
+      if scholar_id.to_s.empty?
+        give_up('scholar_userid is missing in _config.yml')
+        return
+      end
+      if api_key.to_s.empty?
+        Jekyll.logger.warn 'Google Scholar:', 'SERPAPI_KEY is not set; trying Google Scholar directly'
+        fetch_scholar
+      else
+        fetch_all
+      end
+    rescue Jekyll::Errors::FatalException => e
+      give_up(e.message.delete_prefix('Google Scholar: '))
+    rescue StandardError => e
+      give_up("request failed (#{e.class})")
+    end
+
+    def failed?
+      @failed
     end
 
     def count(scholar_id, article_id)
+      return 'N/A' if @failed
+
       unless scholar_id == @scholar_id && @counts.key?(article_id)
         @missing << article_id.to_s unless @missing.include?(article_id.to_s)
         return 'N/A'
@@ -29,6 +50,12 @@ module Jekyll
     end
 
     private
+
+    def give_up(reason)
+      @failed = true
+      @counts = {}
+      Jekyll.logger.warn 'Google Scholar:', "#{reason}. Citation badges will show N/A."
+    end
 
     def fetch_scholar
       start = 0
@@ -156,6 +183,8 @@ module Jekyll
       return 'N/A' unless Jekyll.env == 'production'
 
       counts = context.registers[:site].config['google_scholar_citation_counts']
+      return 'N/A' unless counts
+
       counts.count(context[@scholar_id], context[@article_id])
     end
   end
@@ -170,8 +199,8 @@ end
 
 Jekyll::Hooks.register :site, :post_render do |site|
   counts = site.config['google_scholar_citation_counts']
-  if counts && !counts.missing.empty?
-    raise Jekyll::Errors::FatalException, "Google Scholar: articles not found in SerpApi results: #{counts.missing.join(', ')}"
+  if counts && !counts.failed? && !counts.missing.empty?
+    Jekyll.logger.warn 'Google Scholar:', "articles not found in the profile (badges show N/A): #{counts.missing.join(', ')}"
   end
 end
 
