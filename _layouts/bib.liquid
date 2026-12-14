@@ -279,14 +279,15 @@
       {% comment %} Google Scholar citations: a button in the same row and style. The count is
         fetched when the site is built (needs enable_publication_badges.google_scholar); without
         it the button still shows, with N/A. {% endcomment %}
-      {% if entry.google_scholar_id and site.scholar_userid %}
+      {% assign gs_userid = site.scholar_citations_userid | default: site.scholar_userid %}
+      {% if entry.google_scholar_id and gs_userid %}
         {% if site.enable_publication_badges.google_scholar %}
-          {% capture gs_count %}{% google_scholar_citations site.scholar_userid entry.google_scholar_id %}{% endcapture %}
+          {% capture gs_count %}{% google_scholar_citations gs_userid entry.google_scholar_id %}{% endcapture %}
         {% else %}
           {% assign gs_count = "N/A" %}
         {% endif %}
         <a
-          href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ site.scholar_userid }}&citation_for_view={{ site.scholar_userid }}:{{ entry.google_scholar_id }}"
+          href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ gs_userid }}&citation_for_view={{ gs_userid }}:{{ entry.google_scholar_id }}"
           class="btn btn-sm z-depth-0 btn-scholar"
           role="button"
           title="Google Scholar citations"
