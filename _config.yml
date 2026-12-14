@@ -486,6 +486,7 @@ enable_tooltips: false # enables automatic tooltip links generated for each sect
 enable_darkmode: true # enables switching between light/dark modes
 enable_navbar_social: false # enables displaying social links in the navbar on the about page
 navbar_name: mobile # mobile: show your name in the navbar only while the menu is folded into the toggle button (phones held upright); true: show it on pages other than the homepage (al-folio default); false: never
+youtube_facade: true # YouTube videos show their thumbnail and load YouTube's player only when clicked; false: embed the player right away (al-folio default)
 enable_project_categories: true # enables categorization of projects into multiple categories
 enable_medium_zoom: true # enables image zoom feature (as on medium.com)
 enable_progressbar: true # enables a horizontal progress bar linked to the vertical scroll position

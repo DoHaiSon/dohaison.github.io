@@ -1,4 +1,14 @@
 {% assign extension = include.path | split: '.' | last %}
+{% comment %}
+  YouTube embeds show the video's thumbnail with a play button, and load YouTube's
+  player (about 0.5-1 MB per video) only when clicked. Switch: youtube_facade in _config.yml.
+{% endcomment %}
+{% assign yt_id = '' %}
+{% if site.youtube_facade != false %}
+  {% if include.path contains 'youtube.com/embed/' or include.path contains 'youtube-nocookie.com/embed/' %}
+    {% assign yt_id = include.path | split: '/embed/' | last | split: '?' | first | split: '/' | first %}
+  {% endif %}
+{% endif %}
 
 <figure>
   {% if extension == 'mp4' or extension == 'webm' or extension == 'ogg' %}
@@ -52,6 +62,30 @@
       {% endif %}
     />
 
+  {% elsif yt_id != '' %}
+    <a
+      class="yt-facade{% if include.class %} {{ include.class }}{% endif %}"
+      href="https://www.youtube.com/watch?v={{ yt_id }}"
+      data-embed="{{ include.path }}"
+      title="{% if include.title %}{{ include.title }}{% else %}Play video{% endif %}"
+      aria-label="Play video{% if include.title %}: {{ include.title }}{% endif %}"
+      {% if include.width %}
+        style="width: {{ include.width }};"
+      {% endif %}
+    >
+      <img
+        src="https://i.ytimg.com/vi/{{ yt_id }}/hqdefault.jpg"
+        alt="{% if include.alt %}{{ include.alt }}{% elsif include.title %}{{ include.title }}{% else %}Video thumbnail{% endif %}"
+        width="480"
+        height="360"
+        loading="lazy"
+        decoding="async"
+        data-no-webp
+      >
+      <span class="yt-facade-play" aria-hidden="true">
+        <svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.6 8.6 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.6 8.6 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.6 8.6 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.6 8.6 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg>
+      </span>
+    </a>
   {% else %}
     <iframe
       src="{{ include.path }}"

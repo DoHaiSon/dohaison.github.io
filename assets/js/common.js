@@ -1,3 +1,21 @@
+// YouTube thumbnails (see _includes/video.liquid): load the player only when clicked.
+document.addEventListener("click", function (event) {
+  var a = event.target.closest && event.target.closest("a.yt-facade");
+  if (!a || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  var src = a.getAttribute("data-embed");
+  src += (src.indexOf("?") === -1 ? "?" : "&") + "autoplay=1";
+  var frame = document.createElement("iframe");
+  frame.src = src;
+  frame.className = a.className.replace("yt-facade", "yt-facade-player").trim();
+  frame.title = a.getAttribute("title") || "YouTube video";
+  frame.setAttribute("frameborder", "0");
+  frame.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
+  frame.setAttribute("allowfullscreen", "");
+  if (a.style.width) frame.style.width = a.style.width;
+  a.replaceWith(frame);
+});
+
 $(document).ready(function () {
   // add toggle functionality to abstract, award and bibtex buttons
   $("a.abstract").click(function () {
@@ -59,3 +77,4 @@ $(document).ready(function () {
     trigger: "hover",
   });
 });
+
