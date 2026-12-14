@@ -1,0 +1,62 @@
+# One-off visual check in WebKit (Safari's engine) and Chromium. Runs on its own pull request only; do not merge.
+name: WebKit screenshots
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/webkit-shots.yml"
+      - "shots-ref.txt"
+
+permissions:
+  contents: write
+
+jobs:
+  shots:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref }}
+      - name: Read target
+        id: t
+        run: echo "ref=$(head -1 shots-ref.txt | tr -d '[:space:]')" >> "$GITHUB_OUTPUT"
+      - name: Check out the site source
+        if: steps.t.outputs.ref != 'live'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.t.outputs.ref }}
+          path: site-src
+      - name: Set up Ruby
+        if: steps.t.outputs.ref != 'live'
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3.5"
+          bundler-cache: true
+          working-directory: site-src
+      - name: Build the site
+        if: steps.t.outputs.ref != 'live'
+        working-directory: site-src
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick >/dev/null
+          printf 'enable_publication_badges:\n  google_scholar: false\nexclude: [assets/jupyter/, vendor/, Gemfile, Gemfile.lock, README.md, bin/]\n' > ../shots-config.yml
+          JEKYLL_ENV=production bundle exec jekyll build --config _config.yml,../shots-config.yml -d ../_site 2>&1 | tail -5
+          ls ../_site | head
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install Playwright browsers
+        run: |
+          npm init -y >/dev/null && npm install playwright@1.49.1 >/dev/null
+          npx playwright install --with-deps webkit chromium >/dev/null
+      - name: Take screenshots
+        run: |
+          if [ "${{ steps.t.outputs.ref }}" = live ]; then BASE=https://dohaison.github.io; else (cd _site && python3 -m http.server 4000 >/dev/null 2>&1 &) ; sleep 2; BASE=http://localhost:4000; fi
+          BASE=$BASE OUT=shots/${{ steps.t.outputs.ref }} node shots.js
+      - name: Save screenshots to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shots
+          git commit -m "Screenshots for ${{ steps.t.outputs.ref }} [skip ci]" || exit 0
+          git push origin HEAD:${{ github.head_ref }}
