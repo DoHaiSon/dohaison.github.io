@@ -1916,3 +1916,10 @@ ul.alumni-list {
     color: var(--global-text-color-light);
   }
 }
+
+// Publication preview tiles: on phones the tile sits above the title, so keep it small.
+@media (max-width: 575.98px) {
+  body.liquid-glass ol.bibliography li .preview {
+    max-width: 132px;
+  }
+}
