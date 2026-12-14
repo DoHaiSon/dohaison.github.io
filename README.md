@@ -79,6 +79,7 @@ All switches are in `_config.yml`.
 | `ai_mode.show_switch`                      | `false` keeps the AI files but hides the Human / AI switch in the navbar.          |
 | `ai_mode.summary`                          | Optional text for the top of the AI view; by default it comes from the About page. |
 | `ai_mode.allow_ai_crawlers`                | Lists AI crawlers as allowed in `robots.txt`.                                      |
+| `new_tab_links.enabled`                    | On computers, links to other sites and files (PDF, images) open in a new tab.      |
 | `enable_publication_badges.google_scholar` | Shows the "Cited by" count on each paper.                                         |
 
 ### Page translation
@@ -91,7 +92,7 @@ On every build, `_plugins/ai-view.rb` regenerates the AI view from the site's ow
 
 ## Adding content
 
-- **Publications**: add a BibTeX entry to `_bibliography/papers.bib`. Useful extra fields: `selected={true}` (shown on the home page), `google_scholar_id={...}` (adds the "Cited by" button), `award={Best Paper Award}` (red award button), plus `pdf`, `code`, `website` and the other al-folio fields.
+- **Publications**: add a BibTeX entry to `_bibliography/papers.bib`. Useful extra fields: `selected={true}` (shown on the home page), `google_scholar_id={...}` (adds the "Cited by" button), `award={Best Paper Award}` (red award button; add `award_img={file.jpg}` from `assets/img/` and the button opens that image in a new tab), plus `pdf`, `code`, `website` and the other al-folio fields.
 - **Co-authors**: add a link in `_data/coauthors.yml`. Each family name holds a list, so several people with the same family name (for example Ba-Ngu Vo and Ba Tuong Vo) can each have their own link. The file's header explains the format.
 - **News**: add a Markdown file to `_news/`.
 - **Blog posts**: add a file to `_posts/`. Set `img:` (or `thumbnail:`) in the front matter to show a preview image on the blog page.

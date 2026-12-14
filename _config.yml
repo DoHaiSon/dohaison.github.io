@@ -71,6 +71,13 @@ ai_mode:
   summary:
   allow_ai_crawlers: true # lists AI crawlers as allowed in robots.txt
 
+# Open links in a new tab on computers (mouse and a screen at least 768px wide).
+# Applies to links to other sites and to files such as PDFs, slides and images.
+# Links between pages of this site stay in the same tab. Phones and tablets keep
+# the browser's default behavior.
+new_tab_links:
+  enabled: true # false: links behave as in stock al-folio on every device
+
 # -----------------------------------------------------------------------------
 # RSS Feed
 # -----------------------------------------------------------------------------
@@ -395,6 +402,7 @@ filtered_bibtex_keywords:
     annotation,
     arxiv,
     award,
+    award_img,
     award_name,
     bibtex_show,
     blog,

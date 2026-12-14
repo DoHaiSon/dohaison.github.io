@@ -6,6 +6,8 @@ $(document).ready(function () {
     $(this).parent().parent().find(".bibtex.hidden.open").toggleClass("open");
   });
   $("a.award").click(function () {
+    // An award button with an image link opens the image instead of the details box.
+    if ($(this).attr("href")) return;
     $(this).parent().parent().find(".abstract.hidden.open").toggleClass("open");
     $(this).parent().parent().find(".award.hidden").toggleClass("open");
     $(this).parent().parent().find(".bibtex.hidden.open").toggleClass("open");

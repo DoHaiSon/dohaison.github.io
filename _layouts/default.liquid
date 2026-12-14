@@ -74,6 +74,9 @@
     {% include scripts/back_to_top.liquid %}
     {% include scripts/search.liquid %}
     {% include scripts/translate.liquid %}
+    {% if site.new_tab_links.enabled %}
+      <script defer src="{{ '/assets/js/new-tab-links.js' | relative_url | bust_file_cache }}"></script>
+    {% endif %}
     {% if site.liquid_glass.enabled and site.liquid_glass.background != false %}
       <script defer src="{{ '/assets/js/liquid-glass.js' | relative_url | bust_file_cache }}"></script>
     {% endif %}
