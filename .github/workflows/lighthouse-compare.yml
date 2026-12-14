@@ -19,9 +19,9 @@ jobs:
       - name: Run Lighthouse
         run: |
           mkdir -p out
-          pages="home|/ publications|publications/ projects|projects/ blog|BLOGPATH"
+          pages="blog|BLOGPATH"
           for run in 1 2 3; do
-            for form in mobile desktop; do
+            for form in mobile; do
               for p in $pages; do
                 name=${p%%|*}; path=${p#*|}
                 for site in mine stock; do
@@ -71,7 +71,7 @@ jobs:
           console.log(rows.join("\n"));
           // Details for the home page, mobile, first run of each site
           for (const site of ["mine", "stock"]) {
-            const f = `out/${site}-home-mobile-1.json`;
+            const f = `out/${site}-blog-mobile-1.json`;
             if (!fs.existsSync(f)) continue;
             const r = JSON.parse(fs.readFileSync(f));
             const a = r.audits;
@@ -79,10 +79,14 @@ jobs:
               .sort((x, y) => y.details.overallSavingsMs - x.details.overallSavingsMs).slice(0, 8)
               .map(x => `${x.id}:${Math.round(x.details.overallSavingsMs)}ms/${Math.round((x.details.overallSavingsBytes||0)/1024)}KB`);
             console.log(`OPPS ${site} ${opps.join(" ")}`);
-            const reqs = (a["network-requests"].details?.items || []).sort((x, y) => (y.transferSize||0) - (x.transferSize||0)).slice(0, 12)
+            const reqs = (a["network-requests"].details?.items || []).sort((x, y) => (y.transferSize||0) - (x.transferSize||0)).slice(0, 30)
               .map(x => `${Math.round((x.transferSize||0)/1024)}KB ${x.resourceType} ${x.url.replace(/\?.*/, "").slice(0, 110)}`);
             console.log(`BIG ${site}\n  ` + reqs.join("\n  "));
-            const bt = (a["bootup-time"].details?.items || []).slice(0, 6).map(x => `${Math.round(x.total)}ms ${x.url.slice(0, 100)}`);
+            const rs = (a["resource-summary"]?.details?.items || []).map(x => `${x.resourceType}:${Math.round((x.transferSize||0)/1024)}KB/${x.requestCount}`);
+            console.log(`TYPES ${site} ${rs.join(" ")}`);
+            const tp = (a["third-party-summary"]?.details?.items || []).map(x => `${Math.round((x.transferSize||0)/1024)}KB ${Math.round(x.blockingTime||0)}ms ${typeof x.entity === "object" ? x.entity.text : x.entity}`);
+            console.log(`THIRD ${site}\n  ` + tp.join("\n  "));
+            const bt = (a["bootup-time"].details?.items || []).slice(0, 12).map(x => `${Math.round(x.total)}ms ${x.url.slice(0, 100)}`);
             console.log(`JS ${site}\n  ` + bt.join("\n  "));
             console.log(`LCPEL ${site} ${JSON.stringify(a["largest-contentful-paint-element"]?.details?.items?.[0]?.items?.[0]?.node?.snippet || "").slice(0, 200)}`);
             const rb = (a["render-blocking-resources"]?.details?.items || []).map(x => `${Math.round(x.wastedMs)}ms ${x.url.slice(0, 100)}`);
