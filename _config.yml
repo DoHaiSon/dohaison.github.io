@@ -36,6 +36,7 @@ repo_trophies:
 liquid_glass:
   enabled: true # false: stock al-folio look
   background: true # false: plain background without the interactive tracking scene
+  style: flat # flat: iPhone-style flat see-through panels; depth: the earlier look with shadows and lifted cards
 
 # -----------------------------------------------------------------------------
 # Page translation (assets/js/translate.js)
@@ -91,8 +92,8 @@ rss_icon: false
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
-search_enabled: true
+footer_fixed: false # false: the footer sits at the end of each page instead of always showing
+search_enabled: false # the search button in the navbar
 socials_in_search: true
 bib_search: true
 
@@ -194,7 +195,7 @@ related_blog_posts:
 giscus:
   repo: DoHaiSon/dohaison.github.io      # <your-github-user-name>/<your-github-repo-name>
   repo_id: R_kgDOGwjy4Q
-  category: Comments             # name of the category under which discussions will be created
+  category: General              # must match category_id below (the repo has no "Comments" category)
   category_id: DIC_kwDOGwjy4c4CWmbc
   mapping: title                 # identify discussions by post title
   strict: 1                      # use strict identification mode
@@ -351,7 +352,7 @@ jekyll-archives:
     tag: "/blog/tag/:name/"
     category: "/blog/category/:name/"
 
-display_tags: ["GNURadio", "SDR"] # these tags will be displayed on the front page of your blog
+display_tags: all # "all": every tag used in a post, A to Z; or a list such as ["GNURadio", "SDR"]
 display_categories: [] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------

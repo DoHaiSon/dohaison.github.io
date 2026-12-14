@@ -723,7 +723,11 @@ body.liquid-glass {
     // heading rules (bigger top margin, accent colour) so they sit right under the image
     .card-title {
       font-weight: 500; // al-folio's own weight; bolder text pushed "Communications" past the card width
-      font-size: 2rem;
+      font-size: 1.5rem;
+
+      @media (max-width: 575.98px) {
+        font-size: 1.35rem;
+      }
       margin-top: 0;
       margin-bottom: 0.75rem;
       color: var(--global-text-color);
@@ -859,7 +863,16 @@ body.liquid-glass {
 // --- Footer: slim glass bar ------------------------------------------------------------
 
 body.liquid-glass {
-  padding-bottom: 86px;
+  // Just the footer bar plus a small gap, so the end of a page sits close to the footer
+  padding-bottom: 52px;
+
+  @media (max-width: 575.98px) {
+    padding-bottom: 66px; // the footer can wrap to two lines on phones
+  }
+
+  div[role="main"] > :last-child {
+    margin-bottom: 0;
+  }
 
   footer.fixed-bottom {
     background: transparent;
@@ -867,17 +880,41 @@ body.liquid-glass {
 
     .container {
       @include lg-glass(var(--lg-glass-bg-strong), $lg-radius-pill, 12px, true);
-      padding: 8px 18px;
-      font-size: 0.75rem;
+      // only as wide as its one line of text, centred
+      width: fit-content;
+      max-width: calc(100vw - 28px);
+      margin-left: auto;
+      margin-right: auto;
+      padding: 5px 16px;
+      font-size: 0.72rem;
+      line-height: 1.45;
+      text-align: center;
+      text-wrap: balance;
     }
+  }
+
+  // Footer at the end of the page (footer_fixed: false): the same slim pill, not pinned
+  &.sticky-bottom-footer {
+    padding-bottom: 0;
   }
 
   footer.sticky-bottom {
     border-top: 0;
+    margin-top: 1rem !important;
+    padding: 0 14px 14px;
+    font-size: 0.72rem;
 
     .container {
-      @include lg-glass(var(--lg-glass-bg), $lg-radius-lg, 12px, true);
-      padding: 16px 20px;
+      @include lg-glass(var(--lg-glass-bg-strong), $lg-radius-pill, 12px, true);
+      width: fit-content;
+      max-width: calc(100vw - 28px);
+      margin-left: auto;
+      margin-right: auto;
+      padding: 5px 16px;
+      line-height: 1.45;
+      color: var(--global-footer-text-color);
+      text-align: center;
+      text-wrap: balance;
     }
   }
 }
@@ -1396,6 +1433,125 @@ html:not([data-theme="dark"]) body.liquid-glass {
     inset 0 -3px 8px rgba(15, 23, 42, 0.06), 0 2px 4px rgba(15, 23, 42, 0.12), 0 20px 44px rgba(15, 23, 42, 0.2);
 }
 
+// --- Flat glass (liquid_glass.style: flat) ----------------------------------------------
+// iPhone-style Liquid Glass: flat see-through panels with a hairline edge. No drop shadows,
+// no inner highlight or sheen, and nothing lifts on hover, so cards read as flat layers.
+
+html:not([data-theme="dark"]) body.liquid-glass.lg-flat {
+  --lg-bg-base: #e6ebf1;
+  --lg-glass-bg: rgba(255, 255, 255, 0.62);
+  --lg-glass-bg-strong: rgba(255, 255, 255, 0.72);
+  --lg-glass-bg-soft: rgba(255, 255, 255, 0.55);
+  --lg-glass-border: rgba(255, 255, 255, 0.7);
+  --lg-glass-edge: rgba(15, 23, 42, 0.07);
+  --lg-flat-fill: rgba(120, 130, 150, 0.12);
+}
+
+html[data-theme="dark"] body.liquid-glass.lg-flat {
+  --lg-glass-bg: rgba(38, 40, 46, 0.55);
+  --lg-glass-bg-strong: rgba(44, 46, 52, 0.7);
+  --lg-glass-bg-soft: rgba(255, 255, 255, 0.06);
+  --lg-glass-border: rgba(255, 255, 255, 0.09);
+  --lg-glass-edge: transparent;
+  --lg-flat-fill: rgba(255, 255, 255, 0.1);
+}
+
+html body.liquid-glass.lg-flat {
+  --lg-glass-highlight: transparent;
+  --lg-glass-glow: transparent;
+  --lg-sheen-opacity: 0;
+  --lg-glass-shadow: 0 0 transparent;
+  --lg-glass-shadow-lift: 0 0 transparent;
+
+  // The floating menu bar keeps a very soft shadow so it stays apart from the page under it
+  .navbar > .container {
+    box-shadow:
+      0 0 0 0.5px var(--lg-glass-edge),
+      0 6px 20px rgba(15, 23, 42, 0.06);
+  }
+
+  // The current page: blue text on a pale blue fill. The older rule above paints the
+  // text in --lg-accent-ink (white), which is meant for a solid blue fill, so it has to be reset here.
+  .navbar .navbar-nav .nav-item.active > .nav-link {
+    box-shadow: none;
+    color: var(--lg-accent) !important;
+    font-weight: 600;
+    background: color-mix(in srgb, var(--lg-accent) 14%, transparent);
+  }
+
+  // Nothing moves up or grows on hover: the fill changes instead
+  .card,
+  ol.bibliography li,
+  .social .contact-icons a,
+  .social a,
+  .links a.btn,
+  .links .btn {
+    transform: none !important;
+  }
+
+  .card:hover {
+    background: var(--lg-glass-bg-strong);
+  }
+
+  ol.bibliography li {
+    box-shadow: none;
+
+    &:hover {
+      background: var(--lg-glass-bg);
+      box-shadow: none;
+    }
+  }
+
+  .links a.btn,
+  .links .btn {
+    box-shadow: none;
+  }
+
+  .profile img.rounded-circle,
+  .profile img.rounded {
+    box-shadow: none;
+  }
+
+  .z-depth-1,
+  ol.bibliography li .preview {
+    box-shadow: none !important;
+  }
+
+  .bibsearch-form-input,
+  .newsletter-form-input {
+    box-shadow: none;
+  }
+
+  .lg-segmented {
+    background: var(--lg-flat-fill);
+    box-shadow: none;
+
+    a.is-active {
+      background: var(--lg-glass-bg-strong);
+      box-shadow: none;
+    }
+  }
+
+  // Menus, the toast and the dialog float above the page, so they keep a soft shadow
+  .lg-lang .lg-lang-menu,
+  .lg-toast,
+  .lg-dialog {
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+  }
+}
+
+html[data-theme="dark"] body.liquid-glass.lg-flat {
+  .navbar > .container {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  .lg-lang .lg-lang-menu,
+  .lg-toast,
+  .lg-dialog {
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+  }
+}
+
 // Phones and small tablets: lighter blur, which is cheaper to scroll
 @media (max-width: 767.98px) {
   body.liquid-glass {
@@ -1416,4 +1572,264 @@ html:not([data-theme="dark"]) body.liquid-glass {
     --lg-glass-bg-strong: #1b1e28;
     --lg-glass-bg-soft: #1f232d;
   }
+}
+
+// --- Profile picture tuned to the theme ----------------------------------------------------
+// Light: a touch more colour and contrast. Dark: dimmer and a little cooler, so a bright
+// photo does not glare out of the dark page.
+body.liquid-glass .profile img {
+  transition: filter 0.4s ease;
+}
+
+html:not([data-theme="dark"]) body.liquid-glass .profile img {
+  filter: saturate(1.06) contrast(1.03);
+}
+
+html[data-theme="dark"] body.liquid-glass .profile img {
+  filter: brightness(0.82) contrast(1.06) saturate(0.88);
+}
+
+// --- Publications: toolbar with the "By type / By year" switch --------------------------
+body.liquid-glass .pub-toolbar,
+.pub-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  margin-bottom: 0.9rem;
+
+  .pub-sort {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .pub-sort-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--global-text-color-light);
+  }
+
+  .lg-segmented {
+    margin: 0;
+
+    a {
+      cursor: pointer;
+      user-select: none;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--lg-accent, var(--global-theme-color));
+      outline-offset: 2px;
+    }
+  }
+}
+
+#pub-by-year > h2.bibliography:first-child {
+  margin-top: 0.5rem;
+}
+
+// --- Teaching page ------------------------------------------------------------------------
+// separators that only the text (AI) version of the page needs
+.teach-sep {
+  display: none;
+}
+
+.teach-section {
+  margin-bottom: 2.25rem;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+body.liquid-glass div[role="main"] h2.teach-heading,
+.teach-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.5rem;
+  margin: 0 0 1rem;
+  color: var(--global-text-color);
+
+  i {
+    color: var(--lg-accent, var(--global-theme-color));
+  }
+
+  @media (max-width: 575.98px) {
+    font-size: 1.3rem;
+  }
+}
+
+.teach-place {
+  margin-bottom: 1.5rem;
+}
+
+.teach-inst {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.1rem;
+}
+
+.teach-school {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+  margin: 0 0 0.6rem;
+}
+
+.teach-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+  border-left: 2px solid color-mix(in srgb, var(--lg-accent, var(--global-theme-color)) 30%, transparent);
+}
+
+.teach-course {
+  position: relative;
+  display: grid;
+  grid-template-columns: 8.5rem 1fr auto;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  padding: 0.55rem 0 0.55rem 1.1rem;
+
+  // a dot on the timeline line
+  &::before {
+    content: "";
+    position: absolute;
+    left: -5px;
+    top: 1.05rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--lg-accent, var(--global-theme-color));
+  }
+
+  & + & {
+    border-top: 1px solid var(--lg-glass-edge, rgba(0, 0, 0, 0.06));
+  }
+}
+
+.teach-term {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--global-text-color-light);
+  white-space: nowrap;
+}
+
+.teach-code {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.1rem 0.5rem;
+  margin-right: 0.35rem;
+  border-radius: 999px;
+  color: var(--lg-accent, var(--global-theme-color));
+  background: color-mix(in srgb, var(--lg-accent, var(--global-theme-color)) 12%, transparent);
+  white-space: nowrap;
+}
+
+.teach-name {
+  font-weight: 500;
+}
+
+.teach-role {
+  font-size: 0.8rem;
+  color: var(--global-text-color-light);
+  white-space: nowrap;
+}
+
+@media (max-width: 575.98px) {
+  .teach-course {
+    grid-template-columns: 1fr;
+  }
+
+  .teach-role {
+    display: none;
+  }
+}
+
+.teach-intro {
+  color: var(--global-text-color-light);
+  margin-bottom: 1rem;
+}
+
+.teach-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 14px;
+}
+
+.teach-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.9rem;
+  padding: 16px 18px;
+  border-radius: 22px;
+  background: var(--lg-glass-bg-soft, var(--global-bg-color));
+  border: 1px solid var(--lg-glass-border, rgba(0, 0, 0, 0.08));
+}
+
+.teach-card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.teach-icon {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 12px;
+  font-size: 1.25rem;
+  color: var(--lg-accent, var(--global-theme-color));
+  background: color-mix(in srgb, var(--lg-accent, var(--global-theme-color)) 12%, transparent);
+}
+
+body.liquid-glass div[role="main"] .teach-card-title,
+.teach-card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--global-text-color);
+}
+
+.teach-card-for {
+  font-size: 0.8rem;
+  color: var(--global-text-color-light);
+  margin: 0;
+}
+
+.teach-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+body.liquid-glass .teach-btn,
+.teach-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  text-decoration: none !important;
+  color: var(--global-text-color);
+  background: var(--lg-flat-fill, rgba(120, 130, 150, 0.12));
+  transition: background 0.2s ease;
+
+  &:hover {
+    background: color-mix(in srgb, var(--lg-accent, var(--global-theme-color)) 16%, transparent);
+  }
+}
+
+body.liquid-glass .teach-btn-dl,
+.teach-btn-dl {
+  color: var(--lg-accent, var(--global-theme-color));
 }
