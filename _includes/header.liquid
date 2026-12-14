@@ -1,10 +1,16 @@
 <header>
   <!-- Nav Bar -->
-  <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
+  {%- assign navbar_hug = true -%}
+  {%- if site.navbar_name == true and page.permalink != '/' -%}{%- assign navbar_hug = false -%}{%- endif -%}
+  {%- if site.enable_navbar_social and page.permalink == '/' -%}{%- assign navbar_hug = false -%}{%- endif -%}
+  <nav
+    id="navbar"
+    class="navbar navbar-light navbar-expand-md {% if navbar_hug %}lg-nav-hug {% endif %}{% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}"
+    role="navigation"
+  >
     <div class="container">
-      {% if page.permalink != '/' %}
-        {% if site.navbar_name %}
-        <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
+      {%- capture navbar_name -%}
+        <a class="navbar-brand title font-weight-lighter__NAME_CLASS__" href="{{ site.baseurl }}/">
           {%- if site.title == "blank" -%}
             {%- if site.last_name -%}
               {{- site.last_name -}}&nbsp;
@@ -19,6 +25,16 @@
             {{- site.title -}}
           {%- endif -%}
         </a>
+      {%- endcapture -%}
+      {% if site.navbar_name == 'mobile' %}
+        <!-- Name only while the menu is folded into the toggle button (phones held upright) -->
+        {{ navbar_name | replace: '__NAME_CLASS__', ' d-md-none' }}
+        {% if page.permalink == '/' and site.enable_navbar_social %}
+          <div class="navbar-brand social d-none d-md-block">{% include social.liquid %}</div>
+        {% endif %}
+      {% elsif page.permalink != '/' %}
+        {% if site.navbar_name %}
+          {{ navbar_name | replace: '__NAME_CLASS__', '' }}
         {% endif %}
       {% elsif site.enable_navbar_social %}
         <!-- Social Icons -->
