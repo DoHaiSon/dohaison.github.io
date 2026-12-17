@@ -1,7 +1,7 @@
 {% if site.translate.enabled %}
   <!-- On-demand page translation (see assets/js/translate.js) -->
   <script>
-    window.LG_TRANSLATE = { source: {{ site.translate.source | default: 'en' | jsonify }} };
+    window.LG_TRANSLATE = { source: {{ site.translate.source | default: 'en' | jsonify }}, fixed: {{ site.translate.fixed | default: empty | jsonify }} };
   </script>
   <script defer src="{{ '/assets/js/translate.js' | relative_url | bust_file_cache }}"></script>
 {% endif %}

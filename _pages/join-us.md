@@ -4,7 +4,7 @@ permalink: /join-us/
 title: Join us
 description: Openings for students who want to work with me.
 nav: true
-nav_order: 5
+nav_order: 6
 ---
 
 <section class="teach-section">

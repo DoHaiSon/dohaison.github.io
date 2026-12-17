@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .page { fill: #0060df; }
+    .fold { fill: #9cc2f5; }
+    .ink { fill: #ffffff; }
+    .pole { stroke: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .page { fill: #6cb4ff; }
+      .fold { fill: #1f5fae; }
+      .ink { fill: #06121f; }
+      .pole { stroke: #06121f; }
+    }
+  </style>
+  <path class="page" d="M7 4h18a4 4 0 0 1 4 4v14l-7 7H7a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z"/>
+  <path class="fold" d="M29 22h-4.5a2.5 2.5 0 0 0-2.5 2.5V29z"/>
+  <rect class="ink" x="3" y="11" width="26" height="2"/>
+  <circle class="ink" cx="10" cy="7.5" r="1.6"/>
+  <circle class="ink" cx="22" cy="7.5" r="1.6"/>
+  <path class="pole" d="M11.5 16v9.5" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <path class="ink" d="M12.5 15.5H21l-2.2 3 2.2 3h-8.5z"/>
+</svg>

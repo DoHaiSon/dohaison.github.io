@@ -51,6 +51,10 @@
         aria-label="Toggle navigation"
       >
         <span class="sr-only">Toggle navigation</span>
+        {%- assign nav_new_pages = site.pages | where_exp: 'x', 'x.nav and x.nav_new' -%}
+        {%- if nav_new_pages.size > 0 %}
+          <span class="nav-party" aria-hidden="true"></span>
+        {%- endif %}
         <span class="icon-bar top-bar"></span>
         <span class="icon-bar middle-bar"></span>
         <span class="icon-bar bottom-bar"></span>
@@ -114,8 +118,12 @@
                 {% assign parent_link = p.permalink | remove: 'index.html' %}
                 <li class="nav-item {% if page.url contains parent_link %}active{% endif %}">
                   {% if p.permalink contains '/blog/' %}{% assign url = '/blog/' %} {% else %}{% assign url = p.url %}{% endif %}
-                  <a class="nav-link" href="{{ url | relative_url }}">
-                    {{- p.title }}
+                  <a class="nav-link{% if p.nav_new %} nav-new{% endif %}" href="{{ url | relative_url }}">
+                    {%- if p.nav_new -%}
+                      <span class="nav-new-word">{{ p.title }}</span><span class="nav-party" aria-hidden="true"></span>
+                    {%- else -%}
+                      {{ p.title }}
+                    {%- endif %}
                     {% if page.url contains p.url %}
                       <span class="sr-only">(current)</span>
                     {% endif %}
@@ -194,6 +202,9 @@
       </div>
     </div>
   </nav>
+  {%- if nav_new_pages.size > 0 %}
+    <script defer src="{{ '/assets/js/nav-party.js' | relative_url | bust_file_cache }}"></script>
+  {%- endif %}
   {% if site.enable_progressbar %}
     <!-- Scrolling Progress Bar -->
     <progress id="progress" value="0">
