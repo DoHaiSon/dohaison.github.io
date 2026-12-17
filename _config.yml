@@ -57,6 +57,9 @@ translate:
     - { code: fr, name: Français, label: French }
     - { code: de, name: Deutsch, label: German }
     - { code: es, name: Español, label: Spanish }
+  # Fixed wording that always wins over the translation service
+  fixed:
+    vi: { Ghost Projects: Dự án ma }
 
 # -----------------------------------------------------------------------------
 # AI view (/ai/, /llms.txt, /llms-full.txt, /ai/*.json, /ai/**/*.md)
@@ -463,7 +466,6 @@ imagemagick:
     - ".jpeg"
     - ".png"
     - ".tiff"
-    - ".gif"
   output_formats:
     webp: "-quality 85"
 

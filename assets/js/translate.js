@@ -116,7 +116,7 @@
     } catch (e) {
       obj = {};
     }
-    memory[lang] = obj;
+    memory[lang] = Object.assign(obj, (cfg.fixed || {})[lang]);
     return obj;
   }
 

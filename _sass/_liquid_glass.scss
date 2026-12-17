@@ -1927,3 +1927,132 @@ ul.alumni-list {
     margin-right: auto;
   }
 }
+
+// Party popper on nav items marked nav_new: true (every page). assets/js/nav-party.js adds the
+// pieces and the wiggle class at random intervals.
+.nav-link.nav-new {
+  position: relative;
+}
+
+.nav-new-word {
+  display: inline-block;
+  transform-origin: 50% 85%;
+}
+
+.nav-party {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.nav-party-piece {
+  position: absolute;
+  left: -2px;
+  top: -2px;
+  display: block;
+  border-radius: 1px;
+  will-change: transform, opacity;
+}
+
+.navbar-toggler {
+  position: relative;
+}
+
+.nav-wiggle {
+  animation: nav-wiggle 0.9s ease-in-out;
+}
+
+@keyframes nav-wiggle {
+  0%,
+  100% {
+    transform: none;
+  }
+  15% {
+    transform: translateX(-3px) rotate(-8deg);
+  }
+  30% {
+    transform: translateX(3px) rotate(7deg);
+  }
+  45% {
+    transform: translateX(-2px) rotate(-5deg);
+  }
+  60% {
+    transform: translateX(2px) rotate(3deg);
+  }
+  75% {
+    transform: translateX(-1px) rotate(-1deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-wiggle {
+    animation: nav-wiggle-soft 1.4s ease-in-out;
+  }
+
+  @keyframes nav-wiggle-soft {
+    0%,
+    100% {
+      transform: none;
+    }
+    30% {
+      transform: rotate(-3deg);
+    }
+    65% {
+      transform: rotate(3deg);
+    }
+  }
+}
+
+// Apps page (reuses the Teaching card styles)
+.app-link {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+.app-icon {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 12px;
+}
+
+// The digging loop sits in the same glass frame as the cards
+.apps-digging {
+  @include lg-glass(var(--lg-glass-bg), $lg-radius-lg, 18px);
+  width: min(480px, 100%);
+  margin: 2.5rem auto 0;
+  overflow: hidden;
+
+  // the rim drawn over the picture, which would otherwise hide the inset highlights
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    box-shadow:
+      inset 0 1px 0 var(--lg-glass-highlight),
+      inset 0 -1px 0 color-mix(in srgb, var(--lg-glass-highlight) 40%, transparent),
+      inset 0 0 22px var(--lg-glass-glow);
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+  }
+}
+
+.apps-digging .apps-digging-dark,
+html[data-theme="dark"] .apps-digging .apps-digging-light {
+  display: none;
+}
+
+html[data-theme="dark"] .apps-digging .apps-digging-dark {
+  display: block;
+}
