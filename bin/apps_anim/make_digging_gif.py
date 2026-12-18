@@ -11,6 +11,8 @@ Original artwork, GPL-3 like the rest of the site.
 """
 import math
 import os
+from io import BytesIO
+
 from PIL import Image, ImageDraw
 
 # ---- look of the character (change freely) -------------------------------------------
@@ -795,11 +797,22 @@ def check(out):
 
 
 def load_pop_icons(paths, size=12):
-    """Replace POPS with the user's own PNGs: scaled to fit size x size, transparent
+    """Replace POPS with the user's own images: scaled to fit size x size, transparent
     background kept (alpha < 128 is see-through), at most 8 colours per icon."""
     pops = []
     for n, path in enumerate(paths):
-        im = Image.open(path).convert("RGBA")
+        if os.path.splitext(path)[1].lower() == ".svg":
+            try:
+                import cairosvg
+            except ModuleNotFoundError as exc:
+                if exc.name != "cairosvg":
+                    raise
+                raise SystemExit("SVG icons require CairoSVG. Install it with: pip install CairoSVG") from exc
+            source = BytesIO(cairosvg.svg2png(url=path, output_width=size, output_height=size))
+        else:
+            source = path
+        with Image.open(source) as image:
+            im = image.convert("RGBA")
         im.thumbnail((size, size), Image.LANCZOS)
         alpha = im.getchannel("A").point(lambda v: 255 if v >= 128 else 0)
         q = im.convert("RGB").quantize(8, dither=Image.Dither.NONE).convert("RGB")
@@ -827,8 +840,8 @@ def load_pop_icons(paths, size=12):
 def main():
     import argparse
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--pop-icon", action="append", default=[], metavar="PNG",
-                    help="PNG to pop out of the rock instead of the app icons (repeat for more)")
+    ap.add_argument("--pop-icon", action="append", default=[], metavar="IMAGE",
+                    help="image or SVG to pop out of the rock instead of the app icons (repeat for more)")
     args = ap.parse_args()
     if args.pop_icon:
         load_pop_icons(args.pop_icon)

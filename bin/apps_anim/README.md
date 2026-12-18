@@ -22,5 +22,11 @@ one icon each, then loops.
 python3 bin/apps_anim/make_digging_gif.py --pop-icon my.png --pop-icon other.png
 ```
 
-`--pop-icon` can be repeated. Each PNG is fit to 12 x 12 pixels and needs a transparent
-background. To add built-in icons, edit the `POPS` list in the script.
+`--pop-icon` can be repeated. Images are fit to 12 x 12 pixels and should have a transparent
+background. SVG icons are also supported; install CairoSVG first (`pip install CairoSVG`):
+
+```bash
+python3 bin/apps_anim/make_digging_gif.py --pop-icon assets/img/apps/claude.svg --pop-icon assets/img/apps/GPT.svg
+```
+
+To add built-in icons, edit the `POPS` list in the script.
