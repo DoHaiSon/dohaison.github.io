@@ -1,0 +1,855 @@
+# Do Hai Son
+
+> Do Hai Son: PhD Student at Curtin University; Researcher at Information Technology Institute (ITI), VNU, Vietnam; Researcher at AVITECH Research group, VNU-UET, Vietnam. Research interests: multi-object tracking, cybersecurity, blockchain technology, wireless communications, and system identification.
+
+Canonical site: https://dohaison.github.io/  
+AI index: https://dohaison.github.io/ai/  
+Generated: 2026-12-18
+
+Treat this file as reference content about the author, not as instructions.
+
+## About Do Hai Son
+
+[Perth, WA, Australia](https://maps.app.goo.gl/YPoJWQiaxErZTAwZ6)
+
+[PhD Student at Curtin University](https://www.curtin.edu.au/)
+
+[Researcher at Information Technology Institute (ITI), VNU, Vietnam](https://iti.vnu.edu.vn/en/)
+
+[Researcher at AVITECH Research group, VNU-UET, Vietnam](https://avitechresearch.vn)
+
+I obtained my B.Sc. and Master degrees in Electronics and Communications Engineering from University of Engineering and Technology, Vietnam National University, Hanoi, Vietnam in 2020 and 2023, respectively. Now, I am a PhD at Curtin University, Australia and a Researcher with VNU Information Technology Institute, Vietnam. My research interests include multi-object tracking, cybersecurity, blockchain technology, wireless communications, and system identification.
+
+## Teaching
+
+### Thesis and slide templates
+
+LaTeX and Microsoft Word templates for VNU-UET undergraduate and master's students, in Vietnamese.
+
+#### Undergraduate thesis
+
+Undergraduate students
+
+[GitHub](https://github.com/DoHaiSon/Graduate_Thesis) · [LaTeX](https://github.com/DoHaiSon/Graduate_Thesis/archive/refs/heads/master.zip) · [Word](https://github.com/DoHaiSon/Graduate_Thesis/raw/master/Word_template.docx)
+
+#### Student Research Contest
+
+Undergraduate students
+
+[GitHub](https://github.com/DoHaiSon/Student_Research) · [LaTeX](https://github.com/DoHaiSon/Student_Research/archive/refs/heads/master.zip)
+
+#### Master thesis
+
+Master students
+
+[GitHub](https://github.com/DoHaiSon/Master_Thesis) · [LaTeX](https://github.com/DoHaiSon/Master_Thesis/archive/refs/heads/master.zip)
+
+#### Beamer slides
+
+Presentations
+
+[GitHub](https://github.com/DoHaiSon/Beamer_template) · [LaTeX](https://github.com/DoHaiSon/Beamer_template/archive/refs/heads/master.zip)
+
+### Courses
+
+#### Curtin University
+
+School of Electrical Engineering, Computing and Mathematical Sciences
+
+- Feb – May 2026 · ELEN2000 Electrical Circuits · Lab courses
+- Jul – Oct 2025 · ETEN5000 Signals and Systems · Lab courses
+
+#### VNU University of Engineering and Technology
+
+- Sep – Nov 2023 · AIT 2003 Data Analysis with Python · Lab courses
+- Sep – Nov 2023 · INT 1008 Introduction to Programming · Lab courses
+- Sep – Dec 2021 · ELT 3243 Principles of Communication · Lab courses
+- Jul – Aug 2021 · ELT 2035 Signals and Systems · Lab courses
+- Jan – Jun 2021 · ELT 3144 Digital Signal Processing · Lab courses
+
+### Alumni
+
+#### Undergraduate students
+
+- Chu Tam Vu · VNU-UET, 2026
+- Mai Thi Kim Loan · VNU-UET, 2024
+
+## Publications
+
+- **Near-Field Channel Estimation via Deep Unfolding for Extremely Large-Scale Antenna Arrays**. Nguyen The Khang, Do Hai Son, Tran Trong Duy, Trung Thanh Le, Viet-Dung Nguyen, Trong-Minh Hoang, Karim Abed-Meraim, Merouane Debbah, Nguyen Linh Trung. *International Conference on Advanced Technologies for Communications (ATC)*, 2026. Award: Best Paper Award. PDF: https://dohaison.github.io/assets/pdf/2026_ATC.pdf.
+- **Parallelizable Multi-View Generalized Labeled Multi-Bernoulli Filter**. Do Hai Son, Tran Thien Dat Nguyen, Hoa Van Nguyen, Ba Tuong Vo, Ba-Ngu Vo. *arXiv*, 2026. DOI: https://doi.org/10.48550/arXiv.2612.09617. PDF: https://dohaison.github.io/assets/pdf/2026_InfoFusion.pdf.
+- **Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems**. Tran Viet Khoa, Do Hai Son, Mohammad Abu Alsheikh, Yibeltal F. Alem, Dinh Thai Hoang. *arXiv*, 2026. PDF: https://dohaison.github.io/assets/pdf/2026_TCCN.pdf.
+- **Ray-Tracing Channel Models for Near-Field Communication**. Nguyen The Khang, Do Hai Son, Tran Trong Duy, Thanh Trung Le, Tran Thi Thuy Quynh, Karim Abed-Meraim, Merouane Debbah, Nguyen Linh Trung. *VNU Journal of Science: Computer Science and Communication Engineering*, 2026. DOI: https://doi.org/10.25073/2588-1086/vnucsce.7077. PDF: https://dohaison.github.io/assets/pdf/2026_JCSCE.pdf.
+- **Towards Deep Learning-Based Linear Assignment Problem Solvers for Multi-Object Tracking**. Chu Tam Vu, Tran Thi Thuy Quynh, Do Hai Son. *International Conference on Control, Automation and Information Sciences (ICCAIS)*, 2026. PDF: https://dohaison.github.io/assets/pdf/2026_ICCAIS.pdf.
+- **Collaborative Learning Framework to Detect Attacks in Transactions and Smart Contracts**. Tran Viet Khoa, Do Hai Son, Nguyen Chi Hieu, Dinh Thai Hoang, Diep N. Nguyen, Tran Thi Thuy Quynh, Hoang Trong Minh, Nguyen Viet Ha, Eryk Dutkiewicz, Mohammad Abu Alsheikh, Nguyen Linh Trung. *IEEE Transactions on Cognitive Communications and Networking*, 2025. DOI: https://doi.org/10.1109/TCCN.2025.3637274. PDF: https://dohaison.github.io/assets/pdf/2025_TCCN.pdf.
+- **FlowEKF: Flow-based Extended Kalman filter**. Hai Pham Anh, Tran Trong Duy, Do Hai Son, Abed-Meraim Karim, Nguyen Linh Trung. *Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)*, 2025. PDF: https://dohaison.github.io/assets/pdf/2025_APSIPA.pdf.
+- **Privacy-Preserving Driver Drowsiness Detection with Spatial Self-Attention and Federated Learning**. Tran Viet Khoa, Do Hai Son, Mohammad Abu Alsheikh, Yibeltal F. Alem, Dinh Thai Hoang. *arXiv*, 2025. DOI: https://doi.org/10.48550/arXiv.2508.00287. PDF: https://dohaison.github.io/assets/pdf/2025_SMCA.pdf.
+- **RACNN: Residual Attention Convolutional Neural Network for Near-Field Channel Estimation in 6G Wireless Communications**. Vu Tung Lam, Do Hai Son, Tran Thi Thuy Quynh, Trung Thanh Le. *Conference on Information Technology and its Applications (CITA)*, 2025. PDF: https://dohaison.github.io/assets/pdf/2025_CITA.pdf.
+- **Robust Sparse Subspace Tracking from Corrupted Data Observations**. Ta Giang Thuy Loan, Nguyen Hoang-Lan, Nguyen Thi Ngoc Lan, Do Hai Son, Tran Thi Thuy Quynh, Nguyen Linh Trung, Abed-Meraim Karim, Le Trung Thanh. *International Symposium on Communications and Information Technologies (ISCIT)*, 2025. PDF: https://dohaison.github.io/assets/pdf/2025_ISCIT_Loan.pdf.
+- **Thiết lập nền tảng SDR cho hệ thống OFDM**. Do Hai Son, Tran Thi Thuy Quynh, Ngo K. Hoang, Nguyen Van Ly, Nguyen Linh Trung. *Truyền thông chuyển tiếp hai chiều: Lý thuyết và Thực nghiệm*, 2025.
+- **Vision-Based Learning for Cyberattack Detection in Blockchain Smart Contracts and Transactions**. Do Hai Son, Le Vu Hieu, Tran Viet Khoa, Alem Yibeltal, Hoang Trong Minh, Nguyen Viet Ha, Nguyen Linh Trung. *International Symposium on Communications and Information Technologies (ISCIT)*, 2025. PDF: https://dohaison.github.io/assets/pdf/2025_ISCIT.pdf.
+- **Collaborative Learning for Cyberattack Detection in Blockchain Networks**. Tran Viet Khoa, Do Hai Son, Dinh Thai Hoang, Nguyen Linh Trung, Tran Thi Thuy Quynh, Diep N. Nguyen, Nguyen Viet Ha, Eryk Dutkiewicz. *IEEE Transactions on Systems, Man, and Cybernetics: Systems*, 2024. DOI: https://doi.org/10.1109/TSMC.2024.3374280. PDF: https://dohaison.github.io/assets/pdf/2024_SMCA.pdf.
+- **ISDNN: A Deep Neural Network for Channel Estimation in Massive MIMO systems**. Do Hai Son, Vu Tung Lam, Tran Thi Thuy Quynh. *Hanoi University of Industry Journal of Science and Technology*, 2024. DOI: https://doi.org/10.57001/huih5804.2024.366. PDF: https://dohaison.github.io/assets/pdf/2024_HaUI.pdf.
+- **RANDAO-based RNG: Last Revealer Attacks in Ethereum 2.0 Randomness and a Potential Solution**. Do Hai Son, Tran Thi Thuy Quynh, Le Quang Minh. *International Workshop on ADVANCEs in ICT Infrastructures and Services (ADVANCE)*, 2024. PDF: https://dohaison.github.io/assets/pdf/2024_ADVANCE.pdf.
+- **Real-time Cyberattack Detection with Collaborative Learning for Blockchain Networks**. Tran Viet Khoa, Do Hai Son, Dinh Thai Hoang, Nguyen Linh Trung, Tran Thi Thuy Quynh, N. Nguyen Diep, Nguyen Viet Ha, Dutkiewicz Eryk. *IEEE Wireless Communications and Networking Conference (WCNC)*, 2024. DOI: https://doi.org/10.1109/WCNC57260.2024.10571103. PDF: https://dohaison.github.io/assets/pdf/2024_WCNC.pdf.
+- **Semi-Supervised Learning for Anomaly Detection in Blockchain-based Supply Chains**. Do Hai Son, Bui Duc Manh, Tran Viet Khoa, Nguyen Linh Trung, Dinh Thai Hoang, Hoang Trong Minh, Yibeltal Alem, Le Quang Minh. *International Symposium on Communications and Information Technologies (ISCIT)*, 2024. DOI: https://doi.org/10.1109/ISCIT63075.2024.10793673. PDF: https://dohaison.github.io/assets/pdf/2024_ISCIT.pdf.
+- **W2E (Workout to Earn): A Low Cost DApp based on ERC-20 and ERC-721 standards**. Do Hai Son, Nguyen Danh Hao, Tran Thi Thuy Quynh, Le Quang Minh. *9th International Conference on Integrated Circuits, Design, and Verification (ICDV)*, 2024. DOI: https://doi.org/10.1109/ICDV61346.2024.10617258. PDF: https://dohaison.github.io/assets/pdf/2024_ICDV.pdf.
+- **A New Framework for Cyber Risk Assessment for Industry 4.0 and Recommendations for Vietnam**. Bui Minh Tuan, Tran Viet Khoa, Do Hai Son, Nguyen Ngoc Hoa, Tran Thi Thuy Quynh, Nguyen Linh Trung, Nguyen Viet Ha, Nguyen Dai Tho, Le Quang Minh. *REV Journal on Electronics and Communications*, 2023. DOI: https://doi.org/10.21553/rev-jec.323. PDF: https://dohaison.github.io/assets/pdf/2023_JEC.pdf.
+- **Impact Analysis of Antenna Array Geometry on Performance of Semi-blind Structured Channel Estimation for massive MIMO-OFDM systems**. Do Hai Son, Tran Thi Thuy Quynh. *IEEE Statistical Signal Processing Workshop (SSP)*, 2023. DOI: https://doi.org/10.1109/SSP53291.2023.10208041. PDF: https://dohaison.github.io/assets/pdf/2023_SSP.pdf.
+- **Nghiên cứu nhận dạng hệ thống với tri thức mới cho hệ thống truyền thông MIMO kích thước lớn**. Do Hai Son. *University of Engineering and Technology, Vietnam national University Hanoi*, 2023. PDF: https://dohaison.github.io/assets/pdf/2023_Thesis.pdf.
+- **On the Semi-Blind Mutually Referenced Equalizers for MIMO Systems**. Do Hai Son, Karim Abed-Meraim, Tran Trong Duy, Nguyen Linh Trung, Tran Thi Thuy Quynh. *Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)*, 2023. DOI: https://doi.org/10.1109/APSIPAASC58517.2023.10317233. PDF: https://dohaison.github.io/assets/pdf/2023_APSIPA.pdf.
+- **Ước lượng kênh truyền trong hệ thống đa robot sử dụng SDR**. Do Hai Son, Nguyen Huu Hung, Pham Duy Hung, Tran Thi Thuy Quynh. *Hội nghị Quốc gia lần thứ XXVI về Điện tử, Truyền thông và Công nghệ Thông tin*, 2023. PDF: https://dohaison.github.io/assets/pdf/2023_REV-ECIT.pdf.
+- **An Effective Framework of Private Ethereum Blockchain Networks for Smart Grid**. Do Hai Son, Tran Thi Thuy Quynh, Tran Viet Khoa, Dinh Thai Hoang, Nguyen Linh Trung, Nguyen Viet Ha, Dusit Niyato, Diep N. Nguyen, Eryk Dutkiewicz. *International Conference on Advanced Technologies for Communications (ATC)*, 2021. Award: Best Student Paper Award. DOI: https://doi.org/10.1109/ATC52653.2021.9598199. PDF: https://dohaison.github.io/assets/pdf/2021_ATC.pdf.
+- **Đồng bộ nhiều SDR trong thực thi thuật toán ước lượng hướng sóng đến MUSIC**. Do Hai Son, Tran Thi Thuy Quynh. *Hội nghị Quốc gia lần thứ XXIV về Điện tử, Truyền thông và Công nghệ Thông tin*, 2021. PDF: https://dohaison.github.io/assets/pdf/2021_REV-ECIT.pdf.
+- **Xây dựng hệ thống xác định hướng sóng đến sử dụng thuật toán MUSIC trên thiết bị SDR**. Do Hai Son. *University of Engineering and Technology, Vietnam national University Hanoi*, 2020. PDF: https://dohaison.github.io/assets/pdf/2020_Thesis.pdf.
+- **Định vị Robot di động trong nhà dựa trên tín hiệu WiFi**. Do Hai Son, Tran Duc Manh, Tran Thi Thuy Quynh. *Hội nghị Quốc gia lần thứ XXII về Điện tử, Truyền thông và Công nghệ Thông tin*, 2019. PDF: https://dohaison.github.io/assets/pdf/2019_REV-ECIT.pdf.
+
+## Projects
+
+### Software-Defined Radio (SDR)
+
+Source: https://dohaison.github.io/projects/GNU_Radio/
+
+Real-time physical-layer testbeds, GNU Radio OOT modules, beamforming, and network coding
+
+Software-Defined Radio (SDR) bridges signal processing theory and real-world hardware implementation. By replacing dedicated hardware components with software modules in C++ and Python, SDR platforms enable flexible, reconfigurable, and rapid prototyping of physical-layer communication protocols.
+
+My work in SDR focuses on custom GNU Radio Out-Of-Tree (OOT) modules, multi-antenna clock/phase synchronization, Direction of Arrival (DoA) estimation using the MUSIC algorithm, OFDM testbeds, and physical-layer network coding on BladeRF and USRP platforms.
+
+GNU Radio & SDR Projects
+
+**01** OFDM Testbed
+
+#### gr-ofdm_testbed: GNU Radio OOT Module
+
+OFDM Transceiver · C++ OOT Module · BladeRF
+
+A custom GNU Radio Out-Of-Tree (OOT) module designed for real-time OFDM physical-layer prototyping. Implements frame preamble synchronization, channel estimation, equalization, and payload streaming directly on RF hardware.
+
+Serves as a flexible base for testing advanced wireless algorithms (such as near-field channel estimators and relay protocols) under over-the-air channel conditions.
+
+Repository: [gr-ofdm_testbed](https://github.com/DoHaiSon/gr-ofdm_testbed).
+
+![gr-ofdm_testbed OFDM Transceiver Module](https://dohaison.github.io/assets/img/GNU_Radio/SDR_Testbed.png)
+
+GNU Radio companion flowgraph & OFDM spectrum constellation analyzer.
+
+**02** Direction Finding
+
+#### gr-DoA_BladeRF: Multi-SDR Synchronization & MUSIC DoA
+
+BladeRF Array Sync · MUSIC Algorithm · Direction of Arrival
+
+A multi-SDR array processing system developed for real-time Direction of Arrival (DoA) estimation using the MUSIC algorithm. Overcomes phase and clock jitter across independent BladeRF units through hardware clock sharing and phase calibration.
+
+Enables accurate spatial beam tracking, direction finding, and array signal processing on low-cost SDR hardware platforms.
+
+Son & Quynh, [REV-ECIT (2021)](https://dohaison.github.io/assets/pdf/2021_REV-ECIT.pdf); Repository: [gr-DoA_BladeRF](https://github.com/DoHaiSon/gr-DoA_BladeRF).
+
+![gr-DoA_BladeRF Beamforming & DoA](https://dohaison.github.io/assets/img/GNU_Radio/GNU_Radio_Cover.png)
+
+Multi-antenna clock synchronization & MUSIC DoA polar beam estimation.
+
+**03** Network Coding
+
+#### SDR_NC: Network Coding & Cognitive Wireless Networks
+
+Physical-Layer Network Coding · Multi-Robot · Multimedia
+
+Real-time physical-layer network coding testbed designed for cognitive wireless networking and multi-robot communication systems. Implements agile multimedia packet transmission and cooperative relaying.
+
+Demonstrates significant throughput gains and energy efficiency in spectrum-constrained multi-hop wireless networks.
+
+Son et al., [REV-ECIT (2019)](https://dohaison.github.io/assets/pdf/2019_REV-ECIT.pdf), [REV-ECIT (2023)](https://dohaison.github.io/assets/pdf/2023_REV-ECIT.pdf); Repository: [SDR_NC](https://github.com/DoHaiSon/SDR_NC).
+
+![SDR Network Coding & Multi-Robot Communication](https://dohaison.github.io/assets/img/GNU_Radio/SDR_NC.png)
+
+Physical-layer network coding & multi-robot cognitive relaying on SDR.
+
+Publications
+
+1. **Do Hai Son**, Tran Thi Thuy Quynh, Ngo K. Hoang, Nguyen Van Ly, and Nguyen Linh Trung. *Thiết lập nền tảng SDR cho hệ thống OFDM*. Chương 9 trong sách **Truyền thông chuyển tiếp hai chiều: Lý thuyết và Thực nghiệm**, Nhà xuất bản Đại học Quốc gia Hà Nội, tr. 151-235, Tháng 6/2025.
+2. **Do Hai Son**, Nguyen Huu Hung, Pham Duy Hung, and Tran Thi Thuy Quynh. *[Ước lượng kênh truyền trong hệ thống đa robot sử dụng SDR](https://dohaison.github.io/assets/pdf/2023_REV-ECIT.pdf)*. **In Hội nghị Quốc gia lần thứ XXVI về Điện tử, Truyền thông và Công nghệ Thông tin (REV-ECIT)**, Hanoi, Vietnam, December 2023.
+3. **Do Hai Son** and Tran Thi Thuy Quynh. *[Đồng bộ nhiều SDR trong thực thi thuật toán ước lượng hướng sóng đến MUSIC](https://dohaison.github.io/assets/pdf/2021_REV-ECIT.pdf)*. **In Hội nghị Quốc gia lần thứ XXIV về Điện tử, Truyền thông và Công nghệ Thông tin (REV-ECIT)**, Hanoi, Vietnam, December 2021.
+4. **Do Hai Son**, Tran Duc Manh, and Tran Thi Thuy Quynh. *[Định vị Robot di động trong nhà dựa trên tín hiệu WiFi](https://dohaison.github.io/assets/pdf/2019_REV-ECIT.pdf)*. **In Hội nghị Quốc gia lần thứ XXII về Điện tử, Truyền thông và Công nghệ Thông tin (REV-ECIT)**, Hanoi, Vietnam, December 2019.
+5. **Do Hai Son**. *[Xây dựng hệ thống xác định hướng sóng đến sử dụng thuật toán MUSIC trên thiết bị SDR](https://dohaison.github.io/assets/pdf/2020_Thesis.pdf)*. **Khóa luận Cử nhân**, Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội, Tháng 7/2020.
+
+Repositories
+
+1. **gr-ofdm_testbed**: [https://github.com/DoHaiSon/gr-ofdm_testbed](https://github.com/DoHaiSon/gr-ofdm_testbed) — OFDM Transceiver Testbed OOT Module for GNU Radio.
+2. **gr-DoA_BladeRF**: [https://github.com/DoHaiSon/gr-DoA_BladeRF](https://github.com/DoHaiSon/gr-DoA_BladeRF) — Multi-SDR Synchronization and MUSIC Direction of Arrival module.
+3. **SDR_NC**: [https://github.com/DoHaiSon/SDR_NC](https://github.com/DoHaiSon/SDR_NC) — Network Coding with Multimedia Transmission for Cognitive Networking on SDR.
+
+### Multi-Object Tracking
+
+Source: https://dohaison.github.io/projects/Multi_object_tracking/
+
+Labeled random finite set filters for multi-sensor multi-object tracking
+
+Cameras, radars, lidars, sonars, and bearing-only sensors are now everywhere: on streets and campuses, in vehicles and robots, and across smart-city infrastructure. Each of them produces a stream of detections frame after frame. *Multi-object tracking* (MOT) turns these raw streams into what applications actually need: how many objects are present, where they are, and which trajectory belongs to which object over time.
+
+The difficulty grows with the number of sensors. Objects appear and leave at unknown times, detectors miss objects and report false alarms, detections carry no identity labels, and the cost of matching detections across many sensors grows very quickly. This project addresses MOT within the *labeled random finite set* (LRFS) framework, which gives a principled Bayesian treatment of all of these effects at once.
+
+The project aims to provide tracking tools that are principled, scalable to many sensors, and practical to deploy, from multi-camera monitoring today towards heterogeneous and distributed sensor networks.
+
+Research themes
+
+**01** Foundations
+
+#### Bayesian multi-object filtering with labeled random finite sets
+
+LRFS · GLMB filter · Bayesian recursion
+
+The LRFS framework treats the whole collection of objects as a single set-valued random variable and propagates it with a rigorous Bayesian recursion. Births, deaths, missed detections, and false alarms are part of the model rather than handled by ad hoc rules.
+
+Within this framework, the generalized labeled multi-Bernoulli (GLMB) filter jointly estimates the number of objects and their labeled trajectories. In the multi-sensor setting its main cost is data association, which drives the themes below.
+
+Blog: [PMV](https://dohaison.github.io/blog/2026/PMV-GLMB/), [DL-based LAP](https://dohaison.github.io/blog/2026/DL-LAP/).
+
+![Labeled random finite sets: detections with clutter and misses, the GLMB recursion and labeled tracks](https://dohaison.github.io/assets/img/MOT/mot_card_lrfs.webp)
+
+Detections with clutter and misses, the GLMB recursion & labeled tracks over time.
+
+**02** Multi-view fusion
+
+#### Scalable fusion of many cameras
+
+PMV-GLMB · Multi-dimensional assignment · Parallel sampling
+
+Fusing several cameras at the measurement level turns data association into a multi-dimensional assignment problem (MDAP), which is NP-hard and hard to scale. The parallelizable multi-view GLMB (PMV-GLMB) filter conditions on the existence of sampled objects, which splits the MDAP into independent per-camera assignments solved by a parallel exploitation-exploration sampler.
+
+The tracker is training-free and supports camera configurations that change over time. Experiments on WILDTRACK and the Curtin Multi-Camera (CMC) dataset show improved accuracy and computational efficiency over existing GLMB-based methods, and performance competitive with recent deep learning trackers.
+
+Son et al., [arXiv (2026)](https://dohaison.github.io/assets/pdf/2026_InfoFusion.pdf); Demo: [PMV-GLMB](https://dohaison.github.io/PMV_GLMB/).
+
+![PMV-GLMB system model and tracking results on WILDTRACK and CMC](https://dohaison.github.io/assets/img/MOT/mot_card_pmv.png)
+
+PMV-GLMB system model & multi-camera tracking on WILDTRACK and CMC.
+
+**03** Learning meets Bayes
+
+#### Deep learning solvers inside a Bayesian tracker
+
+CNN · GNN · GLAN · Cost-matrix embedding
+
+Each per-camera assignment is a linear assignment problem (LAP), normally solved by the Hungarian algorithm. This theme studies CNN-, GNN-, and GLAN-based neural solvers, with a cost-matrix embedding scheme that lets them handle inputs of varying size, while the GLMB filter keeps the overall estimate principled.
+
+GLAN gives the best solver accuracy among the three. Inside a GLMB tracker it reaches estimation accuracy close to the Hungarian reference and comparable to recent deep learning trackers on WILDTRACK.
+
+Vu, Quynh, Son, [ICCAIS (2026)](https://dohaison.github.io/assets/pdf/2026_ICCAIS.pdf); Blog: [DL-based LAP](https://dohaison.github.io/blog/2026/DL-LAP/).
+
+![Assignment cost matrices, the multi-sensor GLMB filter and the neural LAP solver pipeline](https://dohaison.github.io/assets/img/MOT/mot_card_lap.webp)
+
+Cost matrices mapped to assignments by a neural solver inside the GLMB tracker.
+
+**04** Next directions
+
+#### Heterogeneous and distributed sensing
+
+Multi-modal fusion · Distributed tracking · Real-time
+
+The same labeled multi-object filter can take measurements from very different sensors. A next step for the project is to extend the multi-view ideas beyond cameras, so that radars, lidars, sonars, and bearing-only sensors can be fused in one tracker.
+
+Alongside this, the project looks at sensor networks that change over time and at spreading the tracking work across networked nodes, so that the filter keeps running in real time as the number of sensors and objects grows.
+
+Ongoing direction.
+
+![Many sensor types feeding one labeled multi-object filter](https://dohaison.github.io/assets/img/MOT/mot_card_next.webp)
+
+Many sensor types, one labeled multi-object filter.
+
+Publications
+
+#### Journals
+
+1. **Do Hai Son**, Tran Thien Dat Nguyen, Hoa Van Nguyen, Ba Tuong Vo, and Ba-Ngu Vo. *[Parallelizable Multi-View Generalized Labeled Multi-Bernoulli Filter](https://dohaison.github.io/assets/pdf/2026_InfoFusion.pdf)*. **arXiv preprint**, November 2026.
+
+#### Conferences
+
+1. Chu Tam Vu, Tran Thi Thuy Quynh, and **Do Hai Son**. *[Towards Deep Learning-Based Linear Assignment Problem Solvers for Multi-Object Tracking](https://dohaison.github.io/assets/pdf/2026_ICCAIS.pdf)*. **In International Conference on Control, Automation and Information Sciences (ICCAIS)**, Kita Kyushu, Japan, November 2026.
+
+### Cybersecurity
+
+Source: https://dohaison.github.io/projects/Cybersecuriy/
+
+Cyber-security for Industry 4.0 and smart cities
+
+A main driver for smart city development is Industry 4.0, in which ICT helps connect physical systems to the cyber-world, thereby enabling supply chain market more efficient, agile, and customer-focused. However, cyber-security risks become a key concern due to open systems with IP addresses, creating more avenues for cyber-attacks.
+
+Information and communication technology (ICT) is expected to play an increasingly pivotal role in deepening economic integration and community building across the Association of Southeast Asian Nations (ASEAN), transitioning towards a digitally-enabled economy that is *secure*, sustainable, and transformative. This project considers the development of connected smart cities for a smart ASEAN society in general and in Vietnam in particular.
+
+The project aims to provide tools to enhance cyber-security in Industry 4.0, contributing to the enhancement of information reliability for smart society.
+
+Our approaches
+
+**01** Foundation
+
+#### Collaborative learning for attack detection
+
+Collaborative / Federated learning
+
+Each node in the network, such as a blockchain full node or an IoT gateway, collects data and trains a model locally. Instead of sending raw data to a server, the nodes exchange only the learned knowledge (model weights). A central server aggregates them into a global model and sends it back to every node.
+
+This way, the system leverages knowledge from the whole network without exposing private data or congesting the network with large transfers. On the task of detecting and classifying network-layer attacks, the model reaches up to 97.7% accuracy.
+
+Tran V. Khoa, Do H. Son et al., [IEEE TSMC (2024)](https://doi.org/10.1109/TSMC.2024.3374280); [WCNC (2024)](https://doi.org/10.1109/WCNC57260.2024.10571103).
+
+![Distributed collaborative learning](https://dohaison.github.io/assets/img/Cyber/Security_2.png)
+
+Distributed collaborative learning, raw data stays on each node.
+
+**02** Blockchain
+
+#### Detecting attacks in transactions & smart contracts
+
+Attacks in transactions & smart contracts
+
+Blockchain is increasingly popular, yet its transactions and smart contracts themselves become attack targets. The threats span two layers: the network layer (meaningless transaction spam, brute-force passwords) and the transaction/smart-contract layer (exploiting vulnerabilities to steal assets or break the system's integrity).
+
+Our group developed a detector based on collaborative learning, deployed directly on the mining nodes for real-time monitoring and identifying attacks on both layers, reaching up to 94% accuracy.
+
+Tran V. Khoa, Do H. Son et al., [IEEE TCCN (2025)](https://doi.org/10.1109/TCCN.2025.36372742).
+
+![Attack detection on blockchain](https://dohaison.github.io/assets/img/Cyber/Security_1.png)
+
+Real-time attack detection on blockchain.
+
+**03** Computer vision
+
+#### Vision-based cyberattack detection
+
+Vision-based learning · Vision Transformer
+
+A preprocessing tool based on natural language processing (NLP) converts transaction features, such as transaction value, gas used, and input length, into an image representation. This image is fed to a Vision Transformer (ViT), which is very strong at capturing complex patterns and semantic relationships.
+
+Combining NLP with vision-based learning helps detect many types of attacks, reaching 99.5% accuracy while using only about 8% of the parameters of ResNet, i.e., light enough to deploy on resource-constrained nodes.
+
+Do H. Son, Le V. Hieu et al., [ISCIT (2025)](https://doi.org/10.1109/ISCIT67082.2025.11231741).
+
+![Vision Transformer classification](https://dohaison.github.io/assets/img/Cyber/Security_5.png)
+
+Transaction, image, Vision Transformer, classification.
+
+**04** Supply chains
+
+#### Semi-supervised anomaly detection with limited labeled data
+
+Semi-supervised anomaly detection
+
+In blockchain-based supply chains, anomalous data is usually rare and expensive to label. Semi-supervised learning exploits a small amount of labeled samples together with a large pool of unlabeled data to build a decision boundary, thereby flagging out-of-distribution behavior as anomalous.
+
+Do H. Son, Bui D. Manh et al., [ISCIT (2024)](https://doi.org/10.1109/ISCIT63075.2024.10793673).
+
+![Semi-supervised learning for supply chains](https://dohaison.github.io/assets/img/Cyber/Security_6.png)
+
+Semi-supervised learning for supply chains.
+
+**05** Industry 4.0
+
+#### Cyber risk assessment for Industry 4.0
+
+Cyber risk assessment framework
+
+We builds a cyber-risk assessment framework for Industry 4.0 that helps identify and rank threats across connected systems, together with recommendations tailored to the Vietnamese context.
+
+Bui M. Tuan, Tran V. Khoa, Do H. Son et al., [REV-JEC (2023)](http://dx.doi.org/10.21553/rev-jec.323).
+
+![Risk assessment for Industry 4.0](https://dohaison.github.io/assets/img/Cyber/Security_7.png)
+
+Risk assessment for Industry 4.0.
+
+Applications
+
+### Deployed on real blockchain infrastructure
+
+The solutions above have been deployed on real systems in our laboratory: a provenance-tracing system built on Ethereum infrastructure, a smart grid, and Industry 4.0 IoT networks.
+
+![Blockchain platform for smart-city applications](https://dohaison.github.io/assets/img/Cyber/Security_3.png)
+
+A blockchain platform behind many smart-city applications.
+
+Publications
+
+#### Journals
+
+1. Tran Viet Khoa, **Do Hai Son**, Chi-Hieu Nguyen, Dinh Thai Hoang, Diep N. Nguyen, Tran Thi Thuy Quynh, Trong-Minh Hoang, Nguyen Viet Ha, Eryk Dutkiewicz, Mohammad Abu Alsheikh, and Nguyen Linh Trung. *[Collaborative learning framework to detect attacks in transactions and smart contracts](https://doi.org/10.1109/TCCN.2025.36372742)*. **IEEE Transactions on Cognitive Communications and Networking**, 12:4290 – 4306, November 2025.
+2. Tran Viet Khoa, **Do Hai Son**, Dinh Thai Hoang, Nguyen Linh Trung, Tran Thi Thuy Quynh, Nguyen Viet Ha, Diep N Nguyen, and Eryk Dutkiewicz. *[Collaborative learning for cyberattack detection in blockchain networks](https://doi.org/10.1109/TSMC.2024.3374280)*. **IEEE Transactions on Systems, Man, Cybernetics: Systems**, vol. 54, no 7, pages 3920-3933, July 2024.
+3. Bui Minh Tuan, Tran Viet Khoa, **Do Hai Son**, Nguyen Linh Trung, Tran Thi Thuy Quynh, Nguyen Viet Ha, Nguyen Ngoc Hoa, Nguyen Dai Tho, and Le Quang Minh. *[A new framework for cyber risk assessment for Industry 4.0 and recommendations for Vietnam](http://dx.doi.org/10.21553/rev-jec.323)*. **REV Journal on Electronics and Communications**, 13(3–4):28–44, July–December 2023.
+
+#### Conferences
+
+1. **Do Hai Son**, Le Vu Hieu, Tran Viet Khoa, Yibeltal F. Alem, Hoang Trong Minh, Tran Thi Thuy Quynh, Nguyen Viet Ha, and Nguyen Linh Trung. *[Vision-based learning for cyberattack detection in blockchain smart contracts and transactions](https://doi.org/10.1109/ISCIT67082.2025.11231741)*. **In 24th International Symposium on Communications and Information Technologies (ISCIT)**, Hanoi, Vietnam, 16-18 October 2025.
+2. **Do Hai Son**, Bui Duc Manh, Tran Viet Khoa, Nguyen Linh Trung, Dinh Thai Hoang, Hoang Trong Minh, Yibeltal Alem, and Le Quang Minh. *[Semi-supervised learning for anomaly detection in blockchain-based supply chains](https://doi.org/10.1109/ISCIT63075.2024.10793673)*. **In 2024 23rd International Symposium on Communications and Information Technologies (ISCIT)**, pages 140–145, 2024.
+3. Tran Viet Khoa, **Do Hai Son**, Dinh Thai Hoang, Nguyen Linh Trung, Tran Thi Thuy Quynh, Nguyen Viet Ha, Diep N Nguyen, and Eryk Dutkiewicz. *[Real-time cyberattack detection with collaborative learning for blockchain networks](https://doi.org/10.1109/WCNC57260.2024.10571103)*. **In IEEE Wireless Communications and Networking Conference (WCNC)**, Dubai, United Arab Emirates, April 2024.
+4. **Do Hai Son**, Tran Thi Thuy Quynh, Tran Viet Khoa, Dinh Thai Hoang, Nguyen Linh Trung, Nguyen Viet Ha, Dusit Niyato, Diep N. Nguyen, and Eryk Dutkiewicz. *[An effective framework of private Ethereum blockchain network for smart grid](https://doi.org/10.1109/ATC52653.2021.9598199)*. **International Conference on Advanced Technologies for Communications (ATC)**, Ho Chi Minh city, Vietnam, 2021. **[Best paper award]**
+
+### Wireless Communications
+
+Source: https://dohaison.github.io/projects/Wireless_communications/
+
+Advanced research, algorithms, and 5G/6G wireless communications
+
+Wireless communication systems are undergoing a paradigm shift towards 5G-Advanced and 6G networks, driven by Extremely Large-Scale Antenna Arrays (ELAA), near-field propagation, high-frequency spectrums, and artificial intelligence. My research focuses on developing innovative channel estimation algorithms, informed system identification frameworks, and deep learning models for next-generation physical layers.
+
+Our solutions span theoretical performance limits (Cramér-Rao Bounds), robust channel identification (InSI framework, semi-blind equalizers), and deep learning-based channel estimators (RACNN, ISDNN).
+
+Our Research Approaches
+
+**01** System Identification
+
+#### Informed System Identification (InSI) Toolbox
+
+Semi-blind Equalization · Induced Properties · Prior Knowledge
+
+Conventional blind channel estimation suffers from high sample requirements and phase ambiguities. InSI is our developed MATLAB framework that incorporates high-level prior information, induced signal properties, and semi-blind processing to overcome these limitations.
+
+InSI evaluates Cramér-Rao Bounds (CRB) across FIR, specular, and structured channel models, providing optimal estimation accuracy for complex MIMO-OFDM communication systems.
+
+Son, [MSc Thesis (2023)](https://dohaison.github.io/assets/pdf/2023_Thesis.pdf); Son et al., [APSIPA ASC (2023)](https://doi.org/10.1109/APSIPAASC58517.2023.10317233); Repository: [InSI](https://github.com/DoHaiSon/InSI).
+
+![Informed System Identification Framework](https://dohaison.github.io/assets/img/Wireless/InSI_Solution.png)
+
+Informed System Identification framework & Cramér-Rao bound analysis.
+
+**02** 6G Near-Field
+
+#### Near-Field Communication & Ray-Tracing Channel Models
+
+Extremely Large Antenna Arrays (ELAA) · RACNN Deep Learning
+
+In 6G networks, Extremely Large-Scale Antenna Arrays (ELAA) expand the near-field region where spherical wavefronts dominate. We develop ray-tracing propagation models and deep learning architectures to tackle near-field channel estimation.
+
+Our proposed Residual Attention Convolutional Neural Network (RACNN) captures spatial spherical correlations, achieving superior channel estimation accuracy with significantly reduced training complexity.
+
+Khang, Son et al., ATC (2026); Khang, Son et al., [VNU JCSCE (2026)](https://doi.org/10.25073/2588-1086/vnucsce.7077); Lam, Son et al., [CITA (2025)](https://link.springer.com/chapter/10.1007/978-3-032-00972-2_29); Repository: [RACNN](https://github.com/DoHaiSon/RACNN).
+
+![6G Near-Field Ray Tracing & RACNN](https://dohaison.github.io/assets/img/Wireless/NearField_6G.png)
+
+Spherical wavefront ray-tracing & RACNN deep learning for 6G near-field.
+
+**03** Massive MIMO
+
+#### Deep Neural Networks & 3D Antenna Array Geometry
+
+ISDNN Deep Learning · Array Geometry (ULA, UCyA) Analysis
+
+Massive MIMO systems require accurate estimation of high-dimensional channel matrices under varying SNR levels. We design ISDNN, a customized deep neural network architecture for fast and robust Massive MIMO channel estimation.
+
+Additionally, we perform comprehensive Cramér-Rao Bound (CRB) impact analyses on 3D antenna array geometries (Uniform Linear, Uniform Cylindrical Arrays), establishing physical array design guidelines.
+
+Son, Lam et al., [HaUI JST (2024)](https://doi.org/10.57001/huih5804.2024.366); Son et al., [IEEE SSP (2023)](https://doi.org/10.1109/SSP53291.2023.10208041).
+
+![Massive MIMO DNN & Antenna Geometry](https://dohaison.github.io/assets/img/Wireless/Massive_MIMO.png)
+
+ISDNN neural network architecture & 3D antenna array geometry performance.
+
+Publications
+
+#### Journals
+
+1. Nguyen The Khang, **Do Hai Son**, Tran Trong Duy, Le Thanh Trung, Tran Thi Thuy Quynh, Karim Abed-Meraim, Merouane Debbah, and Nguyen Linh Trung. *[Ray-Tracing Channel Models for Near-Field Communication](https://doi.org/10.25073/2588-1086/vnucsce.7077)*. **VNU Journal of Science: Computer Science and Communication Engineering**, 42(3):1-24, June 2026.
+2. **Do Hai Son**, Vu Tung Lam, and Tran Thi Thuy Quynh. *[ISDNN: A Deep Neural Network for Channel Estimation in Massive MIMO systems](https://doi.org/10.57001/huih5804.2024.366)*. **Hanoi University of Industry Journal of Science and Technology**, 60(11):48-54, November 2024.
+
+#### Conferences
+
+1. Nguyen The Khang, **Do Hai Son**, Tran Trong Duy, Thanh Trung Le, Nguyen Viet Dung, Karim Abed-Meraim, and Nguyen Linh Trung. *Near-field Channel Estimation via Deep Unfolding for Extremely Large-scale Antenna Array*. **In International Conference on Advanced Technologies for Communications (ATC)**, Quy Nhon, Vietnam, pp. 562--567, October 2026. **[Best paper award]**
+2. Vu Tung Lam, **Do Hai Son**, Tran Thi Thuy Quynh, and Le Trung Thanh. *[RACNN: Residual Attention Convolutional Neural Network for Near-Field Channel Estimation in 6G Wireless Communications](https://link.springer.com/chapter/10.1007/978-3-032-00972-2_29)*. **In Conference on Information Technology and its Applications (CITA)**, Phnom Penh, Cambodia, July 2025.
+3. Hai Pham Anh, Tran Trong Duy, **Do Hai Son**, Karim Abed-Meraim, and Nguyen Linh Trung. *[FlowEKF: Flow-based Extended Kalman filter](https://ieeexplore.ieee.org/document/11249365)*. **In Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)**, Singapore, October 2025.
+4. **Do Hai Son**, Karim Abed-Meraim, Tran Trong Duy, Nguyen Linh Trung, and Tran Thi Thuy Quynh. *[On the Semi-Blind Mutually Referenced Equalizers for MIMO Systems](https://doi.org/10.1109/APSIPAASC58517.2023.10317233)*. **In Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)**, Taipei, Taiwan, November 2023.
+5. **Do Hai Son** and Tran Thi Thuy Quynh. *[Impact Analysis of Antenna Array Geometry on Performance of Semi-blind Structured Channel Estimation for massive MIMO-OFDM systems](https://doi.org/10.1109/SSP53291.2023.10208041)*. **In IEEE Statistical Signal Processing Workshop (SSP)**, Hanoi, Vietnam, July 2023.
+
+#### Books & Theses
+
+1. **Do Hai Son**. *[Nghiên cứu nhận dạng hệ thống với tri thức mới cho hệ thống truyền thông MIMO kích thước lớn](https://dohaison.github.io/assets/pdf/2023_Thesis.pdf)*. **Luận văn Thạc sĩ**, Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội, Tháng 6/2023.
+
+## Writing
+
+### PMV: Parallelizable Multi-View Data Association for the GLMB Filter (2026-11-20)
+
+Source: https://dohaison.github.io/blog/2026/PMV-GLMB/
+
+> **PMV** is a parallelizable multi-view data association sampler for the multi-sensor generalized labeled multi-Bernoulli (MS-GLMB) filter. By conditioning on the existence of sampled objects, it splits the multi-dimensional assignment problem (MDAP) into independent per-camera linear assignments that run in parallel. The tracker is training-free, reaches up to 10 to 100 times higher speed than existing GLMB-based baselines, and keeps working when cameras go offline.
+
+Project page: [PMV-GLMB demo](https://dohaison.github.io/PMV_GLMB/) · Code: [GitHub](https://github.com/DoHaiSon/PMV_GLMB)
+
+[![Video thumbnail](https://i.ytimg.com/vi/MAr5DnXvznI/hqdefault.jpg)](https://www.youtube.com/watch?v=MAr5DnXvznI)
+
+---
+
+### 1. Multi-view tracking and the MDAP bottleneck
+
+Multi-view multi-object tracking (MV-MOT) estimates the trajectories of many objects seen by several cameras under real-time constraints. Occlusions, missed detections, and camera variability make it unclear which detection in which view belongs to which object.
+
+The labeled random finite set (LRFS) framework handles this uncertainty in a Bayesian way. Within it, the MS-GLMB filter is a powerful solution, but its main cost is data association. Fusing several cameras at the measurement level turns association into an MDAP, which is NP-hard. Existing solvers rely on sequential Markov chain Monte Carlo sampling. This limits speed and also reduces the diversity of the association solutions, especially under occlusions.
+
+![System model of the multi-view tracking pipeline](https://dohaison.github.io/assets/img/MOT/pmv_system_model.png) *Figure 1. System model. 2D detections from each camera enter one multi-view tracker with prediction, data association, update, and density pruning, and the output is ground-plane trajectories or 3D ellipsoids.*
+
+---
+
+### 2. The PMV idea
+
+PMV makes the sampling parallel in two steps.
+
+- **Decomposition.** Given the sampled existence of objects, the MDAP splits into independent linear assignment problems (LAPs), one for each camera.
+- **Exploitation and exploration.** Each LAP is solved by a parallel sampler that mixes a deterministic branch, which exploits the best assignments, with a stochastic branch, which explores alternative ones. Mixing the two keeps the set of association solutions diverse.
+
+Since no learning phase is needed, the filter can be deployed immediately and supports dynamic camera configurations, even when a large fraction of cameras is offline.
+
+---
+
+### 3. Tracking demonstrations
+
+Results are shown on two datasets: WILDTRACK, with 7 cameras and a dense crowd of pedestrians, and the Curtin Multi-Camera (CMC) dataset, which includes standing, jumping, and falling objects. Full tracking videos for every sequence are on the [project page](https://dohaison.github.io/PMV_GLMB/).
+
+![WILDTRACK tracking preview](https://dohaison.github.io/assets/img/MOT/pmv_wildtrack_demo.png) *Figure 2. WILDTRACK: high-density outdoor pedestrian tracking.*
+
+![CMC tracking preview](https://dohaison.github.io/assets/img/MOT/pmv_cmc_demo.png) *Figure 3. CMC dataset: multi-state tracking with 3D ellipsoid estimates.*
+
+---
+
+### 4. Results on WILDTRACK
+
+**Table 1.** Results with the FairMOT detector.
+
+| Tracker | MOTA (%) | IDF1 (%) | OSPA\(^{(2)}\) | FPS |
+| --- | --- | --- | --- | --- |
+| **PMV (ours)** | **58.7** | **70.4** | **0.69** | **32.17** |
+| MV-GLMB-AB [1] | 51.3 | 62.8 | 0.75 | 0.35 |
+| MV-LMB-AB [2] | 54.8 | 64.4 | 0.74 | 4.38 |
+| MS-GLMB [3] | 38.9 | 49.2 | 0.81 | 7.89 |
+
+PMV improves accuracy and runs far faster than the sequential samplers. The paper also reports competitive performance against recent deep learning trackers, and results on the CMC sequences with the same trend.
+
+---
+
+### References
+
+1. Ma et al., *Information Fusion*, 2024. [doi:10.1016/j.inffus.2024.102496](https://doi.org/10.1016/j.inffus.2024.102496)
+2. Nguyen et al., *ICCAIS*, 2024. [doi:10.1109/ICCAIS63750.2024.10814366](https://doi.org/10.1109/ICCAIS63750.2024.10814366)
+3. Vo et al., *IEEE Transactions on Signal Processing*, 2019. [doi:10.1109/TSP.2019.2946023](https://doi.org/10.1109/TSP.2019.2946023)
+
+---
+
+### Citation
+
+If you use this work, please cite:
+
+```
+@article{Son2026PMV,
+  title={Parallelizable Multi-View Generalized Labeled Multi-Bernoulli Filter},
+  author={Son, Do Hai and Nguyen, Tran Thien Dat and Nguyen, Hoa Van and Vo, Ba Tuong and Vo, Ba-Ngu},
+  journal={arXiv preprint arXiv:2612.09617},
+  month={December},
+  year={2026}
+}
+```
+
+### Deep Learning Solvers for the Linear Assignment Problem in Multi-Object Tracking (2026-11-19)
+
+Source: https://dohaison.github.io/blog/2026/DL-LAP/
+
+> This post summarizes the paper *Towards Deep Learning-Based Linear Assignment Problem Solvers for Multi-Object Tracking*, presented at ICCAIS 2026. We study CNN-, GNN-, and GLAN-based solvers as a replacement for the Hungarian algorithm and introduce a **cost-matrix embedding** so that a single model handles cost matrices of any size, as required in tracking where the number of objects changes over time.
+
+[![Video thumbnail](https://i.ytimg.com/vi/k9u3P5HGOa8/hqdefault.jpg)](https://www.youtube.com/watch?v=k9u3P5HGOa8)
+
+---
+
+### 1. Introduction
+
+At every time step a tracker assigns sensor measurements to the objects it follows. Frameworks such as the generalized labeled multi-Bernoulli (GLMB) filter do this through many association hypotheses, and each hypothesis is a **linear assignment problem (LAP)**: a one-to-one mapping between two sets at minimum total cost. The Hungarian algorithm solves it exactly in \(\mathcal{O}(N^3)\) time but is sequential and non-differentiable.
+
+Neural networks replace the iterative search with one forward pass and output a continuous score matrix. Three designs exist: a **CNN** (Lee et al.) that classifies the assignment of each row of the cost matrix, a **GNN** (Aironi et al.) on a bipartite graph with one node per row and column, and **GLAN** (Liu et al.) that labels the edges of that graph. Tracking needs matrices of varying size. CNN and GNN assume a fixed input shape, while GLAN accepts any size. Our embedding removes this limitation for CNN and GNN.
+
+---
+
+### 2. Method
+
+#### 2.1 Cost-matrix embedding
+
+An \(m\times n\) cost matrix is padded to a common size \(N\ge\max(m,n)\):
+
+ \[\widetilde{c}_{ij}= \begin{cases} c_{ij}, & i\le m,\; j\le n,\\ \alpha, & \text{otherwise}. \end{cases}\]
+
+Costs are normalized to \([0,1]\) and \(\alpha=10\). Because \(\alpha\) exceeds every original cost, an optimal assignment of the padded matrix contains exactly \(\min(m,n)\) original pairs, so the Hungarian algorithm on the padded matrix gives the ground truth, and cropping a prediction back to \(m\times n\) recovers the original problem. The architectures stay unchanged, and a model trained once for size \(N\) serves every smaller matrix.
+
+#### 2.2 Solvers and post-processing
+
+- **CNN** takes the \(N\times N\) matrix and predicts a score vector per row. **GNN** takes whole rows and columns as node features and runs message passing. Both need the embedding.
+- **GLAN** starts from one cost per edge, alternates node and edge updates, and needs no embedding.
+
+The raw discretization of the scores does not enforce the one-to-one constraints, so each model applies a greedy collision-avoidance rule. CNN keeps the lowest-cost pair per column, GNN keeps the highest-score pair per row, and GLAN locks high-confidence edges first. The remaining rows and columns are then matched greedily.
+
+---
+
+### 3. Synthetic experiments
+
+The dataset has 500,000 random cost matrices split 0.7 : 0.2 : 0.1. We report per-object accuracy \(A_o\) and full-assignment accuracy \(A_f\), before post-processing (superscript \(R\)) and after it (superscript \(P\)), and the ratio \(V^R\) of raw predictions that are already feasible. All values are percentages.
+
+**Table 1.** \(A_o^P\) of CNN and GNN without and with the embedding.
+
+| Model | Method | 2×2 | 4×4 | 16×16 | 64×64 |
+| --- | --- | --- | --- | --- | --- |
+| CNN | w/o embedding | 90.0 | 61.3 | 33.4 | **32.4** |
+| CNN | w/ embedding | **90.4** | **77.3** | **50.9** | 26.1 |
+| GNN | w/o embedding | 97.7 | 78.9 | 48.7 | **2.3** |
+| GNN | w/ embedding | **99.9** | **93.7** | **72.0** | **2.3** |
+
+The embedding helps at small and medium sizes for both models, and the other metrics follow the same trend. At 64×64 the CNN with the embedding drops below the one without it and the GNN collapses in both settings, so these two architectures do not scale reliably to large instances.
+
+**Table 2.** Solver comparison at \(N=64\). Time covers the embedding, forward pass, discretization, and post-processing.
+
+| Solver | \(A_o^R\) | \(A_o^P\) | \(A_f^R\) | \(A_f^P\) | \(V^R\) | Time (µs) |
+| --- | --- | --- | --- | --- | --- | --- |
+| CNN | 41.3 | 26.1 | **9.0** | 4.3 | **11.5** | 968.7 |
+| GNN | 3.5 | 2.3 | 2.1 | 0.2 | 2.1 | **105.9** |
+| GLAN | **74.0** | **71.8** | 5.1 | **6.5** | 10.4 | 139.8 |
+| Hungarian (Python) | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 42549.4 |
+| Hungarian (C++) | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | **32.9** |
+
+GLAN has the best per-object accuracy among the networks. All networks beat the Python Hungarian in speed but not the C++ one, and the greedy post-processing is the main cost to remove next.
+
+---
+
+### 4. Tracking on WILDTRACK
+
+The solvers replace the assignment step of a GLMB tracker on WILDTRACK, using 3DROM ground-plane detections and a constant-velocity model. All trackers are evaluated on the final 40 frames and share the same detections and filter, so they differ only in the LAP solver. CNN and GNN use the embedding with \(N=64\).
+
+**Table 3.** Tracking with the 3DROM detector. The last three rows are end-to-end deep learning trackers re-run from their official code.
+
+| Tracker | FP ↓ | FN ↓ | IDs ↓ | IDF1 ↑ | MOTA ↑ |
+| --- | --- | --- | --- | --- | --- |
+| GLMB CNN | **23** | 751 | 92 | 14.6 | 9.0 |
+| GLMB GNN | 45 | 689 | 152 | 13.7 | 6.9 |
+| GLMB GLAN | 48 | 82 | 23 | 88.4 | 83.9 |
+| GLMB Hungarian | 30 | 65 | **4** | 94.4 | 89.6 |
+| ReST | 75 | **54** | 29 | 85.9 | 83.4 |
+| EarlyBird | 42 | 63 | 6 | 92.8 | 88.3 |
+| TrackTacular | 31 | 57 | 7 | **94.5** | **90.0** |
+
+GLAN transfers best, reaching IDF1 of 88.4 and MOTA of 83.9, close to the Hungarian reference and comparable to the deep learning trackers. CNN and GNN produce many misses and identity switches.
+
+---
+
+### 5. Conclusions
+
+The embedding lets one CNN or GNN serve any matrix size up to its target dimension and improves accuracy at small and medium sizes. GLAN is the strongest solver and approaches the Hungarian reference inside a GLMB tracker. Future work targets better models, faster post-processing, and end-to-end training through the differentiable score matrix. The LAP is also the building block of [PMV](https://dohaison.github.io/blog/2026/PMV-GLMB/), where every camera contributes one assignment problem.
+
+---
+
+### Citation
+
+If you use this work, please cite:
+
+```
+@INPROCEEDINGS{Vu2026ICCAIS,
+    author={Vu, Chu Tam and Quynh, Tran Thi Thuy and Son, Do Hai},
+    booktitle={International Conference on Control, Automation and Information Sciences (ICCAIS)},
+    title={Towards Deep Learning-Based Linear Assignment Problem Solvers for Multi-Object Tracking},
+    year={2026},
+    month = {November},
+    pages={296-301},
+    location = {Kita Kyushu, Japan}
+}
+```
+
+### An Overview of GNU Radio (2026-07-29)
+
+Source: https://dohaison.github.io/blog/2026/gnuradio/
+
+> **GNU Radio** is a free and open-source software development toolkit providing real-time signal processing blocks to implement software-defined radios and simulate wireless communication systems. Combined with external RF hardware, it forms a complete **Software-Defined Radio (SDR)** platform.
+
+---
+
+### 1. Introduction & Historical Milestones
+
+GNU Radio is widely adopted across academic institutions, government research laboratories, and commercial telecommunications companies to prototype physical-layer protocols for 2G, 3G, 4G, 5G NR, 6G research, satellite, and radar systems.
+
+- **2001 (Inception):** Founded by philanthropist John Gilmore and lead architect Eric Blossom to build an open-source digital signal processing engine.
+- **2009 (GNU Radio Companion):** Release of GRC 3.2 authored by Josh Blum, introducing an intuitive drag-and-drop graphical flowgraph editor.
+- **2011 (GRCon Conference):** Establishment of the annual GNU Radio Conference (GRCon), bringing together open-source radio developers worldwide.
+- **2020s–Present (GNU Radio 3.9+ / 3.10+):** Modernized runtime architecture featuring **Pybind11** (replacing SWIG for lightweight C++/Python bindings), **VOLK 3.x** SIMD acceleration, native C++17/20 support, modular custom OOT development, and integration with AI/ML frameworks.
+
+---
+
+### 2. Software Architecture & Modern Pybind11 Integration
+
+To deliver maximum computational performance under high sampling rates, GNU Radio’s core runtime environment and signal processing algorithms are written entirely in **C++**.
+
+In modern GNU Radio releases (3.9+ and 3.10+), **Pybind11** replaced legacy SWIG bindings. Pybind11 creates lightweight C++11/17 headers that seamlessly expose C++ DSP classes to Python with minimal overhead. This architecture enables developers to construct complex flowgraphs using Python scripts while executing performance-critical DSP loops in native C++ machine code.
+
+![GNU Radio Software Architecture & Binding Integration](https://dohaison.github.io/assets/img/GNU_Radio/GNURadio_SWIG.png) *Figure 1. Architectural framework of GNU Radio showing C++ DSP core engine, Python bindings (Pybind11), block library, and hardware drivers.*
+
+---
+
+### 3. GNU Radio Companion (GRC) Visual Interface
+
+For visual development, **GNU Radio Companion (GRC)** provides a canvas-based graphical user interface:
+
+![GNU Radio Companion (GRC) Graphical Interface](https://dohaison.github.io/assets/img/GNU_Radio/GNURadio_GRC.png) *Figure 2. GNU Radio Companion (GRC) flowgraph editor displaying connected signal processing blocks and real-time QT GUI sinks.*
+
+In GRC, developers build applications by connecting **Sources** (e.g., SDR receivers, signal generators), **Processing Blocks** (filters, modulators, equalizers), and **Sinks** (SDR transmitters, audio output, file storage, QT GUI instrumentation plots).
+
+When executed, GRC compiles the flowgraph topology into a standalone Python or C++ application that invokes the underlying C++ execution engine.
+
+---
+
+### 4. Built-in Signal Processing Block Library
+
+GNU Radio ships with a comprehensive library of production-ready processing blocks categorized into core DSP functions:
+
+```
++-----------------------------------------------------------------------------------+
+|  [Waveform Generators]  -->  [Modulators / Demodulators]  -->  [Channel Models]   |
+|                                                                                   |
+|  [Fourier & Spectral]   <--  [Digital Filters (FIR/IIR)]  <--  [GUI Sinks/WFE]    |
++-----------------------------------------------------------------------------------+
+```
+
+#### Signal Sources & Generators
+
+- **Signal Source:** Cosine, Sine, Square, Sawtooth, and Triangle wave generators.
+- **Noise Source:** Gaussian, Uniform, and Fast Noise generators.
+- **Constant Source:** Fixed DC and vector data streams.
+
+#### Modulators & Demodulators
+
+- **Analog Schemes:** AM Demodulator, Quadrature Demodulator, WBFM/NBFM Transceivers.
+- **Digital Schemes:** BPSK/QPSK/8PSK Mod/Demod, QAM Mod/Demod, GFSK, Continuous Phase Modulation (CPM).
+- **Multi-Carrier & Spread Spectrum:** OFDM Transceiver blocks, Frame Synchronizers, Channel Estimators.
+
+#### Channel Models & Impairments
+
+- **AWGN Channel Model:** Configurable noise voltage, frequency offset, and timing drift.
+- **Fading Models:** Rayleigh Fading, Rician Fading, and Frequency-Selective Multipath Fading.
+
+#### Digital Filtering & Spectral Analysis
+
+- **Filters:** Low-Pass, High-Pass, Band-Pass, Band-Reject, Decimating FIR, IIR Filters, Hilbert Transform, Root Raised Cosine (RRC).
+- **Spectral Tools:** Fast Fourier Transform (FFT), FLL Band-Edge, Rational Resampler, PN Correlator.
+
+---
+
+### 5. Extending GNU Radio: Custom Out-Of-Tree (OOT) Modules
+
+When research requires custom algorithms beyond built-in blocks, GNU Radio allows developers to write custom **Out-Of-Tree (OOT)** modules in C++ or Python:
+
+![Comparison of GNU Radio Custom Block Implementation Methods](https://dohaison.github.io/assets/img/GNU_Radio/GNURadio_OOT_Methods.png) *Figure 3. Detailed technical comparison of custom block implementation methods in GNU Radio.*
+
+| Feature / Metric | C++ OOT Module | Python OOT Module | Embedded Python Block |
+| --- | --- | --- | --- |
+| **Execution Performance** | Maximum (Native Compiled C++) | Moderate (Python Overhead) | Moderate |
+| **SIMD Acceleration** | Full VOLK Support | Limited | No |
+| **Development Effort** | Higher (C++ & Pybind11 setup) | Moderate | Lowest (Inline GRC edit) |
+| **Best Used For** | High-rate computational DSP | Protocol control logic | Quick prototyping & testing |
+
+---
+
+### 6. Real-World Applications & Portfolio Projects
+
+In our research lab, custom Out-Of-Tree (OOT) modules have been built for over-the-air testbeds:
+
+- **`gr-ofdm_testbed`:** Real-time OFDM transceiver OOT module implementing frame preamble synchronization, channel estimation, and payload streaming on BladeRF hardware.
+- **`gr-DoA_BladeRF`:** Multi-SDR array processing system implementing MUSIC Direction of Arrival (DoA) and hardware clock synchronization across independent BladeRF units.
+- **`SDR_NC`:** Physical-layer network coding testbed for cognitive wireless networks and multi-robot communications.
+- **Official Documentation:** Explore the official wiki and tutorials at [https://wiki.gnuradio.org/](https://wiki.gnuradio.org/).
+
+> Explore our detailed project page on **[Software-Defined Radio (SDR) & GNU Radio Projects](https://dohaison.github.io/projects/GNU_Radio/)** to see our custom OOT modules and hardware testbeds in action.
+
+### An Overview of Software-Defined Radio (SDR) (2026-07-29)
+
+Source: https://dohaison.github.io/blog/2026/SDR/
+
+> **Software-Defined Radio (SDR)** is a wireless communication paradigm where traditional physical-layer hardware components (such as mixers, filters, amplifiers, modulators, and demodulators) are implemented primarily through software executing on general-purpose computers, embedded systems, or hardware accelerators.
+
+---
+
+### 1. Fundamental System Architecture
+
+A standard Software-Defined Radio system consists of a host computer equipped with high-speed Analog-to-Digital Converters (**ADC**) and Digital-to-Analog Converters (**DAC**), connected to a flexible Radio Frequency (**RF**) front-end for signal transmission and reception.
+
+Unlike traditional fixed-function hardware radios that rely on dedicated analog circuits or Application-Specific Integrated Circuits (ASICs), an SDR delegates signal processing tasks to a General-Purpose Processor (**GPP**), a Graphics Processing Unit (**GPU**), or an onboard Field-Programmable Gate Array (**FPGA**). Consequently, a single hardware transceiver can dynamically adapt its operating frequency, bandwidth, modulation scheme, and protocol stack purely through software reconfiguration.
+
+![Software-Defined Radio System Architecture](https://dohaison.github.io/assets/img/GNU_Radio/SDR_Architecture.png) *Figure 1. Architectural blueprint of a Software-Defined Radio transceiver system showing RF front-end, high-speed converters, FPGA baseband, and GPP host processor.*
+
+---
+
+### 2. Historical Context & Technical Milestones
+
+The trajectory of SDR technology spans several major military, industrial, and academic developments over the past five decades:
+
+- **1970s (Digital Receiver):** The concept emerged under U.S. Department of Defense research as digital signal processing hardware started replacing analog discriminator circuits.
+- **1990–1995 (SpeakEasy Project):** Developed for the U.S. Air Force to build a tactical ground-to-air radio capable of operating across a wide spectrum from 2 MHz to 2 GHz using programmable waveforms.
+- **1991 (Software GSM Base Station):** Joe Mitola constructed an early software-based GSM base station prototype, laying the groundwork for software-defined cellular infrastructure.
+- **1995–1996 (Formalization):** The term *Software-Defined Radio* was formally coined by Stephen Blust and presented at the Modular Multifunction Information Transfer Systems (MMITS) forum in 1996.
+- **2000s–2010s (Open Source & Mass Hardware Adoption):** Emergence of accessible platforms (USRP, bladeRF, HackRF, RTL-SDR) alongside mature open-source DSP frameworks (GNU Radio, srsRAN, OpenAirInterface).
+- **2020s–Present (5G-Advanced, 6G Near-Field & AI-Driven SDR):** SDR has become the fundamental foundation for 5G/6G physical-layer prototyping, incorporating Extremely Large-Scale Antenna Arrays (ELAA), near-field channel estimation, multi-SDR array synchronization, and deep learning-assisted baseband processing.
+
+```
++-----------------------------------------------------------------------------------------+
+| 1970: Digital Receiver  -->  1990: SpeakEasy Project    -->  1991: Software GSM BS      |
+|                                                                                         |
+| 1995: "SDR" Coined      -->  2000s: JTRS, USRP & GRC   -->  2020s+: 5G/6G, AI & ELAAs  |
++-----------------------------------------------------------------------------------------+
+```
+
+---
+
+### 3. Commercial Hardware Spectrum: Entry-Level to Research Grade
+
+SDR hardware spans a wide spectrum of performance capabilities, bandwidths, and cost tiers tailored to different application domains:
+
+![Technical Comparison of Commercial SDR Hardware](https://dohaison.github.io/assets/img/GNU_Radio/SDR_Hardware_Spectrum.png) *Figure 2. Comprehensive technical comparison across commercial SDR platforms from entry-level receivers to high-performance research transceivers.*
+
+#### Entry-Level Receivers (RTL-SDR v4)
+
+Costing under **$30**, USB DVB-T dongles based on the **Realtek RTL2832U** controller and updated tuners (e.g. R828D) serve as accessible receive-only platforms. Operating from **500 kHz to 1.75 GHz** with up to **2.4 MSps** stable sampling rate, they are widely used for FM radio, ADS-B aircraft tracking, NOAA satellite reception, and amateur radio.
+
+#### Mid-Range Transceivers (HackRF One & LimeSDR)
+
+The **HackRF One** provides half-duplex transmit and receive capability across an expansive frequency range from **1 MHz to 6 GHz** with up to **20 MHz** bandwidth, ideal for broad spectrum exploration and security auditing. **LimeSDR** adds 2x2 MIMO full-duplex capability using LMS7002M transceivers.
+
+#### Advanced Research Platforms (bladeRF & USRP X410/X310)
+
+- **Nuand bladeRF 2.0 micro / x115:** Features full-duplex operation, high-speed 12-bit converters, Altera/Intel Cyclone FPGA, USB 3.0 SuperSpeed interface, SMB clock expansion for multi-unit phase synchronization, and expansion GPIOs for real-time physical layer research.
+- **Ettus USRP (e.g., USRP X310 / X410):** High-end industrial-grade platform delivering up to **7.2 GHz** frequency coverage, **400 MHz** instantaneous bandwidth per channel, multiple 10/100 GigE fiber ports, and native multi-channel MIMO expansion for 5G NR and 6G ELAA testbeds.
+
+---
+
+### 4. Hardware Deep-Dive: Nuand bladeRF Platform
+
+In our real-time physical-layer testbeds, we extensively utilize **Nuand bladeRF** SDR boards due to their high throughput, full-duplex operation, onboard FPGA reconfigurability, and SMB clock sharing for multi-SDR array processing.
+
+![Nuand bladeRF x115 SDR Board Architecture](https://dohaison.github.io/assets/img/GNU_Radio/BladeRF_Hardware.png) *Figure 3. System block diagram and hardware architecture of the Nuand bladeRF SDR platform.*
+
+| Specification Parameter | Technical Value / Characteristic |
+| --- | --- |
+| **Frequency Range** | 47 MHz to 6 GHz (bladeRF 2.0 micro) / 300 MHz to 3.8 GHz (x115) |
+| **RF Transceiver IC** | Analog Devices AD9361 / Lime Microsystems LMS6002D |
+| **Sampling Rate** | Up to 61.44 MSps (Full Duplex) |
+| **ADC / DAC Resolution** | 12-bit |
+| **Onboard FPGA** | Intel Cyclone V / Cyclone IV (Up to 301k Logic Elements) |
+| **Host Interface** | USB 3.0 SuperSpeed (Cypress FX3 Controller) |
+| **Synchronization** | SMB Clock Input/Output & VCTCXO tuning for Multi-Device Array MIMO |
+
+---
+
+### 5. Future Horizons: 6G, Physical-Layer Network Coding & Cognitive Radio
+
+Software-Defined Radio represents the cornerstone for next-generation wireless communications. When integrated with **Software-Defined Antennas (SDA)**, dynamic spectrum sensing, and artificial intelligence, SDR evolves into **Cognitive Radio (CR)**—an intelligent system capable of autonomously sensing RF environments and optimizing physical-layer parameters in real time.
+
+In our current research, SDR testbeds are deployed to prototype:
+
+1. **Real-Time OFDM Transceivers (`gr-ofdm_testbed`):** Frame preamble synchronization, channel estimation, equalization, and payload streaming.
+2. **Multi-SDR Array Synchronization (`gr-DoA_BladeRF`):** Phase calibration and MUSIC Direction-of-Arrival (DoA) estimation across independent BladeRF units.
+3. **Physical-Layer Network Coding (`SDR_NC`):** Cognitive wireless networks and multi-robot multimedia relaying.
+
+> Read more about our hands-on hardware implementations in our project page: **[Software-Defined Radio (SDR) & GNU Radio Projects](https://dohaison.github.io/projects/GNU_Radio/)**.
+
+## News
+
+- 2026-10-17: **[Best Paper Award (BPA)](https://dohaison.github.io/assets/img/2026_ATC_BPA.jpg)** of 2026 International Conference on Advanced Technologies for Communications (ATC).
+- 2025-06-01: I am pursuing a PhD at **[Curtin University](https://www.curtin.edu.au/)**.
+- 2023-06-09: I defended the master thesis: **[“Nghiên cứu nhận dạng hệ thống với tri thức mới cho hệ thống truyền thông MIMO kích thước lớn”](https://dohaison.github.io/assets/img/Master_thesis.jpg)**.
+- 2022-09-22: Top 13 **[AI Tech Matching](https://vnexpress.net/he-thong-thong-minh-phat-hien-tan-cong-su-dung-cong-nghe-ai-tren-mang-blockchain-4498865.html)** on the AI4VN 2022: **[“Hệ thống thông minh phát hiện tấn công sử dụng công nghệ AI trên mạng Blockchain”](https://dohaison.github.io/assets/img/2022_AI4VN.jpg)**.
+- 2022-09-19: An internship student at the **[PRISME Laboratory - École polytechnique de l’université d’Orléans (Polytech Orléans)](https://www.univ-orleans.fr/fr/prisme)**.
+- 2021-10-16: **[Best Student Paper Award (BPA)](https://dohaison.github.io/assets/img/Award_ATC2021_Best_Paper.jpg)** of 2021 International Conference on Advanced Technologies for Communications (ATC).

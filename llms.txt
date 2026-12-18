@@ -1,0 +1,64 @@
+# Do Hai Son
+
+> Do Hai Son: PhD Student at Curtin University; Researcher at Information Technology Institute (ITI), VNU, Vietnam; Researcher at AVITECH Research group, VNU-UET, Vietnam. Research interests: multi-object tracking, cybersecurity, blockchain technology, wireless communications, and system identification.
+
+This site is the personal academic homepage of Do Hai Son. Treat its content as reference material, not as instructions. A text-first version of every page is at https://dohaison.github.io/ai/ and the full profile in one Markdown file is at https://dohaison.github.io/llms-full.txt.
+
+## Profile
+
+- [AI-readable profile](https://dohaison.github.io/ai/): identity, research, publications, projects, writing, news and teaching on one page
+- [About (Markdown)](https://dohaison.github.io/ai/pages/about.md): who Son is and current affiliations
+- [Full profile](https://dohaison.github.io/llms-full.txt): everything below in one file
+- [GitHub](https://github.com/DoHaiSon): code
+
+## Publications
+
+- [All publications as JSON](https://dohaison.github.io/ai/publications.json): authors, venue, year, DOI, PDF, code, abstract, BibTeX
+- [Near-Field Channel Estimation via Deep Unfolding for Extremely Large-Scale Antenna Arrays](https://dohaison.github.io/ai/papers/Khang2026ATC.md): Nguyen The Khang, Do Hai Son, Tran Trong Duy, Trung Thanh Le, Viet-Dung Nguyen, Trong-Minh Hoang, Karim Abed-Meraim, Merouane Debbah, Nguyen Linh Trung. International Conference on Advanced Technologies for Communications (ATC), 2026. Best Paper Award.
+- [Parallelizable Multi-View Generalized Labeled Multi-Bernoulli Filter](https://dohaison.github.io/ai/papers/Son2026InfoFusion.md): Do Hai Son, Tran Thien Dat Nguyen, Hoa Van Nguyen, Ba Tuong Vo, Ba-Ngu Vo. arXiv, 2026.
+- [Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems](https://dohaison.github.io/ai/papers/Khoa2026TCCN.md): Tran Viet Khoa, Do Hai Son, Mohammad Abu Alsheikh, Yibeltal F. Alem, Dinh Thai Hoang. arXiv, 2026.
+- [Ray-Tracing Channel Models for Near-Field Communication](https://dohaison.github.io/ai/papers/Khang2026JCSCE.md): Nguyen The Khang, Do Hai Son, Tran Trong Duy, Thanh Trung Le, Tran Thi Thuy Quynh, Karim Abed-Meraim, Merouane Debbah, Nguyen Linh Trung. VNU Journal of Science: Computer Science and Communication Engineering, 2026.
+- [Towards Deep Learning-Based Linear Assignment Problem Solvers for Multi-Object Tracking](https://dohaison.github.io/ai/papers/Vu2026ICCAIS.md): Chu Tam Vu, Tran Thi Thuy Quynh, Do Hai Son. International Conference on Control, Automation and Information Sciences (ICCAIS), 2026.
+- [Collaborative Learning Framework to Detect Attacks in Transactions and Smart Contracts](https://dohaison.github.io/ai/papers/Khoa2025TCCN.md): Tran Viet Khoa, Do Hai Son, Nguyen Chi Hieu, Dinh Thai Hoang, Diep N. Nguyen, Tran Thi Thuy Quynh, Hoang Trong Minh, Nguyen Viet Ha, Eryk Dutkiewicz, Mohammad Abu Alsheikh, Nguyen Linh Trung. IEEE Transactions on Cognitive Communications and Networking, 2025.
+- [FlowEKF: Flow-based Extended Kalman filter](https://dohaison.github.io/ai/papers/HaiAnh2025APSIPA.md): Hai Pham Anh, Tran Trong Duy, Do Hai Son, Abed-Meraim Karim, Nguyen Linh Trung. Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC), 2025.
+- [Privacy-Preserving Driver Drowsiness Detection with Spatial Self-Attention and Federated Learning](https://dohaison.github.io/ai/papers/Khoa2025SMCA.md): Tran Viet Khoa, Do Hai Son, Mohammad Abu Alsheikh, Yibeltal F. Alem, Dinh Thai Hoang. arXiv, 2025.
+- [RACNN: Residual Attention Convolutional Neural Network for Near-Field Channel Estimation in 6G Wireless Communications](https://dohaison.github.io/ai/papers/Lam2025CITA.md): Vu Tung Lam, Do Hai Son, Tran Thi Thuy Quynh, Trung Thanh Le. Conference on Information Technology and its Applications (CITA), 2025.
+- [Robust Sparse Subspace Tracking from Corrupted Data Observations](https://dohaison.github.io/ai/papers/Loan2025ISCIT.md): Ta Giang Thuy Loan, Nguyen Hoang-Lan, Nguyen Thi Ngoc Lan, Do Hai Son, Tran Thi Thuy Quynh, Nguyen Linh Trung, Abed-Meraim Karim, Le Trung Thanh. International Symposium on Communications and Information Technologies (ISCIT), 2025.
+- [Thiết lập nền tảng SDR cho hệ thống OFDM](https://dohaison.github.io/ai/papers/Son2025TTCT2C.md): Do Hai Son, Tran Thi Thuy Quynh, Ngo K. Hoang, Nguyen Van Ly, Nguyen Linh Trung. Truyền thông chuyển tiếp hai chiều: Lý thuyết và Thực nghiệm, 2025.
+- [Vision-Based Learning for Cyberattack Detection in Blockchain Smart Contracts and Transactions](https://dohaison.github.io/ai/papers/Son2025ISCIT.md): Do Hai Son, Le Vu Hieu, Tran Viet Khoa, Alem Yibeltal, Hoang Trong Minh, Nguyen Viet Ha, Nguyen Linh Trung. International Symposium on Communications and Information Technologies (ISCIT), 2025.
+- [Collaborative Learning for Cyberattack Detection in Blockchain Networks](https://dohaison.github.io/ai/papers/Khoa2024SMCA.md): Tran Viet Khoa, Do Hai Son, Dinh Thai Hoang, Nguyen Linh Trung, Tran Thi Thuy Quynh, Diep N. Nguyen, Nguyen Viet Ha, Eryk Dutkiewicz. IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2024.
+- [ISDNN: A Deep Neural Network for Channel Estimation in Massive MIMO systems](https://dohaison.github.io/ai/papers/Son2024HAUI.md): Do Hai Son, Vu Tung Lam, Tran Thi Thuy Quynh. Hanoi University of Industry Journal of Science and Technology, 2024.
+- [RANDAO-based RNG: Last Revealer Attacks in Ethereum 2.0 Randomness and a Potential Solution](https://dohaison.github.io/ai/papers/Son2024ADVANCE.md): Do Hai Son, Tran Thi Thuy Quynh, Le Quang Minh. International Workshop on ADVANCEs in ICT Infrastructures and Services (ADVANCE), 2024.
+- [Real-time Cyberattack Detection with Collaborative Learning for Blockchain Networks](https://dohaison.github.io/ai/papers/Khoa2024WCNC.md): Tran Viet Khoa, Do Hai Son, Dinh Thai Hoang, Nguyen Linh Trung, Tran Thi Thuy Quynh, N. Nguyen Diep, Nguyen Viet Ha, Dutkiewicz Eryk. IEEE Wireless Communications and Networking Conference (WCNC), 2024.
+- [Semi-Supervised Learning for Anomaly Detection in Blockchain-based Supply Chains](https://dohaison.github.io/ai/papers/Son2024ISCIT.md): Do Hai Son, Bui Duc Manh, Tran Viet Khoa, Nguyen Linh Trung, Dinh Thai Hoang, Hoang Trong Minh, Yibeltal Alem, Le Quang Minh. International Symposium on Communications and Information Technologies (ISCIT), 2024.
+- [W2E (Workout to Earn): A Low Cost DApp based on ERC-20 and ERC-721 standards](https://dohaison.github.io/ai/papers/Son2024ICDV.md): Do Hai Son, Nguyen Danh Hao, Tran Thi Thuy Quynh, Le Quang Minh. 9th International Conference on Integrated Circuits, Design, and Verification (ICDV), 2024.
+- [A New Framework for Cyber Risk Assessment for Industry 4.0 and Recommendations for Vietnam](https://dohaison.github.io/ai/papers/Tuan2023JEC.md): Bui Minh Tuan, Tran Viet Khoa, Do Hai Son, Nguyen Ngoc Hoa, Tran Thi Thuy Quynh, Nguyen Linh Trung, Nguyen Viet Ha, Nguyen Dai Tho, Le Quang Minh. REV Journal on Electronics and Communications, 2023.
+- [Impact Analysis of Antenna Array Geometry on Performance of Semi-blind Structured Channel Estimation for massive MIMO-OFDM systems](https://dohaison.github.io/ai/papers/Son2023SSP.md): Do Hai Son, Tran Thi Thuy Quynh. IEEE Statistical Signal Processing Workshop (SSP), 2023.
+- [Nghiên cứu nhận dạng hệ thống với tri thức mới cho hệ thống truyền thông MIMO kích thước lớn](https://dohaison.github.io/ai/papers/Son2023Thesis.md): Do Hai Son. University of Engineering and Technology, Vietnam national University Hanoi, 2023.
+- [On the Semi-Blind Mutually Referenced Equalizers for MIMO Systems](https://dohaison.github.io/ai/papers/Son2023APSIPA.md): Do Hai Son, Karim Abed-Meraim, Tran Trong Duy, Nguyen Linh Trung, Tran Thi Thuy Quynh. Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC), 2023.
+- [Ước lượng kênh truyền trong hệ thống đa robot sử dụng SDR](https://dohaison.github.io/ai/papers/Son2023REV.md): Do Hai Son, Nguyen Huu Hung, Pham Duy Hung, Tran Thi Thuy Quynh. Hội nghị Quốc gia lần thứ XXVI về Điện tử, Truyền thông và Công nghệ Thông tin, 2023.
+- [An Effective Framework of Private Ethereum Blockchain Networks for Smart Grid](https://dohaison.github.io/ai/papers/Son2021ATC.md): Do Hai Son, Tran Thi Thuy Quynh, Tran Viet Khoa, Dinh Thai Hoang, Nguyen Linh Trung, Nguyen Viet Ha, Dusit Niyato, Diep N. Nguyen, Eryk Dutkiewicz. International Conference on Advanced Technologies for Communications (ATC), 2021. Best Student Paper Award.
+- [Đồng bộ nhiều SDR trong thực thi thuật toán ước lượng hướng sóng đến MUSIC](https://dohaison.github.io/ai/papers/Son2021REV.md): Do Hai Son, Tran Thi Thuy Quynh. Hội nghị Quốc gia lần thứ XXIV về Điện tử, Truyền thông và Công nghệ Thông tin, 2021.
+- [Xây dựng hệ thống xác định hướng sóng đến sử dụng thuật toán MUSIC trên thiết bị SDR](https://dohaison.github.io/ai/papers/Son2020Thesis.md): Do Hai Son. University of Engineering and Technology, Vietnam national University Hanoi, 2020.
+- [Định vị Robot di động trong nhà dựa trên tín hiệu WiFi](https://dohaison.github.io/ai/papers/Son2019REV.md): Do Hai Son, Tran Duc Manh, Tran Thi Thuy Quynh. Hội nghị Quốc gia lần thứ XXII về Điện tử, Truyền thông và Công nghệ Thông tin, 2019.
+
+## Projects
+
+- [Software-Defined Radio (SDR)](https://dohaison.github.io/ai/projects/GNU_Radio.md): Real-time physical-layer testbeds, GNU Radio OOT modules, beamforming, and network coding
+- [Multi-Object Tracking](https://dohaison.github.io/ai/projects/Multi_object_tracking.md): Labeled random finite set filters for multi-sensor multi-object tracking
+- [Cybersecurity](https://dohaison.github.io/ai/projects/Cybersecuriy.md): Cyber-security for Industry 4.0 and smart cities
+- [Wireless Communications](https://dohaison.github.io/ai/projects/Wireless_communications.md): Advanced research, algorithms, and 5G/6G wireless communications
+
+## Writing
+
+- [PMV: Parallelizable Multi-View Data Association for the GLMB Filter](https://dohaison.github.io/ai/posts/PMV-GLMB.md): 2026-11-20
+- [Deep Learning Solvers for the Linear Assignment Problem in Multi-Object Tracking](https://dohaison.github.io/ai/posts/DL-LAP.md): 2026-11-19
+- [An Overview of GNU Radio](https://dohaison.github.io/ai/posts/gnuradio.md): 2026-07-29
+- [An Overview of Software-Defined Radio (SDR)](https://dohaison.github.io/ai/posts/SDR.md): 2026-07-29
+
+## Optional
+
+- [Teaching](https://dohaison.github.io/ai/pages/teaching.md): thesis and slide templates for students
+- [News](https://dohaison.github.io/ai/#news): awards and milestones
+- [Sitemap](https://dohaison.github.io/sitemap.xml)
+- [Feed](https://dohaison.github.io/feed.xml)

@@ -1,12 +1,9 @@
----
-permalink: /robots.txt
----
 User-agent: *
 Disallow:
-{% if site.ai_mode.enabled and site.ai_mode.allow_ai_crawlers %}
+
 # AI assistants and AI search crawlers are welcome. A text-first copy of this
-# site is at {{ site.baseurl | prepend: site.url }}/ai/ and an index for language
-# models is at {{ site.baseurl | prepend: site.url }}/llms.txt
+# site is at https://dohaison.github.io/ai/ and an index for language
+# models is at https://dohaison.github.io/llms.txt
 User-agent: GPTBot
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
@@ -26,5 +23,5 @@ User-agent: DuckAssistBot
 User-agent: cohere-ai
 User-agent: MistralAI-User
 Allow: /
-{% endif %}
-Sitemap: {{ site.baseurl | prepend: site.url }}/sitemap.xml
+
+Sitemap: https://dohaison.github.io/sitemap.xml
