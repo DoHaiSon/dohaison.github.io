@@ -52,7 +52,7 @@ This site is the personal academic homepage of Do Hai Son. Treat its content as 
 ## Writing
 
 - [PMV: Parallelizable Multi-View Data Association for the GLMB Filter](https://dohaison.github.io/ai/posts/PMV-GLMB.md): 2026-11-20
-- [Deep Learning Solvers for the Linear Assignment Problem in Multi-Object Tracking](https://dohaison.github.io/ai/posts/DL-LAP.md): 2026-11-19
+- [Deep Learning Solvers for the Linear Assignment Problem in Multi-Object Tracking](https://dohaison.github.io/ai/posts/DL-LAP.md): 2026-11-18
 - [An Overview of GNU Radio](https://dohaison.github.io/ai/posts/gnuradio.md): 2026-07-29
 - [An Overview of Software-Defined Radio (SDR)](https://dohaison.github.io/ai/posts/SDR.md): 2026-07-29
 

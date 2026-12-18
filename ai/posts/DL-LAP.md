@@ -1,7 +1,7 @@
 # Deep Learning Solvers for the Linear Assignment Problem in Multi-Object Tracking
 
 Source: https://dohaison.github.io/blog/2026/DL-LAP/
-Date: 2026-11-19
+Date: 2026-11-18
 Tags: MOT, LAP, GLMB, deep-learning
 
 > This post summarizes the paper *Towards Deep Learning-Based Linear Assignment Problem Solvers for Multi-Object Tracking*, presented at ICCAIS 2026. We study CNN-, GNN-, and GLAN-based solvers as a replacement for the Hungarian algorithm and introduce a **cost-matrix embedding** so that a single model handles cost matrices of any size, as required in tracking where the number of objects changes over time.

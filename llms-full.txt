@@ -544,7 +544,7 @@ If you use this work, please cite:
 }
 ```
 
-### Deep Learning Solvers for the Linear Assignment Problem in Multi-Object Tracking (2026-11-19)
+### Deep Learning Solvers for the Linear Assignment Problem in Multi-Object Tracking (2026-11-18)
 
 Source: https://dohaison.github.io/blog/2026/DL-LAP/
 
@@ -847,9 +847,9 @@ In our current research, SDR testbeds are deployed to prototype:
 
 ## News
 
-- 2026-10-17: **[Best Paper Award (BPA)](https://dohaison.github.io/assets/img/2026_ATC_BPA.jpg)** of 2026 International Conference on Advanced Technologies for Communications (ATC).
-- 2025-06-01: I am pursuing a PhD at **[Curtin University](https://www.curtin.edu.au/)**.
+- 2026-10-16: **[Best Paper Award (BPA)](https://dohaison.github.io/assets/img/2026_ATC_BPA.jpg)** of 2026 International Conference on Advanced Technologies for Communications (ATC).
+- 2025-05-31: I am pursuing a PhD at **[Curtin University](https://www.curtin.edu.au/)**.
 - 2023-06-09: I defended the master thesis: **[“Nghiên cứu nhận dạng hệ thống với tri thức mới cho hệ thống truyền thông MIMO kích thước lớn”](https://dohaison.github.io/assets/img/Master_thesis.jpg)**.
 - 2022-09-22: Top 13 **[AI Tech Matching](https://vnexpress.net/he-thong-thong-minh-phat-hien-tan-cong-su-dung-cong-nghe-ai-tren-mang-blockchain-4498865.html)** on the AI4VN 2022: **[“Hệ thống thông minh phát hiện tấn công sử dụng công nghệ AI trên mạng Blockchain”](https://dohaison.github.io/assets/img/2022_AI4VN.jpg)**.
-- 2022-09-19: An internship student at the **[PRISME Laboratory - École polytechnique de l’université d’Orléans (Polytech Orléans)](https://www.univ-orleans.fr/fr/prisme)**.
-- 2021-10-16: **[Best Student Paper Award (BPA)](https://dohaison.github.io/assets/img/Award_ATC2021_Best_Paper.jpg)** of 2021 International Conference on Advanced Technologies for Communications (ATC).
+- 2022-09-18: An internship student at the **[PRISME Laboratory - École polytechnique de l’université d’Orléans (Polytech Orléans)](https://www.univ-orleans.fr/fr/prisme)**.
+- 2021-10-15: **[Best Student Paper Award (BPA)](https://dohaison.github.io/assets/img/Award_ATC2021_Best_Paper.jpg)** of 2021 International Conference on Advanced Technologies for Communications (ATC).
