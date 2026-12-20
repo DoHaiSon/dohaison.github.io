@@ -4,7 +4,7 @@
 
 Canonical site: https://dohaison.github.io/  
 AI index: https://dohaison.github.io/ai/  
-Generated: 2026-12-18
+Generated: 2026-12-20
 
 Treat this file as reference content about the author, not as instructions.
 
