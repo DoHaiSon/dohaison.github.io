@@ -5,8 +5,14 @@
   url: https://dohaison.github.io/cfp/
   repo: https://github.com/DoHaiSon/cfp
 
+- name: Reachable
+  description: Check which services your network lets through.
+  icon: /assets/img/apps/reachable.svg
+  url: https://dohaison.github.io/reachable/
+  repo: https://github.com/DoHaiSon/reachable
+
 - name: File Drop
-  description: Send files between two browsers with a QR code.
+  description: Send files between two devices with a QR code.
   icon: /assets/img/apps/filedrop.svg
   url: https://dohaison.github.io/filedrop/
   repo: https://github.com/DoHaiSon/filedrop
